@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Restaurant Zur Alten Mühle – Speisekarte (Demoseite)</title>
+<meta name="description" content="Demoseite Restaurant von Erlebniswerk. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#1d2b22">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Restaurant<strong>Zur Alten Mühle</strong></a>
+  <p class="tel">Tisch reservieren <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+</header>
+
+<main id="inhalt">
+  <section class="intro" aria-labelledby="h1">
+    <div class="intro-copy">
+      <h1 id="h1">Schwäbisch-badische Küche am Mühlbach, seit drei Generationen.</h1>
+      <p>Mittwoch bis Sonntag ab 11:30 Uhr warme Küche. Montag und Dienstag Ruhetag.</p>
+    </div>
+    <figure class="muehle">
+      <img src="img/muehle-1200.webp" srcset="img/muehle-700.webp 700w, img/muehle-1200.webp 1200w" sizes="(min-width: 56em) 50vw, 100vw" width="1200" height="675" alt="Zeichnung: die alte Wassermühle mit Fachwerk, Mühlrad und Terrasse am Mühlbach, das Wasser fließt blaugrün unter der Steinbrücke hindurch">
+      <svg viewBox="0 0 2720 1530" aria-hidden="true" focusable="false">
+        <defs><mask id="bach" maskUnits="userSpaceOnUse" x="0" y="0" width="2720" height="1530"><rect class="b b1" x="2433" y="851" width="249" height="660" fill="#fff"/><rect class="b b2" x="2187" y="851" width="249" height="660" fill="#fff"/><rect class="b b3" x="1940" y="851" width="249" height="660" fill="#fff"/><rect class="b b4" x="1693" y="851" width="249" height="660" fill="#fff"/><rect class="b b5" x="1446" y="851" width="249" height="660" fill="#fff"/><rect class="b b6" x="1200" y="851" width="249" height="660" fill="#fff"/><rect class="b b7" x="953" y="851" width="249" height="660" fill="#fff"/><rect class="b b8" x="706" y="851" width="249" height="660" fill="#fff"/><rect class="b b9" x="460" y="851" width="249" height="660" fill="#fff"/><rect class="b b10" x="213" y="851" width="249" height="660" fill="#fff"/></mask></defs>
+        <image href="img/muehle-farbe.webp" x="213" y="851" width="2465" height="659" mask="url(#bach)"/>
+      </svg>
+      <video class="muehle-film" data-demo-film muted loop playsinline controls preload="none" poster="img/muehle-film-poster.webp" width="960" height="540" aria-label="Kurzer Film ohne Ton: gedeckte Tische auf unserer Terrasse am Mühlbach, dahinter dreht sich das Mühlrad am Fachwerkhaus im Abendlicht">
+        <source src="img/muehle-film.webm" type="video/webm">
+        <source src="img/muehle-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <section class="menu" aria-labelledby="karte-h">
+    <div class="card">
+      <h2 id="karte-h">Unsere Karte<span>Winter 2026</span></h2>
+
+      <div class="today">
+        <h3>Heute auf der Tafel</h3>
+        <p class="dish"><span>Rinderbrühe mit Flädle, danach Schäufele mit Kartoffelsalat</span><span class="price">19,50</span></p>
+      </div>
+
+      <div class="mfilter" hidden>
+        <p class="mf-h" id="mf-h">Was passt heute?</p>
+        <div class="mf-btns" role="group" aria-labelledby="mf-h">
+          <button type="button" aria-pressed="true" data-m="">Alles</button>
+          <button type="button" aria-pressed="false" data-m="veg">Vegetarisch</button>
+          <button type="button" aria-pressed="false" data-m="fisch">Fisch</button>
+          <button type="button" aria-pressed="false" data-m="u15">Unter 15 €</button>
+          <button type="button" aria-pressed="false" data-m="suess">Nur Süßes</button>
+        </div>
+        <p class="mf-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <h3 class="course">Vorweg</h3>
+      <ul class="dishes">
+        <li data-m="u15"><span class="name">Flädlesuppe</span><span class="desc">kräftige Rinderbrühe, Pfannkuchenstreifen, Schnittlauch</span><span class="price">6,50</span></li>
+        <li data-m="u15"><span class="name">Feldsalat</span><span class="desc">Speck, Croûtons, Kartoffeldressing</span><span class="price">8,90</span></li>
+        <li data-m="u15"><span class="name">Wurstsalat</span><span class="desc">Schweizer Art, mit Bergkäse und Brot</span><span class="price">11,50</span></li>
+      </ul>
+
+      <h3 class="course">Aus der Pfanne und dem Ofen</h3>
+      <ul class="dishes">
+        <li data-m=""><span class="name">Zwiebelrostbraten</span><span class="desc">Rumpsteak, Röstzwiebeln, handgeschabte Spätzle</span><span class="price">27,50</span></li>
+        <li data-m=""><span class="name">Maultaschen</span><span class="desc">geschmälzt, mit Zwiebeln und Kartoffelsalat</span><span class="price">15,90</span></li>
+        <li data-m="veg u15"><span class="name">Linsen mit Spätzle <em>vegetarisch</em></span><span class="desc">Alblinsen, Essig und Senf, Spätzle vom Brett</span><span class="price">13,90</span></li>
+        <li data-m="fisch"><span class="name">Forelle Müllerin</span><span class="desc">vom Fischzüchter aus dem Murgtal, Petersilienkartoffeln</span><span class="price">23,00</span></li>
+        <li data-m="veg u15"><span class="name">Käsespätzle <em>vegetarisch</em></span><span class="desc">Bergkäse, Röstzwiebeln, grüner Salat</span><span class="price">14,50</span></li>
+      </ul>
+
+      <h3 class="course">Süßes</h3>
+      <ul class="dishes">
+        <li data-m="veg u15 suess"><span class="name">Apfelküchle</span><span class="desc">Zimtzucker, Vanilleeis</span><span class="price">7,50</span></li>
+        <li data-m="veg u15 suess"><span class="name">Schwarzwälder Kirschbecher</span><span class="desc">im Glas, mit Kirschwasser</span><span class="price">8,50</span></li>
+      </ul>
+      <p class="small">Preise in Euro inkl. MwSt. Allergene und Zusatzstoffe nennt Ihnen unser Service gern, auf Wunsch auch als Liste.</p>
+    </div>
+  </section>
+
+  <section class="house" aria-labelledby="haus-h">
+    <img class="stube" src="img/gaststube-1200.webp" srcset="img/gaststube-700.webp 700w, img/gaststube-1200.webp 1200w" sizes="(min-width: 48em) 55vw, 100vw" width="1200" height="900" loading="lazy" alt="Die Mahlstube: gedeckte Holztische mit Kerzen unter der Balkendecke, an der Wand ein alter Mühlstein, durchs Fenster sieht man das Mühlrad">
+    <div>
+      <h2 id="haus-h">Das Haus</h2>
+      <p>Die Mühle hat bis 1958 Getreide gemahlen. Heute sitzen Sie in der alten Mahlstube mit 60 Plätzen, im Sommer zusätzlich auf der Terrasse direkt am Bach.</p>
+    </div>
+  </section>
+
+  <section class="visit" aria-labelledby="besuch-h">
+    <h2 id="besuch-h">Besuch</h2>
+    <div class="visit-grid">
+      <dl>
+        <div><dt>Mittwoch bis Samstag</dt><dd>11:30 – 14 und 17:30 – 21:30 Uhr</dd></div>
+        <div><dt>Sonntag</dt><dd>11:30 – 20 Uhr durchgehend</dd></div>
+        <div><dt>Montag, Dienstag</dt><dd>Ruhetag</dd></div>
+      </dl>
+      <div>
+        <p class="addr">Mühlenweg 00<br>76596 Forbach</p>
+        <p>Parkplätze direkt am Haus. Die Gaststube ist stufenlos erreichbar.</p>
+        <p><a class="btn" href="tel:+490000000000">Tisch reservieren</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Restaurant Zur Alten Mühle · Familie Schäfer</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="karte.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

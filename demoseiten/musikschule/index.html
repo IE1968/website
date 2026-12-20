@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Tonleiter – Musikschule in Erfurt (Demoseite)</title>
+<meta name="description" content="Demoseite Musikschule von Erlebniswerk mit Instrumentenfinder und Anfrage für eine Probestunde. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#fff8ec">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/fredoka-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/rubik-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html"><span class="punkt" aria-hidden="true"></span>Tonleiter</a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#finder">Instrument finden</a></li>
+      <li><a href="#kurse">Kurse und Preise</a></li>
+      <li><a href="#haus">Das Haus</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <p class="kicker">Musikschule am Petersberg · für alle ab 4</p>
+      <h1 id="h1">Welches Instrument passt zu&nbsp;Ihnen?</h1>
+      <svg class="noten" viewBox="0 0 300 60" aria-hidden="true">
+        <path class="linien" d="M0 12h300M0 22h300M0 32h300M0 42h300M0 52h300"/>
+        <g class="n"><ellipse cx="40" cy="47" rx="7" ry="5"/><path d="M46 47V14"/></g>
+        <g class="n"><ellipse cx="95" cy="37" rx="7" ry="5"/><path d="M101 37V6"/></g>
+        <g class="n"><ellipse cx="150" cy="27" rx="7" ry="5"/><path d="M144 27v32"/></g>
+        <g class="n"><ellipse cx="205" cy="32" rx="7" ry="5"/><path d="M199 32v26"/></g>
+        <g class="n"><ellipse cx="260" cy="17" rx="7" ry="5"/><path d="M254 17v34"/></g>
+      </svg>
+      <p class="lead">Fünf kurze Fragen, dann schlagen wir drei Instrumente vor. Die erste Stunde ist kostenlos, Leihinstrumente gibt es für die ersten drei Monate.</p>
+      <p class="actions"><a class="btn" href="#finder">Instrument finden</a> <a class="btn ghost" href="#kurse">Preise ansehen</a></p>
+    </div>
+    <figure class="buehne">
+      <img src="img/instrumente-1200.webp" srcset="img/instrumente-700.webp 700w, img/instrumente-1200.webp 1200w" sizes="(min-width: 60em) 52vw, 94vw" width="1200" height="675" alt="Papierschnitt-Collage aus Gitarre, Geige, Trompete, Trommel und Klaviertasten in Rot, Senfgelb, Türkis und Pflaume">
+      <video class="hero-film" data-demo-film muted loop playsinline controls preload="none" poster="img/noten-film-poster.webp" width="960" height="540" aria-label="Film: Papierschnitt-Instrumente auf Papier, bunte Noten schweben aus der Trompete">
+        <source src="img/noten-film.webm" type="video/webm">
+        <source src="img/noten-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <section id="finder" class="finder" aria-labelledby="finder-h">
+    <div class="f-head">
+      <h2 id="finder-h">Der Instrumentenfinder</h2>
+      <p>Es gibt keine falschen Antworten. Die Vorschläge ändern sich sofort, wenn Sie etwas anklicken.</p>
+    </div>
+    <div class="f-static">
+      <p>Wir unterrichten Klavier, Gitarre, E-Bass, Schlagzeug, Cajón, Geige, Querflöte, Ukulele, Gesang und Musikalische Früherziehung. Probestunde unter <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a>.</p>
+    </div>
+    <form class="f-form" hidden>
+      <div class="fragen">
+        <fieldset class="chips">
+          <legend>Wer möchte lernen?</legend>
+          <label><input type="radio" name="alter" value="klein"><span>Kind, 4 bis 6</span></label>
+          <label><input type="radio" name="alter" value="kind" checked><span>Kind, 7 bis 12</span></label>
+          <label><input type="radio" name="alter" value="jugend"><span>Jugendliche</span></label>
+          <label><input type="radio" name="alter" value="erw"><span>Erwachsene</span></label>
+        </fieldset>
+        <fieldset class="chips">
+          <legend>Was klingt gut? <span class="leg-klein">(mehrere möglich)</span></legend>
+          <label><input type="checkbox" name="mag" value="rhythmus"><span>Rhythmus und Trommeln</span></label>
+          <label><input type="checkbox" name="mag" value="melodie" checked><span>Melodien spielen</span></label>
+          <label><input type="checkbox" name="mag" value="singen"><span>Singen und begleiten</span></label>
+          <label><input type="checkbox" name="mag" value="band"><span>In einer Band spielen</span></label>
+          <label><input type="checkbox" name="mag" value="klassik"><span>Klassische Musik</span></label>
+        </fieldset>
+        <fieldset class="chips">
+          <legend>Wo wird geübt?</legend>
+          <label><input type="radio" name="wohnen" value="haus" checked><span>Haus, Lärm egal</span></label>
+          <label><input type="radio" name="wohnen" value="wohnung"><span>Wohnung, eher leise</span></label>
+        </fieldset>
+        <fieldset class="chips">
+          <legend>Wie viel Zeit pro Tag?</legend>
+          <label><input type="radio" name="zeit" value="10"><span>10 Minuten</span></label>
+          <label><input type="radio" name="zeit" value="20" checked><span>20 Minuten</span></label>
+          <label><input type="radio" name="zeit" value="30"><span>30 Minuten und mehr</span></label>
+        </fieldset>
+      </div>
+      <div class="ergebnis">
+        <h3 class="e-titel">Unsere Vorschläge</h3>
+        <ol class="vorschlaege" aria-live="polite"></ol>
+        <p class="e-fuss">Die Probestunde dauert 30 Minuten und ist kostenlos. Wir melden uns innerhalb von zwei Werktagen.</p>
+      </div>
+    </form>
+  </section>
+
+  <section id="kurse" class="kurse" aria-labelledby="kurse-h">
+    <h2 id="kurse-h">Kurse und Preise</h2>
+    <ul class="preise">
+      <li><h3>Einzelunterricht 30 Minuten</h3><p class="preis">78 € im Monat</p><p>Wöchentlich, feste Lehrkraft, ideal zum Einstieg.</p></li>
+      <li><h3>Einzelunterricht 45 Minuten</h3><p class="preis">112 € im Monat</p><p>Für Fortgeschrittene und Erwachsene mit Zeit.</p></li>
+      <li><h3>Gruppe oder Band</h3><p class="preis">49 € im Monat</p><p>Drei bis fünf Leute, 60 Minuten, einmal pro Woche.</p></li>
+      <li><h3>Musikalische Früherziehung</h3><p class="preis">39 € im Monat</p><p>Für Kinder von 4 bis 6, mit Liedern, Trommeln und Glockenspiel.</p></li>
+    </ul>
+    <p class="hinweis">Monatlich kündbar, Ferien sind unterrichtsfrei. Geschwister zahlen 10 % weniger.</p>
+  </section>
+
+  <section id="haus" class="haus" aria-labelledby="haus-h">
+    <h2 id="haus-h">Das Haus</h2>
+    <p>Zwölf Räume in einer alten Brauerei, ein Saal für Vorspiele und ein Bandraum im Keller. Vierzehn Lehrkräfte, die selbst auf Bühnen stehen.</p>
+    <div class="adresse">
+      <p><strong>Tonleiter Musikschule</strong><br>Andreasstraße 00, 99084 Erfurt</p>
+      <p>Büro Mo bis Fr 14 bis 18 Uhr<br>Unterricht Mo bis Sa</p>
+      <p><a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a><br><a href="mailto:hallo@tonleiter.example">hallo@tonleiter.example</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Tonleiter Musikschule · Erfurt</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="finder.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

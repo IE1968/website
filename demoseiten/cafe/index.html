@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Café Hanne – Kaffeehaus in Freiburg (Demoseite)</title>
+<meta name="description" content="Demoseite Café von Erlebniswerk. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#fbf4e9">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Café <em>Hanne</em></a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#karte">Karte</a></li>
+      <li><a href="#kuchen">Kuchen</a></li>
+      <li><a href="#besuch">Besuch</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <h1 id="h1">Guter Kaffee braucht Zeit. Sie dürfen sich welche nehmen.</h1>
+      <p class="lead">Kaffeehaus und kleine Rösterei in Freiburg-Wiehre. Wir rösten zweimal pro Woche hinten im Laden, backen jeden Morgen selbst und haben kein WLAN-Passwort an der Wand. Dafür Fensterplätze.</p>
+      <p class="open-now"><span class="dot" aria-hidden="true"></span> Heute bis 18 Uhr geöffnet</p>
+    </div>
+    <figure class="tasse">
+      <img src="img/tasse-1200.webp" srcset="img/tasse-700.webp 700w, img/tasse-1200.webp 1200w" sizes="(min-width: 50em) 38vw, 92vw" width="1200" height="1200" alt="Holzschnitt-Zeichnung: Cappuccino in einer Steingut-Tasse mit Latte-Art-Herz, daneben ein Stück Gugelhupf und Kaffeebohnen, dahinter ein kleiner Trommelröster.">
+      <svg viewBox="0 0 2048 2048" aria-hidden="true" focusable="false">
+        <defs><mask id="kaffee" maskUnits="userSpaceOnUse" x="0" y="0" width="2048" height="2048"><rect class="b b1" x="386" y="852" width="638" height="235" fill="#fff"/></mask></defs>
+        <image href="img/tasse-farbe.webp" x="386" y="852" width="638" height="235" mask="url(#kaffee)"/>
+        <g class="dampf"><path pathLength="1" d="M610 830 C560 760 660 700 610 630 S600 530 640 470"/><path pathLength="1" d="M705 815 C655 735 760 680 705 600 S700 490 735 420"/><path pathLength="1" d="M800 830 C755 765 850 705 805 635 S800 545 835 490"/></g>
+      </svg>
+    </figure>
+  </section>
+
+  <section id="karte" class="drinks" aria-labelledby="karte-h">
+    <h2 id="karte-h">Getränke</h2>
+    <p class="sub">Unsere Hausmischung „Wiehre“ kommt aus Kolumbien und Brasilien. Hafer- oder Mandeldrink ohne Aufpreis.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Getränkepreise, seitlich verschiebbar">
+      <table class="sizes">
+        <caption class="vh">Getränkepreise nach Größe</caption>
+        <thead>
+          <tr><th scope="col">Getränk</th><th scope="col"><span class="cupsz s" aria-hidden="true"></span>Tasse</th><th scope="col"><span class="cupsz m" aria-hidden="true"></span>Becher</th><th scope="col"><span class="cupsz l" aria-hidden="true"></span>Zum Mitnehmen</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Espresso</th><td>2,40</td><td>–</td><td>2,40</td></tr>
+          <tr><th scope="row">Cappuccino</th><td>3,60</td><td>4,40</td><td>4,20</td></tr>
+          <tr><th scope="row">Flat White</th><td>4,10</td><td>–</td><td>4,10</td></tr>
+          <tr><th scope="row">Filterkaffee <small>wechselnde Bohne</small></th><td>3,20</td><td>3,90</td><td>3,60</td></tr>
+          <tr><th scope="row">Kakao <small>mit echter Schokolade</small></th><td>3,80</td><td>4,60</td><td>4,40</td></tr>
+          <tr><th scope="row">Tee <small>lose, im Kännchen</small></th><td>3,40</td><td>–</td><td>3,40</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cup-note">Eigener Becher mitgebracht? 30 Cent zurück.</p>
+  </section>
+
+  <section id="kuchen" class="cakes" aria-labelledby="kuchen-h">
+    <h2 id="kuchen-h">Heute aus dem Ofen</h2>
+    <ul class="cake-list">
+      <li class="c1"><h3>Käsekuchen</h3><p>mit Mürbeteig, ohne Boden-Ausrede</p><p class="price">4,20 €</p></li>
+      <li class="c2"><h3>Zwetschgen&shy;datschi</h3><p>mit Streuseln, auf Wunsch mit Sahne</p><p class="price">4,50 €</p></li>
+      <li class="c3"><h3>Schoko-Tarte</h3><p>vegan, mit Meersalz</p><p class="price">4,80 €</p></li>
+      <li class="c4"><h3>Croissant</h3><p>Butter, bis 11 Uhr warm</p><p class="price">2,60 €</p></li>
+    </ul>
+    <p class="breakfast"><strong>Frühstück</strong> bis 13 Uhr, am Wochenende bis 14 Uhr. Die Karte liegt am Tisch.</p>
+  </section>
+
+  <section id="besuch" class="visit" aria-labelledby="besuch-h">
+    <img class="ph" src="img/fensterplatz-1200.webp" srcset="img/fensterplatz-700.webp 700w, img/fensterplatz-1200.webp 1200w" sizes="(min-width: 50em) 45vw, 92vw" width="1200" height="900" loading="lazy" decoding="async" alt="Fensterplatz im Café: Holztisch am Sprossenfenster mit Cappuccino und Zwetschgendatschi, hinten die Theke mit Kuchenvitrine und Röster.">
+    <video class="ph ph-film" data-demo-film muted loop playsinline controls preload="none" poster="img/fensterplatz-700.webp" width="576" height="720" aria-label="Kurzer Film: Dampf steigt aus einem Cappuccino am Fensterplatz, dahinter die Theke">
+      <source src="img/fensterplatz.webm" type="video/webm">
+      <source src="img/fensterplatz.mp4" type="video/mp4">
+    </video>
+    <div>
+      <h2 id="besuch-h">Besuch</h2>
+      <dl class="hours">
+        <div><dt>Montag bis Freitag</dt><dd>7:30 – 18 Uhr</dd></div>
+        <div><dt>Samstag, Sonntag</dt><dd>9 – 18 Uhr</dd></div>
+      </dl>
+      <p>Günterstalstraße 00, 79100 Freiburg<br>Straßenbahn 2, Haltestelle Holbeinstraße</p>
+      <p>Bohnen zum Mitnehmen, 250 g ab 9,50 €. Gruppen ab 8 Personen bitte vorher anrufen: <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Café Hanne · Freiburg</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

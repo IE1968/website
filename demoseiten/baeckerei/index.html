@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Bäckerei Kornfeld – Handwerksbäckerei in Kassel (Demoseite)</title>
+<meta name="description" content="Demoseite Bäckerei von Erlebniswerk mit Vorbestellung für Brötchen, Brot und Torten. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#f8f1e4">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/alegreya-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/alegreya-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Bäckerei <b>Kornfeld</b></a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#ofen">Ofenzeiten</a></li>
+      <li><a href="#bestellen">Vorbestellen</a></li>
+      <li><a href="#laden">Läden</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <p class="kicker">Handwerksbäckerei in dritter Generation</p>
+      <h1 id="h1">Um drei Uhr fängt unser Tag an.</h1>
+      <p class="lead">Sauerteig, der zwei Tage reift. Brötchen ohne Fertigmischung. Und Torten, die wir erst backen, wenn Sie sie bestellt haben. Damit morgen früh nichts weggeworfen wird.</p>
+      <p class="actions"><a class="btn" href="#bestellen">Für morgen vorbestellen</a></p>
+    </div>
+    <figure class="ofen">
+      <img src="img/ofen-1200.webp" srcset="img/ofen-700.webp 700w, img/ofen-1200.webp 1200w" sizes="(min-width: 56em) 46vw, 92vw" width="1200" height="1200" alt="Zeichnung: Bäcker zieht mit einem langen Schieber Brotlaibe aus dem Steinofen, daneben Körbe mit Brötchen">
+      <video class="hero-film" data-demo-film muted loop playsinline controls preload="none" poster="img/ofen-film-poster.webp" width="960" height="540" aria-label="Kurzer Film ohne Ton: Brote werden mit dem Holzschieber aus dem Steinofen gezogen, daneben Körbe mit Brötchen und Brezeln">
+        <source src="img/ofen-film.webm" type="video/webm">
+        <source src="img/ofen-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <section id="ofen" class="oven" aria-labelledby="ofen-h">
+    <h2 id="ofen-h">Wann kommt was aus dem Ofen?</h2>
+    <ol class="zeiten">
+      <li><time>5:30</time><p>Brötchen, Brezeln, Croissants</p></li>
+      <li><time>7:00</time><p>Roggen- und Dinkelbrote</p></li>
+      <li><time>9:30</time><p>zweite Runde Brötchen</p></li>
+      <li><time>11:00</time><p>Blechkuchen</p></li>
+      <li><time>14:00</time><p>Brötchen für den Nachmittag</p></li>
+    </ol>
+  </section>
+
+  <section id="bestellen" class="order" aria-labelledby="bestellen-h">
+    <div class="o-head">
+      <h2 id="bestellen-h">Vorbestellen und abholen</h2>
+      <p>Bis 18 Uhr bestellt, liegt es am nächsten Morgen fertig eingetütet bereit. Torten brauchen zwei Tage Vorlauf.</p>
+    </div>
+    <p class="o-static">Vorbestellen können Sie telefonisch unter <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a> oder direkt im Laden. Brötchen ab 0,55 €, Brote ab 4,20 €, ganze Torten ab 39 €.</p>
+    <form class="o-form" hidden>
+      <div class="sorten">
+        <fieldset>
+          <legend>Brötchen und Gebäck</legend>
+          <div class="item" data-preis="0.55" data-name="Kaiserbrötchen"><span class="nm">Kaiserbrötchen</span><span class="pr">0,55 €</span></div>
+          <div class="item" data-preis="0.80" data-name="Körnerbrötchen"><span class="nm">Körnerbrötchen</span><span class="pr">0,80 €</span></div>
+          <div class="item" data-preis="0.90" data-name="Laugenbrezel"><span class="nm">Laugenbrezel</span><span class="pr">0,90 €</span></div>
+          <div class="item" data-preis="1.40" data-name="Butter-Croissant"><span class="nm">Butter-Croissant</span><span class="pr">1,40 €</span></div>
+        </fieldset>
+        <fieldset>
+          <legend>Brot</legend>
+          <div class="item" data-preis="4.20" data-name="Roggenmischbrot 750 g"><span class="nm">Roggenmischbrot <small>750 g</small></span><span class="pr">4,20 €</span></div>
+          <div class="item" data-preis="5.40" data-name="Dinkelvollkorn 750 g"><span class="nm">Dinkelvollkorn <small>750 g</small></span><span class="pr">5,40 €</span></div>
+          <div class="item" data-preis="5.90" data-name="Kasseler Bauernbrot 1 kg"><span class="nm">Kasseler Bauernbrot <small>1 kg</small></span><span class="pr">5,90 €</span></div>
+        </fieldset>
+        <fieldset>
+          <legend>Torten, ganz <small>(2 Tage Vorlauf)</small></legend>
+          <div class="item torte" data-preis="46" data-name="Schwarzwälder Kirschtorte"><span class="nm">Schwarzwälder Kirsch <small>16 Stück</small></span><span class="pr">46 €</span></div>
+          <div class="item torte" data-preis="39" data-name="Käsesahnetorte"><span class="nm">Käsesahne <small>16 Stück</small></span><span class="pr">39 €</span></div>
+          <div class="item torte" data-preis="54" data-name="Geburtstagstorte mit Schrift"><span class="nm">Geburtstagstorte mit Schrift <small>12 Stück</small></span><span class="pr">54 €</span></div>
+        </fieldset>
+      </div>
+      <div class="tuete">
+        <p class="t-h">Ihre Tüte</p>
+        <ul class="t-list" aria-live="polite"></ul>
+        <p class="t-sum">Summe <output class="t-total">0,00 €</output></p>
+        <label class="t-feld">Abholen am <select class="t-tag" name="tag"></select></label>
+        <label class="t-feld">Laden <select class="t-laden" name="laden"><option>Friedrich-Ebert-Straße</option><option>Wilhelmshöher Allee</option></select></label>
+        <p class="t-hinweis" role="status"></p>
+        <p><a class="btn t-mail" href="mailto:bestellung@baeckerei-kornfeld.example">Bestellung per E-Mail senden</a></p>
+        <p class="t-small">Bezahlt wird beim Abholen, bar oder mit Karte.</p>
+      </div>
+    </form>
+  </section>
+
+  <section id="laden" class="shops" aria-labelledby="laden-h">
+    <h2 id="laden-h">Unsere zwei Läden</h2>
+    <div class="shop-grid">
+      <article>
+        <h3>Friedrich-Ebert-Straße</h3>
+        <p>Friedrich-Ebert-Straße 00, 34119 Kassel<br>mit Backstube und Café-Ecke</p>
+        <p class="h">Mo bis Fr 6 bis 18 Uhr · Sa 6 bis 14 Uhr · So 7 bis 11 Uhr</p>
+      </article>
+      <article>
+        <h3>Wilhelmshöher Allee</h3>
+        <p>Wilhelmshöher Allee 00, 34117 Kassel<br>an der Haltestelle Kirchweg</p>
+        <p class="h">Mo bis Fr 6 bis 18:30 Uhr · Sa 6:30 bis 13 Uhr</p>
+      </article>
+    </div>
+    <p class="call">Telefon für Bestellungen <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Bäckerei Kornfeld · Kassel-Vorderer Westen</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="bestellung.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

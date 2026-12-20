@@ -1,0 +1,156 @@
+/* Vey Haute Coiffure – Garderobenspiegel. Gloock + Jost.
+   Aubergine #23111d, Aubergine hell #2f1828, Puder #f6ebe6 (16:1 auf Aubergine), Pfingstrose #eaa9bc (9,4:1), Lichtgelb #ffe7a3 nur für Glühbirnen, Grau-Rosé #cdb6c0 (9,7:1) */
+@font-face { font-family: "Gloock"; src: url("../fonts/gloock.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Jost"; src: url("../fonts/jost.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+:root { --aub: #23111d; --aub2: #2f1828; --line: #5a3a4f; --puder: #f6ebe6; --rose: #eaa9bc; --licht: #ffe7a3; --mute: #cdb6c0; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--aub); color: var(--puder); font: 400 1.0625rem/1.65 "Jost", system-ui, sans-serif; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--licht); outline-offset: 3px; }
+h1, h2 { font-family: "Gloock", Georgia, serif; font-weight: 400; margin: 0; line-height: 1.05; letter-spacing: .01em; }
+h3 { margin: 0; font-weight: 600; font-size: 1.15rem; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; padding: 1rem var(--pad); border-bottom: 1px solid var(--line); }
+.brand { text-decoration: none; display: flex; align-items: baseline; gap: .75rem; }
+.mark { font: 400 2.1rem/1 "Gloock", serif; color: var(--rose); }
+.sub { font-size: .95rem; color: var(--mute); }
+.top ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+.top nav a { display: inline-block; padding: .55rem 0; text-decoration: none; border-bottom: 1px solid transparent; }
+.top nav a:hover { border-bottom-color: var(--rose); }
+.top-call { font-weight: 600; text-decoration: none; padding: .6rem 1.1rem; border: 1px solid var(--rose); border-radius: 99px; white-space: nowrap; }
+.top-call:hover { background: var(--rose); color: var(--aub); }
+
+.hero { display: grid; gap: 3rem; align-items: center; padding: clamp(2.5rem, 7vw, 6rem) var(--pad) clamp(3rem, 7vw, 6rem); }
+.hero h1 { font-size: clamp(2.6rem, 7.2vw, 6.2rem); max-width: 11ch; }
+.lead { max-width: 36rem; margin: 1.75rem 0 0; font-size: clamp(1.1rem, 1.6vw, 1.3rem); color: var(--puder); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin: 2.25rem 0 0; }
+.btn { display: inline-block; padding: .95rem 1.6rem; background: var(--rose); color: var(--aub); font-weight: 600; text-decoration: none; border-radius: 99px; }
+.btn:hover { background: var(--puder); }
+.link { display: inline-block; padding: .5rem 0; text-underline-offset: .3em; text-decoration-color: var(--rose); }
+
+/* Garderobenspiegel: Glühbirnen gehen nacheinander an, dann wird das Spiegelbild hell */
+.spiegel { position: relative; margin: 0; width: min(100%, 30rem); justify-self: center; padding: clamp(1.1rem, 3vw, 1.6rem); background: linear-gradient(145deg, #3d2235, #1a0c16); border-radius: 1.25rem; box-shadow: 0 2rem 4rem -2rem #000, inset 0 0 0 1px #6b4560; }
+.glas { position: relative; overflow: hidden; border-radius: .5rem; aspect-ratio: 3 / 4; background: #120910; }
+.glas img { width: 100%; height: 100%; object-fit: cover; filter: brightness(.38) saturate(.7); animation: licht-an 1.6s ease-out 2.4s forwards; }
+.glas::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 40%, rgba(255,255,255,.08) 48%, transparent 56%); pointer-events: none; }
+@keyframes licht-an { to { filter: none; } }
+.birnen { position: absolute; inset: clamp(.55rem, 1.5vw, .8rem); pointer-events: none; }
+.birnen i { position: absolute; width: clamp(.8rem, 2.2vw, 1.15rem); aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: radial-gradient(circle at 35% 35%, #fff 0 18%, #6e5a4a 60%, #4a3a30); box-shadow: none; animation: birne .35s ease-out forwards; }
+@keyframes birne { to { background: radial-gradient(circle at 35% 35%, #fff 0 22%, var(--licht) 55%, #f0c96a); box-shadow: 0 0 .6rem .15rem rgba(255,231,163,.75), 0 0 1.8rem .4rem rgba(255,231,163,.3); } }
+.birnen i:nth-child(1) { left: 0%; top: 92%; animation-delay: 0.40s; }
+.birnen i:nth-child(2) { left: 0%; top: 74%; animation-delay: 0.53s; }
+.birnen i:nth-child(3) { left: 0%; top: 56%; animation-delay: 0.66s; }
+.birnen i:nth-child(4) { left: 0%; top: 38%; animation-delay: 0.79s; }
+.birnen i:nth-child(5) { left: 0%; top: 20%; animation-delay: 0.92s; }
+.birnen i:nth-child(6) { left: 12%; top: 0%; animation-delay: 1.05s; }
+.birnen i:nth-child(7) { left: 31%; top: 0%; animation-delay: 1.18s; }
+.birnen i:nth-child(8) { left: 50%; top: 0%; animation-delay: 1.31s; }
+.birnen i:nth-child(9) { left: 69%; top: 0%; animation-delay: 1.44s; }
+.birnen i:nth-child(10) { left: 88%; top: 0%; animation-delay: 1.57s; }
+.birnen i:nth-child(11) { left: 100%; top: 20%; animation-delay: 1.70s; }
+.birnen i:nth-child(12) { left: 100%; top: 38%; animation-delay: 1.83s; }
+.birnen i:nth-child(13) { left: 100%; top: 56%; animation-delay: 1.96s; }
+.birnen i:nth-child(14) { left: 100%; top: 74%; animation-delay: 2.09s; }
+.birnen i:nth-child(15) { left: 100%; top: 92%; animation-delay: 2.22s; }
+@media (prefers-reduced-motion: reduce) {
+  .glas img { filter: none; }
+  .birnen i { background: radial-gradient(circle at 35% 35%, #fff 0 22%, var(--licht) 55%, #f0c96a); box-shadow: 0 0 .6rem .15rem rgba(255,231,163,.75), 0 0 1.8rem .4rem rgba(255,231,163,.3); }
+}
+
+section h2 { font-size: clamp(2rem, 4.6vw, 3.4rem); }
+.slots, .prices, .works, .team, .visit { padding: clamp(3rem, 8vw, 6rem) var(--pad); }
+.slots { background: var(--aub2); }
+.slots-head { display: grid; gap: 1rem 4rem; align-items: end; }
+.slots-head p { margin: 0; max-width: 40rem; color: var(--mute); }
+.days { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.days > li { background: var(--aub2); padding: 1.25rem; }
+.days h3 { font-weight: 500; color: var(--rose); margin-bottom: .9rem; }
+.times { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.times a { display: inline-block; min-width: 4.5rem; text-align: center; padding: .6rem .8rem; border: 1px solid var(--rose); border-radius: 99px; text-decoration: none; font-weight: 600; font-variant-numeric: tabular-nums; }
+.times a:hover { background: var(--rose); color: var(--aub); }
+.full { margin: 0; color: var(--mute); font-style: italic; padding: .6rem 0; }
+
+.prices-note { max-width: 40rem; color: var(--mute); margin: 1rem 0 0; }
+.price-cols { display: grid; gap: 2.5rem 4rem; margin-top: 2.5rem; }
+.price-cols h3 { font: 400 1.6rem/1.2 "Gloock", serif; color: var(--rose); padding-bottom: .6rem; border-bottom: 1px solid var(--rose); }
+.plist { margin: 0; }
+.plist > div { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+.plist dt { grid-column: 1; }
+.plist dd { margin: 0; }
+.plist .d { grid-column: 1; grid-row: 2; font-size: .9rem; color: var(--mute); }
+.plist .p { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.small { margin: 2rem 0 0; font-size: .9rem; color: var(--mute); }
+
+.works { background: var(--aub2); }
+.works-note { max-width: 40rem; color: var(--mute); margin: 1rem 0 0; }
+.vn-grid { display: grid; gap: 2.5rem; margin-top: 2.5rem; }
+.vn { margin: 0; position: relative; }
+.vn-in { position: absolute; z-index: 3; top: 1rem; left: 1rem; width: 10.5rem; height: 2.5rem; margin: 0; opacity: 0; cursor: pointer; }
+.vn-label { position: absolute; z-index: 2; top: 1rem; left: 1rem; display: inline-flex; align-items: center; gap: .6rem; padding: .55rem 1rem .55rem .6rem; background: rgba(35,17,29,.88); border-radius: 99px; cursor: pointer; font-weight: 600; }
+.vn-label::before { content: ""; width: 2.4rem; height: 1.4rem; border-radius: 99px; background: var(--line); box-shadow: inset 0 0 0 2px var(--rose); transition: background-color .2s; }
+.vn-label::after { content: ""; position: absolute; left: .85rem; top: 50%; width: 1rem; height: 1rem; margin-top: -.5rem; border-radius: 50%; background: var(--puder); transition: transform .2s; }
+.vn:has(.vn-in:checked) .vn-label::before { background: var(--rose); }
+.vn:has(.vn-in:checked) .vn-label::after { transform: translateX(1rem); background: var(--aub); }
+.vn:has(.vn-in:focus-visible) .vn-label { outline: 3px solid var(--licht); outline-offset: 3px; }
+.vn-pics img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: .75rem; }
+.vn-pics .vor { display: none; }
+.vn:has(.vn-in:checked) .vor { display: block; }
+.vn:has(.vn-in:checked) .nach { display: none; }
+.vn figcaption { margin-top: .9rem; color: var(--mute); }
+.vn figcaption strong { color: var(--puder); font-weight: 600; }
+
+.people { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; gap: 2.5rem 2rem; }
+.people img { width: 100%; max-width: 22rem; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50% 50% .75rem .75rem; margin-bottom: 1.25rem; }
+.role { margin: .2rem 0 .6rem; color: var(--rose); }
+.people p:last-child { margin: 0; color: var(--mute); max-width: 34rem; }
+
+.visit { display: grid; gap: 2.5rem 5rem; align-items: center; background: var(--aub2); }
+.visit-pic { width: 100%; max-width: 26rem; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 1.25rem; }
+.call a { display: inline-block; margin: 1rem 0 1.5rem; font: 400 clamp(2rem, 5vw, 3.2rem)/1.1 "Gloock", serif; color: var(--rose); text-decoration: none; border-bottom: 2px solid var(--rose); padding-bottom: .2rem; }
+.hours { margin: 0 0 1.5rem; max-width: 28rem; }
+.hours div { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.hours dt { color: var(--mute); }
+.hours dd { margin: 0; text-align: right; }
+.visit-text > p:last-child { margin: 0; color: var(--mute); }
+
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.5rem var(--pad); border-top: 1px solid var(--line); font-size: .9rem; color: var(--mute); }
+.foot p { margin: 0; }
+.foot a { margin-left: 1.25rem; display: inline-block; padding: .4rem 0; color: var(--puder); }
+
+@media (min-width: 48em) {
+  .vn-grid { grid-template-columns: 1fr 1fr; }
+  .people { grid-template-columns: repeat(3, 1fr); }
+  .slots-head { grid-template-columns: auto 1fr; }
+}
+@media (min-width: 56em) {
+  .hero { grid-template-columns: 1.15fr 1fr; }
+  .price-cols { grid-template-columns: repeat(3, 1fr); }
+  .visit { grid-template-columns: minmax(16rem, 26rem) 1fr; }
+}
+
+/* Film im Spiegel: blendet ein, wenn die Birnen leuchten (ohne JavaScript, CSP erlaubt kein Skript) */
+.glas-film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: film-an 1.4s ease-out 3.6s forwards; }
+@keyframes film-an { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .glas-film { display: none; } }
+@media print { .glas-film { display: none; } }
+/* Besuch zusammenstellen (Erlebniswerk, 16.12.) */
+.plan[hidden] { display: none; }
+.plan { margin-top: 3rem; padding: clamp(1.25rem, 4vw, 2.25rem); border: 1px solid var(--line); border-radius: 1.25rem; background: var(--aub2); box-shadow: 0 0 0 1px rgba(255,231,163,.08), 0 2rem 4rem -2rem rgba(0,0,0,.6); }
+.plan h3 { font-family: "Gloock", Georgia, serif; font-weight: 400; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.plan-hint { color: var(--mute); margin: .5rem 0 1.5rem; max-width: 40rem; }
+.plan-cols { display: grid; gap: 1.5rem 2.5rem; }
+@media (min-width: 50em) { .plan-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.plan fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: .15rem; }
+.plan legend { font-weight: 600; color: var(--rose); margin-bottom: .4rem; padding: 0; }
+.plan label { display: flex; align-items: center; gap: .6rem; min-height: 44px; cursor: pointer; }
+.plan input { width: 1.15rem; height: 1.15rem; accent-color: var(--rose); flex: none; }
+.plan-out { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1.5rem; margin: 1.75rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.plan-time { font-size: 1.1rem; }
+.plan-sum { font-family: "Gloock", Georgia, serif; font-size: clamp(2rem, 5vw, 3rem); line-height: 1; color: var(--rose); }
+.plan-go { margin: 1rem 0 0; }
+.plan-go a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: .25em; text-decoration-color: var(--rose); }
+.plan fieldset { align-content: start; }
+
+/* HIG-Korrektur 16.12.2026: Menüpunkte mindestens 44 × 44 px */
+.top nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
+.link { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; }
+.call a { min-height: 44px; }

@@ -1,0 +1,124 @@
+/* Morgengold – Werkstatt bei Nacht, Goldschimmer. Cinzel + Albert Sans. Nacht #1b1916, Fläche #26221d, Elfenbein #f3ede2, Gold #d4ae5c (auf Nacht 8,6:1), Grau #b9b0a2 */
+@font-face { font-family: "Cinzel"; src: url("../fonts/cinzel-var.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Albert Sans"; src: url("../fonts/albert-sans-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --nacht: #1b1916; --flaeche: #26221d; --flaeche2: #312c25; --elfenbein: #f3ede2; --gold: #d4ae5c; --grau: #b9b0a2; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--nacht); color: var(--elfenbein); font: 400 1.0625rem/1.65 "Albert Sans", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--gold); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Cinzel", "Trajan Pro", serif; font-weight: 500; margin: 0; line-height: 1.1; letter-spacing: .02em; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .3rem 1.5rem; padding: .9rem var(--pad); border-bottom: 1px solid #3d362d; }
+.brand { font: 600 1.5rem/1 "Cinzel", serif; letter-spacing: .14em; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; color: var(--gold); }
+.top ul { list-style: none; display: flex; gap: 0 1.6rem; margin: 0; padding: 0; flex-wrap: wrap; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; letter-spacing: .06em; }
+.top li a:hover { color: var(--gold); text-decoration: underline; }
+
+.hero { padding: clamp(2rem, 6vw, 5rem) var(--pad); display: grid; gap: 2.5rem; align-items: center; }
+.kicker { margin: 0 0 1.2rem; letter-spacing: .2em; text-transform: uppercase; font-size: .8125rem; color: var(--grau); }
+.hero h1 { font-size: clamp(2.3rem, 6.4vw, 4.6rem); max-width: 14ch; }
+.gold { color: var(--gold); }
+.lead { font-size: 1.1rem; max-width: 34rem; margin: 1.5rem 0 0; color: var(--grau); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--gold); color: var(--nacht); font-weight: 600; text-decoration: none; border: 1px solid var(--gold); letter-spacing: .04em; }
+.btn:hover { background: #e6c57d; }
+.btn.ghost { background: transparent; color: var(--elfenbein); border-color: #6b6050; }
+.btn.ghost:hover { border-color: var(--gold); background: var(--flaeche); }
+
+.werkbank { position: relative; margin: 0; overflow: hidden; border-radius: 2px; box-shadow: 0 0 0 1px #3d362d; }
+.werkbank img { width: 100%; height: auto; display: block; }
+/* Einstieg einmalig: Licht geht an wie die Werkstattlampe, ein Funkeln wandert über den Ring */
+@media (prefers-reduced-motion: no-preference) {
+  .werkbank img { animation: lampe 1.8s ease-out .2s backwards; }
+  .werkbank::after { content: ""; position: absolute; left: 43%; top: 76%; width: 5rem; height: 5rem; margin: -2.5rem 0 0 -2.5rem; background: radial-gradient(circle, rgba(255,248,220,.95) 0 6%, transparent 7%), conic-gradient(from 0deg, transparent 0 22%, rgba(255,240,200,.7) 24% 26%, transparent 28% 47%, rgba(255,240,200,.7) 49% 51%, transparent 53% 72%, rgba(255,240,200,.7) 74% 76%, transparent 78% 97%, rgba(255,240,200,.7) 99%); border-radius: 50%; opacity: 0; transform: scale(.2) rotate(0); animation: funkeln 1.2s ease-out 1.8s forwards; pointer-events: none; z-index: 3; mask: radial-gradient(circle, #000 20%, transparent 70%); }
+  .hero h1 .gold { display: inline-block; background: linear-gradient(100deg, var(--gold) 40%, #fff6dc 50%, var(--gold) 60%) 100% 0 / 300% 100% no-repeat; -webkit-background-clip: text; background-clip: text; color: transparent; animation: schimmer 1.6s ease-in-out 1s forwards; }
+}
+@keyframes lampe { from { filter: brightness(.2) saturate(.4); } 40% { filter: brightness(.35) saturate(.6); } 55% { filter: brightness(1.1); } to { filter: none; } }
+@keyframes funkeln { 0% { opacity: 0; transform: scale(.2) rotate(0); } 40% { opacity: 1; transform: scale(1) rotate(25deg); } 100% { opacity: 0; transform: scale(.6) rotate(60deg); } }
+@keyframes schimmer { to { background-position: 0 0; } }
+
+.ring { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--flaeche); }
+.ring h2, .werkstatt h2, .besuch h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
+.r-head p { max-width: 40rem; color: var(--grau); margin: .8rem 0 0; }
+.r-static { margin-top: 1.5rem; }
+.r-form:not([hidden]) { display: grid; gap: 2rem; margin-top: 2.5rem; }
+.r-bild { background: radial-gradient(ellipse at 50% 40%, #3a332a, #1b1916 70%); border-radius: 4px; padding: 1.5rem 1rem 1rem; text-align: center; }
+.r-svg { width: min(100%, 22rem); height: auto; display: block; margin: 0 auto; }
+.r-svg .schatten { fill: rgba(0,0,0,.45); }
+.r-svg .band { fill: none; stroke-width: var(--bw, 16px); }
+.r-svg .kante { fill: none; stroke: rgba(255,255,255,.35); stroke-width: 1.2; display: none; }
+.r-svg.kante .kante { display: inline; }
+.r-svg.flach .band { stroke-linecap: butt; }
+.r-svg.gewoelbt .band { filter: drop-shadow(0 2px 0 rgba(0,0,0,.35)); }
+.r-svg .gravur { font: italic 600 9px "Albert Sans", sans-serif; fill: rgba(40,30,15,.75); letter-spacing: .06em; }
+.r-svg .stein { display: none; }
+.r-svg.mit-stein .stein { display: inline; }
+.r-svg .fassung { fill: var(--m2); }
+.r-svg .kristall { fill: #f4fbff; stroke: #cfe3ef; stroke-width: .8; }
+.r-svg.saphir .kristall { fill: #2b4bb0; stroke: #7d97e0; }
+.r-svg .funkel { fill: none; stroke: #fff8e0; stroke-width: 1.6; stroke-linecap: round; opacity: .9; }
+.r-svg.saphir .funkel { opacity: .5; }
+.r-svg.gelb { --m1: #a7802f; --m2: #e7c46c; --m3: #fff1c2; }
+.r-svg.weiss { --m1: #8f8f8a; --m2: #dcdcd4; --m3: #ffffff; }
+.r-svg.rose { --m1: #a5674f; --m2: #e3a98c; --m3: #fde1d3; }
+.r-svg.silber { --m1: #7f8488; --m2: #c9ced2; --m3: #f6f8fa; }
+.r-svg.platin { --m1: #6f7275; --m2: #b7bbbd; --m3: #eef0f1; }
+@media (prefers-reduced-motion: no-preference) { .r-svg .band { transition: stroke-width .3s; } .r-svg.mit-stein .funkel { animation: blink 1.2s ease-out 1; } }
+@keyframes blink { from { opacity: 0; } 50% { opacity: 1; } }
+.r-name { margin: .6rem 0 0; font-family: "Cinzel", serif; letter-spacing: .06em; color: var(--gold); }
+
+.r-wahl { display: grid; gap: 1.8rem; }
+fieldset { border: 0; margin: 0; padding: 0; }
+legend, .breite > label, .gravurfeld > label { font: 500 1.15rem/1.2 "Cinzel", serif; letter-spacing: .06em; margin-bottom: .8rem; display: block; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chips legend { width: 100%; }
+.chips label { position: relative; cursor: pointer; }
+.chips input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.chips label > span { display: inline-flex; align-items: center; gap: .55rem; min-height: 48px; padding: .3rem 1.1rem; border: 1px solid #5a5044; background: var(--nacht); }
+.chips input:checked + span { border-color: var(--gold); background: var(--flaeche2); box-shadow: inset 0 0 0 1px var(--gold); }
+.chips input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 3px; }
+.m { width: 1.1rem; height: 1.1rem; border-radius: 50%; }
+.m.gelb { background: linear-gradient(135deg, #a7802f, #fff1c2 50%, #e7c46c); }
+.m.weiss { background: linear-gradient(135deg, #8f8f8a, #fff 50%, #dcdcd4); }
+.m.rose { background: linear-gradient(135deg, #a5674f, #fde1d3 50%, #e3a98c); }
+.m.silber { background: linear-gradient(135deg, #7f8488, #f6f8fa 50%, #c9ced2); }
+.m.platin { background: linear-gradient(135deg, #6f7275, #eef0f1 50%, #b7bbbd); }
+.breite output { font-family: "Albert Sans", sans-serif; color: var(--gold); font-variant-numeric: tabular-nums; font-weight: 700; }
+input[type=range] { width: 100%; max-width: 30rem; height: 44px; accent-color: var(--gold); margin: 0; }
+input[type=text] { font: inherit; width: 100%; max-width: 24rem; min-height: 50px; padding: .5rem .8rem; background: var(--nacht); color: var(--elfenbein); border: 1px solid #6b6050; }
+.klein { margin: .4rem 0 0; color: var(--grau); font-size: .9375rem; }
+
+.r-beleg { border: 1px solid var(--gold); padding: 1.4rem 1.5rem; }
+.r-preis { margin: 0; font-size: 1.1rem; }
+.r-preis b { display: block; font-size: clamp(2.2rem, 5vw, 3rem); color: var(--gold); font-variant-numeric: tabular-nums; line-height: 1.15; }
+.r-text { margin: .6rem 0 0; color: var(--grau); }
+.r-actions { margin: 0; }
+
+.werkstatt { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.schritte { list-style: none; counter-reset: s; margin: 2rem 0 0; padding: 0; display: grid; gap: 1.5rem; }
+.schritte li { counter-increment: s; border-top: 1px solid #5a5044; padding-top: 1.2rem; }
+.schritte li::before { content: counter(s, upper-roman); font-family: "Cinzel", serif; color: var(--gold); font-size: 1.1rem; }
+.schritte h3 { font-size: 1.4rem; margin-top: .3rem; }
+.schritte p { margin: .5rem 0 0; color: var(--grau); }
+
+.besuch { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--flaeche); }
+.adresse { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.adresse p { margin: 0; }
+.adresse a { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (min-width: 40em) { .schritte { grid-template-columns: 1fr 1fr; } .adresse { display: flex; flex-wrap: wrap; gap: 1rem 3rem; } }
+@media (min-width: 60em) {
+  .hero { grid-template-columns: 1fr 1fr; }
+  .r-form:not([hidden]) { grid-template-columns: .9fr 1.1fr; align-items: start; }
+  .r-bild { grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 1.5rem; }
+  .r-wahl, .r-beleg, .r-actions { grid-column: 2; }
+  .schritte { grid-template-columns: repeat(4, 1fr); }
+}
+.r-svg .s1 { stop-color: var(--m1); } .r-svg .s2 { stop-color: var(--m2); } .r-svg .s3 { stop-color: var(--m3); }
+.r-gravur { margin: .3rem 0 0; font-style: italic; color: var(--elfenbein); letter-spacing: .04em; }
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.werkbank { position: relative; }
+.werkbank .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 3.2s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .werkbank .hero-film { display: none; } }
+@media print { .werkbank .hero-film { display: none; } }

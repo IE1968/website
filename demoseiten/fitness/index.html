@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Halle 7 – Fitness und Kurse in Bochum (Demoseite)</title>
+<meta name="description" content="Demoseite Fitnessstudio von Erlebniswerk mit filterbarem Kursplan. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#0f0f0f">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Halle<b>7</b></a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#plan">Kursplan</a></li>
+      <li><a href="#preise">Mitgliedschaft</a></li>
+      <li><a href="#halle">Die Halle</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <figure class="lok">
+      <img src="img/halle-1200.webp" srcset="img/halle-700.webp 700w, img/halle-1200.webp 1200w" sizes="100vw" width="1600" height="900" alt="Zeichnung: alte Lokhalle mit Stahlträgern und hohen Fenstern, darin Hantelbänke, Rudergeräte und ein Kursbereich mit Matten">
+      <video class="hero-film" data-demo-film muted playsinline controls preload="none" poster="img/halle-film-poster.webp" width="960" height="540" aria-label="Kurzer Film ohne Ton, fünf Sekunden: Sonnenlicht fällt durch die Bogenfenster der Lokhalle auf Hantelbänke, an einer Säule leuchtet die grüne Neonröhre">
+        <source src="img/halle-film.webm" type="video/webm">
+        <source src="img/halle-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+    <div class="hero-copy">
+      <h1 id="h1"><span>Training</span> <span>in der alten</span> <span>Lokhalle.</span></h1>
+      <p class="lead">1.400 Quadratmeter unter Stahlträgern von 1912. Geräte, freie Gewichte und 22 Kurse pro Woche. Geöffnet von 6 bis 23 Uhr, auch sonntags.</p>
+      <p class="actions"><a class="btn" href="#plan">Kursplan</a> <a class="btn ghost" href="#preise">Probetraining kostenlos</a></p>
+    </div>
+  </section>
+
+  <section id="plan" class="plan" aria-labelledby="plan-h">
+    <h2 id="plan-h">Kursplan</h2>
+    <p class="intro">Alle Kurse sind im Beitrag enthalten. Anmelden müssen Sie sich nicht, kommen Sie fünf Minuten vorher.</p>
+    <div class="filter" hidden>
+      <div class="f-row" role="group" aria-labelledby="f-art"><span class="f-h" id="f-art">Art</span>
+        <button type="button" aria-pressed="true" data-art="">Alle</button><button type="button" aria-pressed="false" data-art="kraft">Kraft</button><button type="button" aria-pressed="false" data-art="cardio">Ausdauer</button><button type="button" aria-pressed="false" data-art="ruhe">Mobilität</button><button type="button" aria-pressed="false" data-art="kampf">Kampfsport</button>
+      </div>
+      <div class="f-row" role="group" aria-labelledby="f-zeit"><span class="f-h" id="f-zeit">Zeit</span>
+        <button type="button" aria-pressed="true" data-zeit="">Ganzer Tag</button><button type="button" aria-pressed="false" data-zeit="frueh">bis 12 Uhr</button><button type="button" aria-pressed="false" data-zeit="abend">ab 17 Uhr</button>
+      </div>
+      <p class="f-status" role="status" aria-live="polite"></p>
+    </div>
+    <div class="woche">
+      <section class="tag" data-tag="1" aria-labelledby="t1"><h3 id="t1">Montag</h3><ul>
+        <li data-art="kraft" data-h="7"><time>7:00</time> Langhantel Basics <span>45 Min.</span></li>
+        <li data-art="ruhe" data-h="12"><time>12:15</time> Mittags-Mobility <span>30 Min.</span></li>
+        <li data-art="cardio" data-h="18"><time>18:00</time> Indoor Cycling <span>45 Min.</span></li>
+        <li data-art="kampf" data-h="19"><time>19:30</time> Boxen <span>60 Min.</span></li></ul></section>
+      <section class="tag" data-tag="2" aria-labelledby="t2"><h3 id="t2">Dienstag</h3><ul>
+        <li data-art="cardio" data-h="6"><time>6:30</time> Rudern im Takt <span>30 Min.</span></li>
+        <li data-art="kraft" data-h="17"><time>17:30</time> Kettlebell <span>45 Min.</span></li>
+        <li data-art="ruhe" data-h="19"><time>19:00</time> Yoga <span>75 Min.</span></li></ul></section>
+      <section class="tag" data-tag="3" aria-labelledby="t3"><h3 id="t3">Mittwoch</h3><ul>
+        <li data-art="kraft" data-h="9"><time>9:30</time> Rücken stark <span>45 Min.</span></li>
+        <li data-art="cardio" data-h="18"><time>18:00</time> Zirkel in der Halle <span>45 Min.</span></li>
+        <li data-art="kampf" data-h="19"><time>19:30</time> Kickboxen <span>60 Min.</span></li></ul></section>
+      <section class="tag" data-tag="4" aria-labelledby="t4"><h3 id="t4">Donnerstag</h3><ul>
+        <li data-art="kraft" data-h="7"><time>7:00</time> Langhantel Basics <span>45 Min.</span></li>
+        <li data-art="ruhe" data-h="12"><time>12:15</time> Mittags-Mobility <span>30 Min.</span></li>
+        <li data-art="cardio" data-h="18"><time>18:30</time> Indoor Cycling <span>45 Min.</span></li></ul></section>
+      <section class="tag" data-tag="5" aria-labelledby="t5"><h3 id="t5">Freitag</h3><ul>
+        <li data-art="cardio" data-h="6"><time>6:30</time> Rudern im Takt <span>30 Min.</span></li>
+        <li data-art="kraft" data-h="17"><time>17:00</time> Feierabend-Zirkel <span>45 Min.</span></li>
+        <li data-art="kampf" data-h="18"><time>18:30</time> Boxen <span>60 Min.</span></li></ul></section>
+      <section class="tag" data-tag="6" aria-labelledby="t6"><h3 id="t6">Samstag</h3><ul>
+        <li data-art="kraft" data-h="10"><time>10:00</time> Gewichtheben Technik <span>90 Min.</span></li>
+        <li data-art="ruhe" data-h="12"><time>12:00</time> Faszien und Dehnen <span>45 Min.</span></li></ul></section>
+      <section class="tag" data-tag="0" aria-labelledby="t0"><h3 id="t0">Sonntag</h3><ul>
+        <li data-art="ruhe" data-h="10"><time>10:00</time> Yoga sanft <span>75 Min.</span></li>
+        <li data-art="cardio" data-h="17"><time>17:00</time> Lauftreff am Kanal <span>60 Min.</span></li></ul></section>
+    </div>
+  </section>
+
+  <section id="preise" class="preise" aria-labelledby="preise-h">
+    <h2 id="preise-h">Mitgliedschaft</h2>
+    <ul class="tarife">
+      <li><h3>Flex</h3><p class="p">39 € <span>im Monat</span></p><p>monatlich kündbar</p></li>
+      <li class="top-t"><h3>Jahr</h3><p class="p">29 € <span>im Monat</span></p><p>12 Monate Laufzeit, danach monatlich kündbar</p></li>
+      <li><h3>Ausbildung</h3><p class="p">22 € <span>im Monat</span></p><p>Schüler, Studierende, Azubis, mit Nachweis</p></li>
+    </ul>
+    <p class="extra">Keine Aufnahmegebühr, kein Trinkflatrate-Zwang. Probetraining mit Einweisung kostenlos, einfach anrufen.</p>
+  </section>
+
+  <section id="halle" class="halle" aria-labelledby="halle-h">
+    <h2 id="halle-h">Die Halle</h2>
+    <p>Alte Lokhalle, Wasserstraße 00, 44803 Bochum. 60 Parkplätze, Fahrradkeller, Duschen mit Föhn.</p>
+    <p class="gross">Täglich 6 bis 23 Uhr</p>
+    <p class="call"><a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Halle 7 Fitness · Bochum-Ehrenfeld</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="kursplan.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

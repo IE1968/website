@@ -1,0 +1,101 @@
+/* Bäckerei Kornfeld – Mehl, Kruste, Packpapier. Alegreya + Alegreya Sans. Mehl #f8f1e4, Roggen #2b1d12 (15:1), Kruste #8a3f14 (7:1), Weizen #e2b867 nur als Fläche, Packpapier #d9bf95 */
+@font-face { font-family: "Alegreya"; src: url("../fonts/alegreya-var.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("../fonts/alegreya-var-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("../fonts/alegreya-sans-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("../fonts/alegreya-sans-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root { --mehl: #f8f1e4; --rog: #2b1d12; --krust: #8a3f14; --weizen: #e2b867; --pack: #d9bf95; --muted: #5a4a3b; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--mehl); color: var(--rog); font: 400 1.125rem/1.6 "Alegreya Sans", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--krust); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--krust); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Alegreya", Georgia, serif; margin: 0; line-height: 1.05; font-weight: 800; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; padding: 1rem var(--pad); background: var(--rog); color: var(--mehl); }
+.brand { font: italic 500 1.5rem/1 "Alegreya", serif; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.brand b { font-style: normal; font-weight: 900; margin-left: .3rem; color: var(--weizen); }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0; padding: 0; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 700; letter-spacing: .03em; }
+.top li a:hover { text-decoration: underline; text-decoration-color: var(--weizen); text-decoration-thickness: 2px; }
+.top :focus-visible { outline-color: var(--weizen); }
+
+.hero { padding: clamp(2rem, 6vw, 5rem) var(--pad); display: grid; gap: 2.5rem; align-items: center; }
+.kicker { margin: 0 0 1rem; font: italic 500 1.2rem "Alegreya", serif; color: var(--krust); }
+.hero h1 { font-size: clamp(2.8rem, 8.5vw, 6rem); letter-spacing: -.01em; max-width: 11ch; }
+.lead { font-size: 1.25rem; max-width: 34rem; margin: 1.5rem 0 0; }
+.actions { margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: .6rem 1.4rem; background: var(--krust); color: #fff; font-weight: 700; text-decoration: none; border-radius: .3rem; box-shadow: 0 3px 0 var(--rog); transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translateY(2px); box-shadow: 0 1px 0 var(--rog); }
+.ofen { margin: 0; aspect-ratio: 1; border-radius: 50% 50% .5rem .5rem; overflow: hidden; background: #efe3cc; border: 6px solid var(--rog); }
+.ofen img { width: 100%; height: 100%; object-fit: cover; }
+
+.oven { padding: clamp(3rem, 7vw, 5rem) var(--pad); background: var(--weizen); }
+.oven h2, .order h2, .shops h2 { font-size: clamp(2rem, 5vw, 3.4rem); }
+.zeiten { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: 0; border-top: 3px solid var(--rog); }
+.zeiten li { padding: 1rem 1rem 1rem 0; border-bottom: 1px solid rgba(43,29,18,.3); }
+.zeiten time { display: block; font: 900 2.2rem/1 "Alegreya", serif; font-variant-numeric: tabular-nums; }
+.zeiten p { margin: .4rem 0 0; }
+
+.order { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.o-head p { max-width: 38rem; color: var(--muted); margin: 1rem 0 0; }
+.o-static { margin: 2rem 0 0; max-width: 42rem; padding: 1.2rem 1.4rem; background: #fff; border-left: 5px solid var(--krust); }
+.o-form[hidden], .o-static[hidden] { display: none; }
+.o-form { display: grid; gap: 2rem; margin-top: 2.5rem; align-items: start; }
+.sorten { display: grid; gap: 1.5rem; }
+.sorten fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.sorten legend { font: 800 1.5rem/1.1 "Alegreya", serif; padding: 0 0 .6rem; }
+.sorten legend small { font: 400 1rem "Alegreya Sans", sans-serif; color: var(--muted); }
+.item { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .25rem 1rem; padding: .55rem 0; border-bottom: 1px dotted #b9a688; }
+.nm { font-weight: 700; }
+.nm small { font-weight: 400; color: var(--muted); font-size: .95rem; }
+.pr { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--krust); text-align: right; }
+.stepper { grid-column: 1 / -1; display: inline-flex; align-items: center; gap: .25rem; justify-self: start; }
+.stepper button { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--rog); background: #fff; color: var(--rog); font: 700 1.4rem/1 "Alegreya Sans", sans-serif; cursor: pointer; }
+.stepper button:hover { background: var(--weizen); }
+.stepper button:disabled { border-color: #b9a688; color: #8c7b66; background: transparent; cursor: not-allowed; }
+.stepper output { min-width: 2.2rem; text-align: center; font-weight: 700; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+@media (min-width: 30em) { .item { grid-template-columns: 1fr auto auto; } .stepper { grid-column: auto; } }
+
+.tuete { position: relative; background: var(--pack); padding: 2.4rem 1.5rem 1.5rem; clip-path: polygon(0 14px, 4% 0, 8% 14px, 12% 0, 16% 14px, 20% 0, 24% 14px, 28% 0, 32% 14px, 36% 0, 40% 14px, 44% 0, 48% 14px, 52% 0, 56% 14px, 60% 0, 64% 14px, 68% 0, 72% 14px, 76% 0, 80% 14px, 84% 0, 88% 14px, 92% 0, 96% 14px, 100% 0, 100% 100%, 0 100%); }
+.t-h { margin: 0; font: italic 900 1.8rem/1 "Alegreya", serif; }
+.t-list { list-style: none; padding: 0; margin: 1rem 0; min-height: 2rem; }
+.t-list li { display: flex; justify-content: space-between; gap: 1rem; padding: .3rem 0; border-bottom: 1px dashed rgba(43,29,18,.35); }
+.t-list li span:last-child { font-variant-numeric: tabular-nums; font-weight: 700; }
+.t-list .leer { color: var(--muted); border: 0; }
+.t-sum { display: flex; justify-content: space-between; align-items: baseline; font-weight: 700; margin: 0 0 1.2rem; font-size: 1.2rem; }
+.t-total { font: 900 2rem/1 "Alegreya Sans", sans-serif; font-variant-numeric: tabular-nums; }
+.t-feld { display: grid; gap: .25rem; font-weight: 700; margin-bottom: .8rem; }
+.t-feld select { font: inherit; font-weight: 400; min-height: 48px; padding: .4rem .6rem; border: 2px solid var(--rog); border-radius: .3rem; background: #fff; color: var(--rog); }
+.t-hinweis { margin: 0 0 .8rem; font-weight: 700; color: #6f2f0c; }
+.t-hinweis:empty { display: none; }
+.t-small { font-size: .95rem; margin: .8rem 0 0; color: #3e2c1d; }
+.t-mail[aria-disabled="true"] { background: #8c7b66; box-shadow: none; pointer-events: none; }
+@media (min-width: 60em) { .o-form:not([hidden]) { grid-template-columns: 1.4fr 1fr; } .tuete { position: sticky; top: 1rem; } .sorten { grid-template-columns: 1fr 1fr; } .sorten fieldset:last-child { grid-column: 1 / -1; } }
+
+.shops { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #fff; }
+.shop-grid { display: grid; gap: 1.5rem; margin-top: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.shop-grid article { padding: 1.5rem; border: 2px solid var(--rog); border-radius: 50% 50% .4rem .4rem / 2.5rem 2.5rem .4rem .4rem; }
+.shop-grid h3 { font-size: 1.6rem; }
+.shop-grid p { margin: .6rem 0 0; }
+.shop-grid .h { font-weight: 700; color: var(--krust); }
+.call { margin: 2rem 0 0; font-size: 1.2rem; }
+.call a { font: 900 clamp(1.8rem, 5vw, 2.6rem) "Alegreya", serif; display: inline-block; margin-left: .3rem; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); background: var(--rog); color: var(--mehl); font-size: .95rem; }
+.foot p { margin: 0; } .foot a { margin-right: 1.25rem; color: var(--mehl); }
+.foot :focus-visible { outline-color: var(--weizen); }
+
+@media (min-width: 56em) { .hero { grid-template-columns: 1.15fr 1fr; } }
+
+/* Einstieg: der Ofen glüht einmal auf, dann ist das Brot fertig */
+.ofen { position: relative; }
+@media (prefers-reduced-motion: no-preference) {
+  .ofen img { animation: ofen-backen 2.6s ease-out .2s both; }
+  .ofen::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 38% 46%, rgba(255,150,60,.55), rgba(255,120,40,0) 55%); mix-blend-mode: soft-light; opacity: 0; animation: ofen-glut 2.6s ease-in-out .2s both; }
+  @keyframes ofen-backen { from { filter: saturate(.25) brightness(1.08); } to { filter: none; } }
+  @keyframes ofen-glut { 0% { opacity: 0; } 45% { opacity: 1; } 100% { opacity: 0; } }
+}
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.ofen { position: relative; }
+.ofen .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 3.3s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .ofen .hero-film { display: none; } }
+@media print { .ofen .hero-film { display: none; } }

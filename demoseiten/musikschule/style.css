@@ -1,0 +1,106 @@
+/* Tonleiter Musikschule – Papierschnitt, kräftig und freundlich. Fredoka + Rubik. Grund #fff8ec, Tinte #2a1c2b, Tomate #c63a24 (auf Grund 4,9:1, nur groß oder Fläche), Tomate dunkel #a82e1b (6,4:1), Senf #f2b53a, Türkis #1d7c78 (4,8:1), Pflaume #4a2545 */
+@font-face { font-family: "Fredoka"; src: url("../fonts/fredoka-var.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Rubik"; src: url("../fonts/rubik-var.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+:root { --grund: #fff8ec; --tinte: #2a1c2b; --tomate: #c63a24; --tomate2: #a82e1b; --senf: #f2b53a; --tuerkis: #1d7c78; --pflaume: #4a2545; --grau: #5d4f5c; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--grund); color: var(--tinte); font: 400 1.0625rem/1.6 "Rubik", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--tomate); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--tuerkis); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Fredoka", "Arial Rounded MT Bold", sans-serif; font-weight: 600; margin: 0; line-height: 1.05; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .3rem 1.5rem; padding: .9rem var(--pad); }
+.brand { font: 700 1.8rem/1 "Fredoka", sans-serif; text-decoration: none; display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; color: var(--pflaume); }
+.punkt { width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--tomate); box-shadow: .55rem -.35rem 0 -.15rem var(--senf); }
+.top ul { list-style: none; display: flex; gap: 0 1.5rem; margin: 0; padding: 0; flex-wrap: wrap; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 500; }
+.top li a:hover { color: var(--tomate2); text-decoration: underline; }
+
+.hero { padding: clamp(1.5rem, 5vw, 4rem) var(--pad) clamp(3rem, 7vw, 6rem); display: grid; gap: 2.5rem; align-items: center; }
+.kicker { margin: 0 0 1rem; font-weight: 500; font-size: .9375rem; color: var(--tuerkis); }
+.hero h1 { font-size: clamp(2.6rem, 7.6vw, 5.4rem); max-width: 12ch; color: var(--pflaume); }
+.noten { display: block; width: min(100%, 22rem); height: auto; margin: 1.2rem 0 0; overflow: visible; }
+.noten .linien { stroke: #d8c8bf; stroke-width: 1.5; fill: none; }
+.noten .n ellipse { fill: var(--tomate); }
+.noten .n:nth-of-type(2n) ellipse { fill: var(--tuerkis); }
+.noten .n:nth-of-type(3) ellipse { fill: var(--senf); }
+.noten .n path { stroke: var(--tinte); stroke-width: 2; }
+.lead { font-size: 1.15rem; max-width: 32rem; margin: 1.2rem 0 0; color: var(--grau); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--tomate2); color: #fff; font-weight: 600; text-decoration: none; border: 2px solid var(--tomate2); border-radius: 14px; box-shadow: 0 4px 0 var(--pflaume); }
+.btn:hover { background: var(--pflaume); border-color: var(--pflaume); }
+.btn.ghost { background: #fff; color: var(--pflaume); border-color: var(--pflaume); }
+.btn.ghost:hover { background: var(--senf); }
+
+.buehne { margin: 0; border-radius: 28px; overflow: hidden; background: #f3e4cc; box-shadow: 10px 10px 0 var(--senf); position: relative; }
+.buehne img { width: 100%; height: auto; display: block; }
+/* Einstieg einmalig: Noten hüpfen nacheinander auf die Linien, Bild klappt wie Papier auf */
+@media (prefers-reduced-motion: no-preference) {
+  .noten .n { animation: huepf .6s cubic-bezier(.3,1.7,.5,1) backwards; transform-box: fill-box; transform-origin: 50% 100%; }
+  .noten .n:nth-of-type(1) { animation-delay: .3s; } .noten .n:nth-of-type(2) { animation-delay: .5s; } .noten .n:nth-of-type(3) { animation-delay: .7s; } .noten .n:nth-of-type(4) { animation-delay: .9s; } .noten .n:nth-of-type(5) { animation-delay: 1.1s; }
+  .buehne { animation: aufklappen 1.1s cubic-bezier(.3,1.3,.5,1) .2s backwards; transform-origin: 50% 100%; }
+}
+@keyframes huepf { from { opacity: 0; transform: translateY(-24px) scale(.6); } }
+@keyframes aufklappen { from { transform: perspective(900px) rotateX(70deg); opacity: 0; } }
+
+.finder { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--pflaume); color: var(--grund); }
+.finder h2, .kurse h2, .haus h2 { font-size: clamp(2.2rem, 6vw, 3.8rem); }
+.f-head p { max-width: 36rem; color: #e9d9e4; margin: .8rem 0 0; }
+.f-static { margin-top: 1.5rem; }
+.finder :focus-visible { outline-color: var(--senf); }
+.f-form:not([hidden]) { display: grid; gap: 2.5rem; margin-top: 2.5rem; }
+.fragen { display: grid; gap: 1.8rem; }
+fieldset { border: 0; margin: 0; padding: 0; }
+legend { font: 600 1.35rem/1.2 "Fredoka", sans-serif; margin-bottom: .8rem; width: 100%; }
+.leg-klein { font: 400 .9375rem/1 "Rubik", sans-serif; color: #e9d9e4; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chips label { position: relative; cursor: pointer; }
+.chips input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.chips label > span { display: inline-flex; align-items: center; min-height: 48px; padding: .3rem 1.1rem; border-radius: 14px; background: #5d3357; border: 2px solid #7a4f73; }
+.chips input:checked + span { background: var(--senf); color: var(--tinte); border-color: var(--senf); font-weight: 500; }
+.chips input[type=checkbox]:checked + span::before { content: "✓"; margin-right: .4rem; font-weight: 700; }
+.chips input:focus-visible + span { outline: 3px solid var(--senf); outline-offset: 3px; }
+
+.ergebnis { background: var(--grund); color: var(--tinte); border-radius: 24px; padding: 1.5rem; }
+.e-titel { font-size: 1.6rem; color: var(--pflaume); }
+.vorschlaege { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; gap: 1rem; counter-reset: v; }
+.vorschlaege li { counter-increment: v; background: #fff; border-radius: 18px; padding: 1rem 1.2rem 1.2rem; border-left: 8px solid var(--tomate); }
+.vorschlaege li:nth-child(2) { border-left-color: var(--tuerkis); }
+.vorschlaege li:nth-child(3) { border-left-color: var(--senf); }
+.vorschlaege h4 { font: 600 1.35rem/1.2 "Fredoka", sans-serif; margin: 0; }
+.vorschlaege h4::before { content: counter(v) ". "; color: var(--tomate2); }
+.vorschlaege p { margin: .3rem 0 .8rem; color: var(--grau); }
+.vorschlaege .btn { min-height: 46px; font-size: .9375rem; padding: .4rem 1.1rem; box-shadow: 0 3px 0 var(--pflaume); }
+@media (prefers-reduced-motion: no-preference) { .vorschlaege li { animation: rein .35s ease-out backwards; } .vorschlaege li:nth-child(2) { animation-delay: .06s; } .vorschlaege li:nth-child(3) { animation-delay: .12s; } }
+@keyframes rein { from { opacity: 0; transform: translateX(-10px); } }
+.e-fuss { margin: 1.2rem 0 0; color: var(--grau); font-size: .9375rem; }
+
+.kurse { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.preise { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.preise li { background: #fff; border-radius: 20px; padding: 1.3rem 1.4rem; border: 2px solid var(--tinte); box-shadow: 6px 6px 0 var(--tuerkis); }
+.preise li:nth-child(2) { box-shadow: 6px 6px 0 var(--tomate); }
+.preise li:nth-child(3) { box-shadow: 6px 6px 0 var(--senf); }
+.preise li:nth-child(4) { box-shadow: 6px 6px 0 var(--pflaume); }
+.preise h3 { font-size: 1.3rem; }
+.preis { margin: .4rem 0 .3rem; font-weight: 700; font-size: 1.4rem; color: var(--tomate2); font-variant-numeric: tabular-nums; }
+.preise p:last-child { margin: 0; color: var(--grau); }
+.hinweis { margin: 2rem 0 0; color: var(--grau); }
+
+.haus { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #f6e7cf; }
+.haus > p { max-width: 38rem; }
+.adresse { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.adresse p { margin: 0; }
+.adresse a { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (min-width: 40em) { .preise { grid-template-columns: 1fr 1fr; } .adresse { display: flex; flex-wrap: wrap; gap: 1rem 3rem; } }
+@media (min-width: 60em) {
+  .hero { grid-template-columns: .9fr 1.1fr; }
+  .f-form:not([hidden]) { grid-template-columns: 1.1fr .9fr; align-items: start; }
+  .ergebnis { position: sticky; top: 1.5rem; }
+  .preise { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.buehne { position: relative; }
+.buehne .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 2.0s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .buehne .hero-film { display: none; } }
+@media print { .buehne .hero-film { display: none; } }

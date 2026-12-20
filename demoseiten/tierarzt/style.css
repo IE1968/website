@@ -1,0 +1,105 @@
+/* Tierarztpraxis am Stadtpark – Minze, Waldgrün, ein klares Notfallrot. Sora (rund, freundlich, gut lesbar). Minze #eef5f1, Wald #174a3c (9,8:1), Notfall #b3261e (6,5:1 auf Weiß), Sonne #f2c14e nur als Fläche */
+@font-face { font-family: "Sora"; src: url("../fonts/sora-var.woff2") format("woff2"); font-weight: 100 800; font-display: swap; }
+:root { --minze: #eef5f1; --wald: #174a3c; --wald2: #d3e7dc; --rot: #b3261e; --sonne: #f2c14e; --ink: #1d2b26; --muted: #4a5d55; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--minze); color: var(--ink); font: 400 1.0625rem/1.65 "Sora", system-ui, sans-serif; }
+a { color: var(--wald); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--wald); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { margin: 0; line-height: 1.12; font-weight: 700; color: var(--wald); letter-spacing: -.02em; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; padding: .9rem var(--pad); background: #fff; }
+.brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--ink); font-size: 1.05rem; }
+.brand b { color: var(--wald); }
+.pfote { position: relative; width: 38px; height: 38px; flex: none; }
+.pfote b { position: absolute; left: 9px; top: 16px; width: 20px; height: 17px; border-radius: 50% 50% 45% 45%; background: var(--wald); }
+.pfote i { position: absolute; width: 8px; height: 10px; border-radius: 50%; background: var(--wald); }
+.pfote i:nth-child(1) { left: 3px; top: 10px; } .pfote i:nth-child(2) { left: 10px; top: 2px; } .pfote i:nth-child(3) { left: 20px; top: 2px; } .pfote i:nth-child(4) { left: 27px; top: 10px; }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0; padding: 0; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 600; color: var(--ink); }
+.top li:first-child a { color: var(--rot); }
+.top li a:hover { text-decoration: underline; }
+
+/* Statusband ganz oben */
+.status-band { padding: .9rem var(--pad); background: var(--wald); color: #fff; }
+.status-band a { color: #fff; }
+.status-band :focus-visible { outline-color: #fff; }
+.st-static { margin: 0; }
+.st-live { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; }
+.st-live[hidden], .st-static[hidden] { display: none; }
+.st-text { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; }
+.st-dot { width: .8rem; height: .8rem; border-radius: 50%; background: #7fe0a8; box-shadow: 0 0 0 4px rgba(127,224,168,.3); }
+.st-sub { color: #d9ece3; }
+.st-tel { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; background: #fff; color: var(--wald); font-weight: 700; text-decoration: none; border-radius: 999px; }
+.status-band.zu { background: var(--rot); }
+.status-band.zu .st-dot { background: #fff; box-shadow: 0 0 0 4px rgba(255,255,255,.3); }
+.status-band.zu .st-tel { color: var(--rot); }
+.status-band.zu .st-sub { color: #fde3e0; }
+
+.hero { padding: clamp(2rem, 6vw, 5rem) var(--pad); display: grid; gap: 2.5rem; align-items: center; }
+.hero h1 { font-size: clamp(2.2rem, 5.8vw, 4.2rem); max-width: 16ch; }
+.lead { font-size: 1.15rem; max-width: 34rem; margin: 1.5rem 0 0; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: .5rem 1.4rem; background: var(--wald); color: #fff; font-weight: 700; text-decoration: none; border-radius: 999px; }
+.btn:hover { background: #0f3529; }
+.btn.alt { background: #fff; color: var(--rot); box-shadow: inset 0 0 0 2px var(--rot); }
+.btn.alt:hover { background: #fdecea; }
+.wartezimmer { margin: 0; aspect-ratio: 1; border-radius: 2.5rem; overflow: hidden; background: var(--wald2); position: relative; }
+.wartezimmer::before { content: ""; position: absolute; z-index: 1; width: 22%; aspect-ratio: 1; right: 6%; top: 6%; border-radius: 50%; background: var(--sonne); mix-blend-mode: multiply; transform: scale(0); animation: sonne .8s cubic-bezier(.3,1.5,.5,1) .8s forwards; }
+@keyframes sonne { to { transform: scale(1); } }
+.wartezimmer img { width: 100%; height: 100%; object-fit: cover; }
+
+.notfall { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #fff; display: grid; gap: 2rem; }
+.notfall h2, .zeiten h2, .leist h2, .team h2 { font-size: clamp(2rem, 4.8vw, 3.2rem); }
+.notfall h2 { color: var(--rot); }
+.intro { color: var(--muted); max-width: 40rem; margin: 1rem 0 0; }
+.check { display: grid; gap: 1.5rem; }
+.check fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.check legend { font-weight: 700; margin-bottom: .6rem; padding: 0; }
+.check label { display: flex; align-items: center; gap: .8rem; min-height: 52px; padding: .5rem 1rem; margin-bottom: .4rem; border: 2px solid #d6e2dc; border-radius: 1rem; cursor: pointer; }
+.check label:has(input:checked) { border-color: var(--rot); background: #fdecea; }
+.check input { width: 1.3rem; height: 1.3rem; accent-color: var(--rot); flex: none; margin: 0; }
+.check-out { padding: 1.4rem; border-radius: 1.25rem; background: var(--wald2); }
+.check-out.akut { background: var(--rot); color: #fff; }
+.check-out.akut :focus-visible { outline-color: #fff; }
+.c-text { margin: 0; font-weight: 600; font-size: 1.1rem; }
+.c-tel { margin: 1rem 0 0; }
+.btn.notruf { background: #fff; color: var(--rot); font-size: 1.2rem; }
+.kosten { padding: 1.4rem; border-left: 5px solid var(--sonne); background: var(--minze); border-radius: 0 1rem 1rem 0; }
+.kosten h3 { font-size: 1.3rem; }
+.kosten p { margin: .5rem 0 0; color: var(--muted); }
+@media (min-width: 60em) { .notfall { grid-template-columns: 1.3fr 1fr; } .notfall > h2, .notfall > .intro { grid-column: 1 / -1; } .kosten { align-self: start; } }
+
+.zeiten { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.sz { border-collapse: separate; border-spacing: 0; margin-top: 2rem; width: 100%; max-width: 44rem; background: #fff; border-radius: 1rem; overflow: hidden; }
+.sz th, .sz td { text-align: left; padding: .8rem 1rem; border-bottom: 1px solid var(--minze); font-weight: 400; }
+.sz thead th { font-weight: 700; font-size: .9rem; color: var(--muted); }
+.sz tbody th { font-weight: 700; }
+.sz tr.heute { background: var(--wald2); }
+.sz tr.heute th::after { content: " · heute"; color: var(--wald); font-weight: 600; }
+.sz-note { max-width: 44rem; color: var(--muted); }
+
+.leist { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--wald); color: #fff; }
+.leist h2, .leist h3 { color: #fff; }
+.kacheln { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.kacheln li { padding: 1.4rem; background: rgba(255,255,255,.08); border-radius: 1.5rem; border: 1px solid rgba(255,255,255,.2); }
+.kacheln p { margin: .5rem 0 0; color: #d9ece3; }
+.leist :focus-visible { outline-color: #fff; }
+
+.team { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.leute { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.leute li { padding-top: 1rem; border-top: 3px solid var(--sonne); }
+.leute h3 { font-size: 1.25rem; }
+.leute p { margin: .3rem 0 0; color: var(--muted); }
+.adr { margin: 2.5rem 0 0; font-weight: 600; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); background: #fff; font-size: .95rem; color: var(--muted); }
+.foot p { margin: 0; } .foot a { margin-right: 1.25rem; }
+
+@media (min-width: 56em) { .hero { grid-template-columns: 1.2fr 1fr; } }
+.sz-note a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.wartezimmer { position: relative; }
+.wartezimmer .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 1.9s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .wartezimmer .hero-film { display: none; } }
+@media print { .wartezimmer .hero-film { display: none; } }
+.wartezimmer::before { z-index: 3; }

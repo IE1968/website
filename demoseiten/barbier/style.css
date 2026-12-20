@@ -1,0 +1,135 @@
+/* Barbier Kante & Klinge – Siebdruck, Tabak, Messing. Alfa Slab One + Red Hat Text. Tabak #22170f, Creme #f4ecdf, Messing #c9a24a (auf Tabak 7,4:1), Ziegel #8f2f1c (auf Creme 7,0:1) */
+@font-face { font-family: "Alfa Slab One"; src: url("../fonts/alfa-slab-one.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Red Hat Text"; src: url("../fonts/red-hat-text-var.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+:root { --tabak: #22170f; --tabak2: #2f2117; --creme: #f4ecdf; --creme2: #e9dcc6; --messing: #c9a24a; --ziegel: #8f2f1c; --muted: #5a4a3c; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--creme); color: var(--tabak); font: 400 1.0625rem/1.6 "Red Hat Text", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--ziegel); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--messing); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Alfa Slab One", Rockwell, serif; font-weight: 400; margin: 0; line-height: 1.02; }
+
+.top { background: var(--tabak); color: var(--creme); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .3rem 1.5rem; padding: .8rem var(--pad); border-bottom: 4px solid var(--messing); }
+.brand { font: 400 1.6rem/1 "Alfa Slab One", serif; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; letter-spacing: .01em; }
+.brand span[aria-hidden] { color: var(--messing); margin: 0 .25em; }
+.top ul { list-style: none; display: flex; gap: 0 1.5rem; margin: 0; padding: 0; flex-wrap: wrap; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; font-size: .875rem; }
+.top li a:hover { color: var(--messing); }
+
+.hero { background: var(--tabak); color: var(--creme); padding: clamp(2rem, 6vw, 5rem) var(--pad) clamp(2.5rem, 6vw, 5rem); display: grid; gap: 2.5rem; align-items: center; }
+.kicker { margin: 0 0 1rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: .875rem; color: var(--messing); }
+.hero h1 { font-size: clamp(2.6rem, 8.5vw, 5.6rem); max-width: 11ch; }
+.hero h1 span { display: inline-block; }
+.hero h1 .gold { color: var(--messing); }
+.lead { font-size: 1.15rem; max-width: 33rem; margin: 1.5rem 0 0; color: #e8dcc8; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.4rem; background: var(--messing); color: var(--tabak); font-weight: 700; text-decoration: none; border: 2px solid var(--messing); border-radius: 4px; letter-spacing: .02em; }
+.btn:hover { background: #e0bd68; border-color: #e0bd68; }
+.btn.ghost { background: transparent; color: var(--creme); border-color: var(--creme); }
+.btn.ghost:hover { background: var(--tabak2); }
+
+/* Spiegel: ovaler Barbierspiegel mit Messingrahmen */
+.spiegel { position: relative; margin: 0 auto; width: min(100%, 26rem); aspect-ratio: 4 / 5; border-radius: 50% / 42%; overflow: hidden; background: var(--tabak2); box-shadow: 0 0 0 6px var(--messing), 0 0 0 12px var(--tabak), 0 0 0 14px #6b5326; }
+.spiegel img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Einstieg einmalig: Wörter fallen wie Klingen ein, Spiegel-Glanz streicht einmal darüber */
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1 span { opacity: 0; transform: translateY(.4em); animation: wort .5s cubic-bezier(.2,.8,.3,1) forwards; }
+  .hero h1 span:nth-child(2) { animation-delay: .15s; }
+  .hero h1 span:nth-child(3) { animation-delay: .45s; }
+  .hero h1 span:nth-child(4) { animation-delay: .6s; }
+  .spiegel::after { content: ""; position: absolute; inset: -20% -60%; background: linear-gradient(105deg, transparent 40%, rgba(255,240,200,.35) 50%, transparent 60%); transform: translateX(-70%); animation: glanz 1.6s ease-in-out .9s forwards; pointer-events: none; z-index: 3; }
+  .laufband span { animation: lauf 3.2s cubic-bezier(.3,.6,.4,1) .2s backwards; }
+}
+@keyframes wort { to { opacity: 1; transform: none; } }
+@keyframes glanz { to { transform: translateX(70%); } }
+@keyframes lauf { from { transform: translateX(-40%); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Barber-Pole-Band (statisch, einmal eingeschoben) */
+.laufband { margin: 0; overflow: hidden; white-space: nowrap; background: repeating-linear-gradient(135deg, var(--ziegel) 0 18px, var(--creme) 18px 36px, #24406b 36px 54px, var(--creme) 54px 72px); padding: .55rem 0; }
+.laufband span { display: inline-block; background: var(--tabak); color: var(--creme); padding: .35rem 1rem; margin-left: var(--pad); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .8125rem; }
+
+/* Termin-Werkzeug */
+.stuhl { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.s-head h2, .preise h2, .laden h2 { font-size: clamp(2.2rem, 6vw, 3.8rem); max-width: 18ch; }
+.s-head p { max-width: 38rem; color: var(--muted); margin: .8rem 0 0; }
+.s-static { margin-top: 1.5rem; }
+.s-form:not([hidden]) { display: grid; gap: 2rem; margin-top: 2.5rem; }
+.s-wahl { display: grid; gap: 1.5rem; }
+fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: .5rem; }
+legend { font: 400 1.4rem/1 "Alfa Slab One", serif; margin-bottom: .8rem; }
+.s-wahl label { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 52px; padding: .5rem 1rem .5rem 2.9rem; background: #fffaf1; border: 2px solid var(--creme2); border-radius: 4px; cursor: pointer; }
+.s-wahl input { position: absolute; left: 1rem; top: 50%; width: 1.2rem; height: 1.2rem; margin: -.6rem 0 0; accent-color: var(--ziegel); }
+.s-wahl label:has(input:checked) { border-color: var(--tabak); background: var(--tabak); color: var(--creme); }
+.s-wahl label:has(input:focus-visible) { outline: 3px solid var(--messing); outline-offset: 2px; }
+.nm { font-weight: 700; }
+.info { font-variant-numeric: tabular-nums; font-size: .9375rem; white-space: nowrap; }
+
+.s-bild { background: var(--tabak); border-radius: 50% 50% 8px 8px / 30% 30% 8px 8px; padding: 1.5rem 1rem 1rem; text-align: center; box-shadow: inset 0 0 0 4px var(--messing); }
+.kopf { width: min(100%, 15rem); height: auto; display: block; margin: 0 auto; }
+.kopf .haut, .kopf .ohr { fill: #d9b08c; }
+.kopf .ohr { fill: #c99c76; }
+.kopf .h path, .kopf .b path { fill: #3a2618; }
+.kopf .h-fade .fade { fill: none; stroke: #6b4c35; stroke-width: 6; stroke-linecap: round; }
+.kopf .braue, .kopf .nase, .kopf .mund { fill: none; stroke: #3a2618; stroke-width: 3; stroke-linecap: round; }
+.kopf .auge { fill: #22170f; }
+.kopf .b-rasur .glanz { fill: none; stroke: #fff6dc; stroke-width: 3; stroke-linecap: round; }
+.kopf .b-rasur .dampf { fill: none; stroke: #c9a24a; stroke-width: 3; stroke-linecap: round; opacity: .8; }
+.kopf .h, .kopf .b { display: none; }
+.kopf.h-lang .h-lang, .kopf.h-klassisch .h-klassisch, .kopf.h-fade .h-fade, .kopf.h-maschine .h-maschine,
+.kopf.b-form .b-form, .kopf.b-kontur .b-kontur, .kopf.b-rasur .b-rasur { display: inline; }
+@media (prefers-reduced-motion: no-preference) {
+  .kopf .h, .kopf .b { animation: auf .35s ease-out; transform-origin: 100px 120px; }
+}
+@keyframes auf { from { opacity: 0; transform: scale(.96); } }
+.s-schild { margin: 1rem auto 0; display: inline-block; background: var(--messing); color: var(--tabak); padding: .3rem 1rem; font-weight: 700; border-radius: 3px; }
+
+.s-termin { display: grid; gap: 1rem; }
+.s-termin label { display: grid; gap: .3rem; font-weight: 700; }
+select { font: inherit; min-height: 50px; padding: .4rem .8rem; border: 2px solid var(--tabak); border-radius: 4px; background: #fffaf1; color: var(--tabak); }
+.s-ergebnis { margin: 0; padding: 1.2rem 1.4rem; background: var(--creme2); border-left: 6px solid var(--ziegel); font-size: 1.1rem; }
+.s-ergebnis b { color: var(--ziegel); font-variant-numeric: tabular-nums; }
+.s-actions { margin: 0; }
+.s-mail { background: var(--ziegel); border-color: var(--ziegel); color: #fff; }
+.s-mail:hover { background: #6f2212; border-color: #6f2212; }
+
+.preise { background: var(--tabak); color: var(--creme); padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.p-cols { display: grid; gap: 0 3rem; margin-top: 2rem; }
+dl { margin: 0; }
+dl div { display: flex; justify-content: space-between; gap: 1rem; padding: .8rem 0; border-bottom: 1px dashed #6b5326; }
+dt { font-weight: 500; }
+dd { margin: 0; font-weight: 700; color: var(--messing); font-variant-numeric: tabular-nums; }
+.hinweis { margin: 2rem 0 0; max-width: 40rem; color: #e8dcc8; }
+
+.laden { padding: clamp(3rem, 7vw, 6rem) var(--pad); display: grid; gap: 2rem; }
+.team { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; }
+.team li { border-top: 4px solid var(--tabak); padding-top: 1rem; }
+.team h3 { font-size: 1.6rem; color: var(--ziegel); }
+.team p { margin: .5rem 0 0; color: var(--muted); }
+.adresse { display: grid; gap: 1rem; background: var(--creme2); padding: 1.5rem; border-radius: 4px; }
+.adresse p { margin: 0; }
+
+@media (min-width: 40em) {
+  .s-wahl { grid-template-columns: 1fr 1fr; }
+  .s-termin { grid-template-columns: 1fr 1fr; }
+  .p-cols, .team { grid-template-columns: 1fr 1fr; }
+  .adresse { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 62em) {
+  .hero { grid-template-columns: 1.2fr .8fr; }
+  .s-form:not([hidden]) { grid-template-columns: 1.4fr .8fr; align-items: start; }
+  .s-wahl { grid-column: 1; }
+  .s-bild { grid-column: 2; grid-row: 1 / span 4; position: sticky; top: 1.5rem; }
+  .s-termin, .s-ergebnis, .s-actions { grid-column: 1; }
+}
+fieldset { min-width: 0; }
+.s-wahl label { flex-wrap: wrap; }
+.laufband span { white-space: normal; max-width: calc(100% - 2 * var(--pad)); }
+@media (min-width: 40em) { .laufband span { white-space: nowrap; max-width: none; } }
+.s-mail[hidden] { display: none; }
+.spiegel img { transform: scale(1.12); }
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.spiegel { position: relative; }
+.spiegel .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 2.6s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .spiegel .hero-film { display: none; } }
+@media print { .spiegel .hero-film { display: none; } }

@@ -1,0 +1,91 @@
+/* Kupfer Bar – Nacht und Kupfer. Big Shoulders Display + Jost. Nacht #0f1020, Bernstein #ffb547 (11,4:1), Kupfer #e08a52 (7,3:1), Text #ecebf3 */
+@font-face { font-family: "Big Shoulders"; src: url("../fonts/big-shoulders-display-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Jost"; src: url("../fonts/jost.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+:root { --night: #0f1020; --night2: #181a30; --amber: #ffb547; --copper: #e08a52; --text: #ecebf3; --muted: #aeadc2; --pad: clamp(1rem, 5vw, 4rem); }
+body { background: var(--night); color: var(--text); font: 400 1.0625rem/1.65 "Jost", system-ui, sans-serif; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Big Shoulders", Impact, sans-serif; font-weight: 800; margin: 0; line-height: .95; text-transform: uppercase; letter-spacing: .01em; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem var(--pad); border-bottom: 1px solid #2a2c48; }
+.brand { text-decoration: none; font: 800 2rem/1 "Big Shoulders", sans-serif; text-transform: uppercase; color: var(--copper); display: flex; align-items: baseline; gap: .8rem; }
+.brand span { font: 400 .75rem "Jost", sans-serif; letter-spacing: .25em; color: var(--muted); }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; margin: 0; padding: 0; }
+.top li a { text-decoration: none; text-transform: uppercase; letter-spacing: .15em; font-size: .85rem; display: inline-block; padding: .6rem 0; transition: color .2s, text-shadow .2s; }
+.top li a:hover { color: var(--amber); text-shadow: 0 0 12px rgba(255,181,71,.6); }
+
+.hero { position: relative; padding: clamp(3rem, 8vw, 7rem) var(--pad); overflow: hidden; background: radial-gradient(60% 60% at 80% 30%, rgba(224,138,82,.18), transparent 70%); }
+.neon { position: absolute; right: var(--pad); top: 1.5rem; margin: 0; font: 300 clamp(4rem, 16vw, 13rem)/1 "Big Shoulders", sans-serif; text-transform: uppercase; color: transparent; -webkit-text-stroke: 2px var(--copper); opacity: .55; text-shadow: 0 0 30px rgba(224,138,82,.35); animation: glow 2.2s ease-out both; pointer-events: none; }
+@keyframes glow { from { opacity: 0; text-shadow: none; } 60% { opacity: .4; } to { opacity: .55; } }
+.hero h1 { position: relative; font-size: clamp(3rem, 10vw, 8rem); max-width: 10ch; }
+.hero h1 span { display: block; margin-top: 1rem; font-size: .3em; font-weight: 500; color: var(--amber); letter-spacing: .06em; }
+.lead { position: relative; max-width: 34rem; font-size: 1.15rem; margin: 2rem 0; color: var(--text); }
+.hours-strip { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; position: relative; }
+.hours-strip span { border: 1px solid #3b3e63; padding: .4rem .9rem; border-radius: 999px; font-size: .9rem; }
+
+.drinks { padding: clamp(3rem, 8vw, 6rem) var(--pad); background: var(--night2); }
+.drinks h2, .happy h2, .table-res h2 { font-size: clamp(2.4rem, 7vw, 5rem); color: var(--copper); }
+.cocktails { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; gap: 1.25rem; }
+.cocktails li { position: relative; padding: 1.75rem 1.5rem 1.5rem; border: 1px solid #34375a; background: linear-gradient(160deg, #1d2040, #141529); transition: border-color .3s, transform .3s; }
+.cocktails li:hover { border-color: var(--copper); transform: translateY(-4px); }
+.cocktails h3 { font-size: 2rem; padding-right: 4.5rem; }
+.cocktails h3 small { display: block; font: 500 .8rem "Jost", sans-serif; letter-spacing: .2em; color: var(--amber); margin-top: .4rem; }
+.what { color: var(--muted); margin: .8rem 0 1.25rem; padding-right: 3rem; }
+.taste { margin: 0; display: grid; gap: .45rem; }
+.taste div { display: grid; grid-template-columns: 4rem 1fr; align-items: center; gap: .75rem; font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
+.taste dd { margin: 0; }
+meter { width: 100%; height: .5rem; -webkit-appearance: none; appearance: none; background: #2a2c48; border: 0; border-radius: 999px; }
+meter::-webkit-meter-bar { background: #2a2c48; border: 0; border-radius: 999px; height: .5rem; }
+meter::-webkit-meter-optimum-value, meter::-webkit-meter-suboptimum-value, meter::-webkit-meter-even-less-good-value { background: linear-gradient(90deg, var(--copper), var(--amber)); border-radius: 999px; }
+meter::-moz-meter-bar { background: linear-gradient(90deg, var(--copper), var(--amber)); border-radius: 999px; }
+.coaster { position: absolute; top: 1.25rem; right: 1.25rem; margin: 0; width: 4rem; height: 4rem; border-radius: 50%; border: 2px dashed var(--copper); display: grid; place-content: center; text-align: center; color: var(--amber); font-size: .8rem; line-height: 1; transform: rotate(-8deg); transition: transform .4s; }
+.coaster span { font: 800 1.6rem/1 "Big Shoulders", sans-serif; }
+.cocktails li:hover .coaster { transform: rotate(8deg); }
+.zero { border-style: dashed !important; }
+.also { margin: 2rem 0 0; color: var(--muted); }
+
+.happy { padding: clamp(3rem, 8vw, 5rem) var(--pad); }
+.happy > p { font-size: 1.2rem; max-width: 36rem; }
+.timeline { position: relative; margin-top: 2rem; height: 3.2rem; border-bottom: 2px solid #3b3e63; max-width: 46rem; }
+.hh { position: absolute; left: 0; bottom: -2px; width: 22.2%; height: 2.6rem; background: linear-gradient(90deg, var(--amber), var(--copper)); border-radius: .3rem .3rem 0 0; transform-origin: left; animation: fill 1.4s cubic-bezier(.2,.8,.2,1) .3s both; }
+@keyframes fill { from { transform: scaleX(0); } to { transform: none; } }
+.timeline ol { list-style: none; margin: 0; padding: 0; position: absolute; left: 0; right: 0; top: 100%; display: flex; justify-content: space-between; color: var(--muted); font-size: .85rem; padding-top: .4rem; }
+
+.table-res { display: grid; gap: 2rem 4rem; padding: clamp(3rem, 8vw, 6rem) var(--pad); background: var(--night2); align-items: center; }
+.call a { font: 800 clamp(2rem, 5vw, 3.2rem)/1 "Big Shoulders", sans-serif; color: var(--amber); text-decoration: none; display: inline-block; padding: .3rem 0; border-bottom: 2px solid var(--copper); }
+.ph { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid #34375a; }
+.addr { grid-column: 1 / -1; margin: 0; color: var(--muted); }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.5rem var(--pad); font-size: .875rem; color: var(--muted); }
+.foot p { margin: 0; } .foot a { color: var(--text); margin-left: 1.25rem; display: inline-block; padding: .4rem 0; }
+
+@media (max-width: 40em) { .neon { display: none; } }
+@media (min-width: 50em) {
+  .cocktails { grid-template-columns: repeat(2, 1fr); }
+  .table-res { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 80em) { .cocktails { grid-template-columns: repeat(4, 1fr); } }
+
+/* Einstieg: Cocktail wird von unten eingegossen, dann kommt die Zeste (einmalig, ca. 3 s) */
+.drink { position: relative; width: 100%; margin: 2.5rem 0 0; aspect-ratio: 4 / 3; border: 1px solid #34375a; box-shadow: 0 0 3rem rgba(224,138,82,.15); }
+.drink img, .drink svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.drink .b1 { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(0); animation: eingiessen 1.6s cubic-bezier(.3,.5,.3,1) .7s forwards; }
+.drink .b2 { opacity: 0; animation: zeste .5s ease-out 2.5s forwards; }
+@keyframes eingiessen { to { transform: scaleY(1); } }
+@keyframes zeste { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .drink .b1 { transform: none; } .drink .b2 { opacity: 1; } }
+@media (min-width: 50em) {
+  .hero { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(2rem, 4vw, 4rem); align-items: center; }
+  .hero h1 { font-size: clamp(3rem, 6.4vw, 6.4rem); }
+  .drink { margin: 0; }
+}
+@media (max-width: 49.99em) {
+  .hero { display: flex; flex-direction: column; }
+  .hero-copy { display: contents; }
+  .drink { order: 1; margin: 1.5rem 0 1.5rem; }
+  .hero .lead { order: 2; } .hero .hours-strip { order: 3; }
+}
+/* Film oben im Einstieg: erst läuft die Zeichnung, dann blendet der echte Film darüber ein */
+.drink .drink-film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0; animation: filmein 1.2s ease 3.7s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .drink .drink-film { display: none; } }
+@media print { .drink .drink-film { display: none; } }

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Rittersporn – Blumenladen in Regensburg (Demoseite)</title>
+<meta name="description" content="Demoseite Floristin von Erlebniswerk mit Strauß-Konfigurator nach Anlass, Farbwelt und Größe. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#fbf3ee">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/cormorant-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/outfit-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Rittersporn</a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#strauss">Strauß bestellen</a></li>
+      <li><a href="#saison">Saison</a></li>
+      <li><a href="#laden">Laden</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <p class="kicker">Blumenladen in der Altstadt</p>
+      <h1 id="h1">Blumen, wie sie im Garten <em>wachsen</em> würden.</h1>
+      <p class="lead">Locker gebunden, mit dem, was gerade blüht, viel davon aus Bayern. Stellen Sie Ihren Strauß online zusammen, wir binden ihn heute noch.</p>
+      <p class="actions"><a class="btn" href="#strauss">Strauß zusammenstellen</a> <a class="btn ghost" href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+    </div>
+    <figure class="bogen">
+      <img src="img/strauss-1200.webp" srcset="img/strauss-700.webp 700w, img/strauss-1200.webp 1200w" sizes="(min-width: 60em) 42vw, 88vw" width="1200" height="1200" alt="Aquarell: lockerer Strauß aus Rittersporn, Pfingstrosen und Gräsern in einer Tonvase">
+      <video class="hero-film" data-demo-film muted playsinline controls preload="none" poster="img/strauss-film-poster.webp" width="960" height="540" aria-label="Kurzer Film: Gartenstrauß in der Tonvase am Fenster, die Gräser bewegen sich im Luftzug">
+        <source src="img/strauss-film.webm" type="video/webm">
+        <source src="img/strauss-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <section id="strauss" class="strauss" aria-labelledby="strauss-h">
+    <div class="k-head">
+      <h2 id="strauss-h">Ihr Strauß in vier Schritten</h2>
+      <p>Wir wählen die Blumen nach Saison aus, Sie bestimmen Stimmung, Farben und Größe. Bis 14 Uhr bestellt, ist er heute fertig.</p>
+    </div>
+    <div class="k-static">
+      <p>Sträuße gibt es ab 29 € (klein), 45 € (mittel) und 69 € (groß). Bestellen Sie gern telefonisch unter <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a>.</p>
+    </div>
+    <form class="k-form" hidden>
+      <div class="k-schritte">
+        <fieldset class="chips">
+          <legend><span class="nr">1</span> Anlass</legend>
+          <label><input type="radio" name="anlass" value="Geburtstag" checked><span>Geburtstag</span></label>
+          <label><input type="radio" name="anlass" value="Danke"><span>Danke</span></label>
+          <label><input type="radio" name="anlass" value="Einfach so"><span>Einfach so</span></label>
+          <label><input type="radio" name="anlass" value="Trauer"><span>Trauer</span></label>
+        </fieldset>
+        <fieldset class="chips farben">
+          <legend><span class="nr">2</span> Farbwelt</legend>
+          <label><input type="radio" name="farbe" value="pastell" checked><span><i class="tupfen"></i>Pastell</span></label>
+          <label><input type="radio" name="farbe" value="kraeftig"><span><i class="tupfen"></i>Kräftig</span></label>
+          <label><input type="radio" name="farbe" value="weiss"><span><i class="tupfen"></i>Weiß und Grün</span></label>
+          <label><input type="radio" name="farbe" value="blau"><span><i class="tupfen"></i>Blau und Violett</span></label>
+        </fieldset>
+        <fieldset class="chips">
+          <legend><span class="nr">3</span> Größe</legend>
+          <label><input type="radio" name="groesse" value="S|29|kleiner"><span>Klein <small>29 €</small></span></label>
+          <label><input type="radio" name="groesse" value="M|45|mittelgroßer" checked><span>Mittel <small>45 €</small></span></label>
+          <label><input type="radio" name="groesse" value="L|69|großer"><span>Groß <small>69 €</small></span></label>
+        </fieldset>
+        <fieldset class="chips">
+          <legend><span class="nr">4</span> Abholen oder liefern</legend>
+          <label><input type="radio" name="weg" value="abholen" checked><span>Abholen im Laden</span></label>
+          <label><input type="radio" name="weg" value="liefern"><span>Lieferung in Regensburg <small>8,50 €</small></span></label>
+        </fieldset>
+        <div class="karte">
+          <label for="kartentext">Kartentext (freiwillig)</label>
+          <textarea id="kartentext" name="karte" rows="3" maxlength="120" aria-describedby="kt-rest"></textarea>
+          <p id="kt-rest" class="rest">Noch 120 Zeichen</p>
+        </div>
+      </div>
+      <div class="k-vorschau">
+        <svg viewBox="0 0 240 280" class="bund pastell M" aria-hidden="true">
+          <g class="laub">
+            <path d="M120 200C96 150 70 120 40 108c22 18 44 50 64 96zM120 200c24-50 50-80 80-92-22 18-44 50-64 96z"/>
+            <path class="m" d="M120 196C108 130 96 90 70 60c18 30 30 80 42 140zM120 196c12-66 24-106 50-136-18 30-30 80-42 140z"/>
+            <path class="l" d="M118 198C80 160 44 150 16 150c30 8 64 28 96 56zM122 198c38-38 74-48 102-48-30 8-64 28-96 56z"/>
+          </g>
+          <g class="stiele"><path d="M120 250V150M112 250l-14-96M128 250l14-96M116 250l-36-110M124 250l36-110"/></g>
+          <g class="bl">
+            <circle class="f1" cx="120" cy="120" r="22"/><circle class="f2" cx="90" cy="138" r="17"/><circle class="f3" cx="152" cy="136" r="18"/>
+            <circle class="f2" cx="108" cy="92" r="14"/><circle class="f1" cx="140" cy="98" r="13"/>
+            <circle class="f3 m" cx="74" cy="108" r="13"/><circle class="f1 m" cx="168" cy="108" r="14"/><circle class="f2 m" cx="124" cy="70" r="12"/>
+            <circle class="f3 l" cx="56" cy="136" r="12"/><circle class="f2 l" cx="186" cy="134" r="12"/><circle class="f1 l" cx="94" cy="66" r="11"/><circle class="f3 l" cx="152" cy="66" r="11"/>
+          </g>
+          <g class="kerne">
+            <circle cx="120" cy="120" r="6"/><circle cx="90" cy="138" r="4"/><circle cx="152" cy="136" r="5"/><circle cx="108" cy="92" r="3.5"/><circle cx="140" cy="98" r="3.5"/>
+            <circle class="m" cx="74" cy="108" r="3.5"/><circle class="m" cx="168" cy="108" r="3.5"/><circle class="m" cx="124" cy="70" r="3"/>
+            <circle class="l" cx="56" cy="136" r="3"/><circle class="l" cx="186" cy="134" r="3"/><circle class="l" cx="94" cy="66" r="3"/><circle class="l" cx="152" cy="66" r="3"/>
+          </g>
+          <path class="papier" d="M76 170h88l-30 100h-28z"/>
+          <path class="band" d="M98 214h44M120 214l-14 16M120 214l14 16"/>
+        </svg>
+        <div class="k-beleg" role="status" aria-live="polite">
+          <p class="k-titel"></p>
+          <p class="k-preis"></p>
+          <p class="k-hinweis"></p>
+        </div>
+        <p class="k-actions"><a class="btn k-mail" href="#strauss">Bestellung per E-Mail senden</a></p>
+      </div>
+    </form>
+  </section>
+
+  <section id="saison" class="saison" aria-labelledby="saison-h">
+    <h2 id="saison-h">Was gerade blüht</h2>
+    <ol class="monate">
+      <li><h3>Winter</h3><p>Amaryllis, Christrosen, Ilex, Zweige mit Kätzchen</p></li>
+      <li><h3>Frühling</h3><p>Ranunkeln, Tulpen, Narzissen, Kirschzweige</p></li>
+      <li><h3>Sommer</h3><p>Rittersporn, Pfingstrosen, Kornblumen, Gräser</p></li>
+      <li><h3>Herbst</h3><p>Dahlien, Astern, Hagebutten, Hortensien</p></li>
+    </ol>
+  </section>
+
+  <section id="laden" class="laden" aria-labelledby="laden-h">
+    <h2 id="laden-h">Im Laden</h2>
+    <p>Hinter der Steinernen Brücke, mit Eimern vor der Tür. Sophie und Mia binden, beraten zu Hochzeits- und Trauerfloristik und schicken Ihnen vorher gern ein Foto.</p>
+    <div class="adresse">
+      <p><strong>Rittersporn</strong><br>Goldene-Bären-Straße 00, 93047 Regensburg</p>
+      <p>Mo bis Fr 9 bis 18:30 Uhr<br>Sa 8 bis 14 Uhr</p>
+      <p><a href="mailto:bestellung@rittersporn.example">bestellung@rittersporn.example</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Rittersporn · Blumen und Pflanzen · Regensburg</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="strauss.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

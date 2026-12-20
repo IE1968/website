@@ -1,0 +1,85 @@
+/* Hof Sonnenwiese – Saisonkalender. Bitter. Feldgrün #2f5a35 (auf Leinen 7,4:1), Tomate #b8321f (auf Leinen 5,5:1), Leinen #faf6ec, Sonne #f2b632 nur als Fläche */
+@font-face { font-family: "Bitter"; src: url("../fonts/bitter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --green: #2f5a35; --tomato: #b8321f; --linen: #faf6ec; --sun: #f2b632; --ink: #232019; --grey: #5b5446; }
+body { background: var(--linen); color: var(--ink); font: 400 1.0625rem/1.65 "Bitter", Georgia, serif; }
+a { color: var(--green); font-weight: 600; }
+:focus-visible { outline: 3px solid var(--tomato); outline-offset: 3px; }
+h1, h2 { margin: 0; font-weight: 800; line-height: 1.1; color: var(--green); }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem clamp(1rem, 5vw, 3rem); }
+.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--green); font-size: 1.5rem; font-weight: 800; }
+.sun { width: 2.2rem; height: 2.2rem; border-radius: 50%; background: radial-gradient(circle, var(--sun) 0 45%, transparent 46%), repeating-conic-gradient(var(--sun) 0 10deg, transparent 10deg 30deg); }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0; padding: 0; }
+.top nav a { color: var(--ink); text-decoration: none; display: inline-block; padding: .55rem 0; border-bottom: 3px solid transparent; font-weight: 400; }
+.top nav a:hover { border-color: var(--sun); }
+
+.hero { padding: clamp(2rem, 6vw, 4rem) clamp(1rem, 5vw, 3rem) clamp(2.5rem, 6vw, 4rem); }
+.kicker { font-weight: 600; color: var(--tomato); margin: 0 0 .75rem; }
+.hero { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 56em) { .hero { grid-template-columns: 1fr 1.2fr; } }
+.stand { position: relative; margin: 0; width: 100%; aspect-ratio: 16 / 9; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 6%, #000 94%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 6%, #000 94%, transparent); mask-composite: intersect; }
+.stand img, .stand svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stand .b { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(0); animation: kiste .6s cubic-bezier(.3,1.4,.5,1) forwards; }
+.stand .b1 { animation-delay: .8s; } .stand .b2 { animation-delay: 1.3s; } .stand .b3 { animation-delay: 1.8s; } .stand .b4 { animation-delay: 2.3s; }
+@keyframes kiste { to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .stand .b { transform: none; } }
+.hero h1 { font-size: clamp(2.3rem, 6.4vw, 4.8rem); max-width: 16ch; }
+.lead { font-size: 1.2rem; max-width: 44ch; margin: 1.25rem 0 2rem; }
+.now-box { display: inline-block; max-width: 44rem; background: var(--green); color: #fff; padding: 1.1rem 1.4rem; border-radius: 1rem 1rem 1rem .2rem; }
+.now-box p { margin: 0; }
+.now-label { font-weight: 800; color: #ffd36b; } /* 5,6:1 auf Grün */
+
+.season { padding: clamp(2.5rem, 6vw, 4rem) clamp(1rem, 5vw, 3rem); background: #fff; }
+.season h2, .farm h2 { font-size: clamp(2rem, 4.6vw, 3.2rem); }
+.sub { color: var(--grey); }
+.table-wrap { overflow-x: auto; margin-top: 1.5rem; }
+table { border-collapse: separate; border-spacing: 3px; width: 100%; min-width: 42rem; }
+th { font-weight: 600; text-align: left; font-size: .9375rem; }
+thead th { font-weight: 400; text-align: center; font-size: .8125rem; color: var(--grey); padding-bottom: .3rem; }
+thead th.now { color: var(--ink); font-weight: 800; }
+abbr { text-decoration: none; }
+tbody th { padding-right: .75rem; white-space: nowrap; }
+td { height: 2rem; background: #efe9da; border-radius: 4px; }
+td.on { background: var(--green); }
+td.now { box-shadow: 0 0 0 2px var(--tomato); }
+td.on.now { background: var(--tomato); }
+tbody tr:hover td:not(.on) { background: #e4dcc6; }
+
+.shop { display: grid; gap: 1rem; padding: clamp(2.5rem, 6vw, 4rem) clamp(1rem, 5vw, 3rem); }
+.shop-card { background: #fff; border-radius: 1.25rem; padding: 1.5rem; border: 2px solid var(--green); }
+.shop-card h2 { font-size: 1.7rem; margin-bottom: .75rem; }
+.shop-card dl { margin: 0; }
+.shop-card dl div { display: flex; justify-content: space-between; padding: .5rem 0; border-bottom: 1px dashed #c9c0a8; font-size: 1.15rem; }
+.shop-card dd { margin: 0; font-weight: 700; }
+.hut { background: var(--sun); border-color: var(--sun); }
+.hut h2 { color: var(--ink); }
+.big { font-size: 2rem; font-weight: 800; margin: 0 0 .5rem; }
+.hut p:last-child { margin: 0; }
+
+.farm { display: grid; gap: 2rem; padding: 0 clamp(1rem, 5vw, 3rem) clamp(2.5rem, 6vw, 4rem); align-items: center; }
+.hofbild { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 1.25rem; }
+.addr { font-weight: 600; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem clamp(1rem, 5vw, 3rem); background: var(--green); color: #fff; font-size: .875rem; }
+.foot p { margin: 0; } .foot a { color: #fff; margin-left: 1rem; display: inline-block; padding: .4rem 0; font-weight: 400; } .foot :focus-visible { outline-color: var(--sun); }
+@media (min-width: 52em) { .shop { grid-template-columns: 1fr 1fr; } .farm { grid-template-columns: 1fr 1.2fr; } }
+@media (prefers-reduced-motion: no-preference) {
+  td.on { animation: grow .5s cubic-bezier(.3,1.3,.5,1) both; }
+  tbody tr:nth-child(2) td.on { animation-delay: .05s; } tbody tr:nth-child(3) td.on { animation-delay: .1s; } tbody tr:nth-child(4) td.on { animation-delay: .15s; }
+  tbody tr:nth-child(5) td.on { animation-delay: .2s; } tbody tr:nth-child(n+6) td.on { animation-delay: .25s; }
+  @keyframes grow { from { transform: scaleX(.2); opacity: 0; } }
+  .sun { animation: spin 3s ease-out both; } @keyframes spin { from { transform: rotate(-90deg); } }
+}
+/* Handy: ganzes Jahr inklusive Dezember ohne seitliches Verschieben sichtbar */
+@media (max-width: 40em) {
+  table { min-width: 0; table-layout: fixed; border-spacing: 2px; }
+  thead th:first-child, tbody th { width: 5.2rem; }
+  tbody th { font-size: .8125rem; padding-right: .3rem; white-space: normal; hyphens: auto; }
+  thead th { font-size: min(.625rem, 2.7vw); white-space: nowrap; overflow: hidden; padding-left: 0; padding-right: 0; }
+  thead th abbr { text-decoration: none; }
+  td { height: 1.6rem; border-radius: 3px; }
+}
+/* Film oben im Einstieg: erst läuft die Zeichnung, dann blendet der echte Film darüber ein */
+.stand .stand-film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0; animation: filmein 1.2s ease 3.6s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .stand .stand-film { display: none; } }
+@media print { .stand .stand-film { display: none; } }

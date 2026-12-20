@@ -1,0 +1,135 @@
+/* Malerwerkstatt Hecht – Leinwand und Farbfächer. Instrument Serif + Instrument Sans. Tinte #1c1b19, Leinwand #faf8f3, Farbtöne nur als Fläche */
+@font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("../fonts/instrument-sans-var.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+:root { --ink: #1c1b19; --canvas: #faf8f3; --ochre: #d9a441; --petrol: #1f5c63; --terra: #b65a3c; --sage: #9bb08f; --lime: #ece6d8; --muted: #57534c; --pad: clamp(1rem, 5vw, 4rem); }
+body { background: var(--canvas); color: var(--ink); font: 400 1.0625rem/1.65 "Instrument Sans", system-ui, sans-serif; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--petrol); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; margin: 0; line-height: 1; }
+em { font-style: italic; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem var(--pad); }
+.brand { font: 400 1.9rem/1 "Instrument Serif", serif; text-decoration: none; }
+.brand em { color: var(--muted); font-size: .7em; }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; margin: 0; padding: 0; }
+.top li a { text-decoration: none; display: inline-block; padding: .55rem 0; font-weight: 500; border-bottom: 3px solid transparent; transition: border-color .25s; }
+.top li:nth-child(1) a:hover { border-color: var(--ochre); } .top li:nth-child(2) a:hover { border-color: var(--petrol); } .top li:nth-child(3) a:hover { border-color: var(--terra); }
+
+.hero { position: relative; padding: clamp(3rem, 9vw, 7rem) var(--pad) clamp(3rem, 7vw, 6rem); overflow: hidden; }
+.stroke { position: absolute; left: -5%; top: 10%; width: 110%; height: auto; pointer-events: none; }
+.stroke path { fill: none; stroke: var(--ochre); stroke-width: 70; stroke-linecap: round; opacity: .35; stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: paint 1.8s cubic-bezier(.5,0,.2,1) .2s forwards; }
+@keyframes paint { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .stroke path { stroke-dashoffset: 0; } }
+.kicker { position: relative; font-weight: 600; font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 1.25rem; }
+.hero h1 { position: relative; font-size: clamp(3.4rem, 11vw, 9rem); letter-spacing: -.02em; max-width: 11ch; }
+.hero h1 em { color: var(--petrol); }
+.lead { position: relative; max-width: 36rem; font-size: 1.2rem; margin: 2rem 0 0; }
+
+.swatches { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #fff; }
+.sw-head { display: grid; gap: 1rem 4rem; align-items: end; }
+.swatches h2, .work h2, .contact h2 { font-size: clamp(2.6rem, 6vw, 4.6rem); }
+.sw-head p { margin: 0; color: var(--muted); max-width: 32rem; }
+.chips { list-style: none; margin: 3rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1rem; }
+.chips li { background: #fff; border: 1px solid #e2ddd2; box-shadow: 0 1px 0 #e2ddd2; display: flex; flex-direction: column; transition: transform .35s cubic-bezier(.3,1.4,.5,1); transform-origin: 50% 120%; }
+.chips li::before { content: ""; height: 7rem; order: -1; }
+.chips li:nth-child(odd):hover { transform: rotate(-3deg); } .chips li:nth-child(even):hover { transform: rotate(3deg); }
+.ochre::before { background: var(--ochre); } .petrol::before { background: var(--petrol); } .terra::before { background: var(--terra); } .sage::before { background: var(--sage); } .lime::before { background: var(--lime); box-shadow: inset 0 -1px 0 #d8d0be; }
+.tone { order: -1; margin: -2.2rem .8rem 1.1rem; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; background: #fff; align-self: flex-start; padding: .15rem .5rem; }
+.chips h3 { font-size: 1.6rem; padding: 0 .9rem; }
+.price { margin: .5rem .9rem 0; font: 400 2.2rem/1 "Instrument Serif", serif; }
+.price span { font: 400 .9rem "Instrument Sans", sans-serif; color: var(--muted); }
+.d { margin: .5rem .9rem 1.1rem; font-size: .9rem; color: var(--muted); }
+.example { margin-top: 2.5rem; padding: 1.5rem; border-left: 6px solid var(--petrol); background: var(--canvas); max-width: 46rem; }
+.ex-title { margin: 0 0 .3rem; font: italic 400 1.5rem "Instrument Serif", serif; }
+.example p:last-child { margin: 0; }
+
+.work { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.grid { display: grid; gap: 1rem; margin-top: 2rem; }
+.ph { position: relative; margin: 0; overflow: hidden; background: #f4f1ea; }
+.ph img { display: block; width: 100%; height: auto; }
+.ph figcaption { position: absolute; left: 1rem; bottom: 1rem; background: #fff; color: #1d1d1b; padding: .3rem .7rem; font-size: .85rem; font-weight: 600; }
+
+.contact { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--petrol); color: #fff; }
+.contact > p { max-width: 36rem; font-size: 1.15rem; }
+.call a { font: 400 clamp(2.4rem, 6vw, 4rem)/1 "Instrument Serif", serif; text-decoration: none; border-bottom: 2px solid var(--ochre); display: inline-block; padding-bottom: .2rem; }
+.addr { font-size: .95rem !important; color: #dce9ea; }
+.contact :focus-visible { outline-color: #fff; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.5rem var(--pad); font-size: .875rem; color: var(--muted); }
+.foot p { margin: 0; } .foot a { margin-left: 1.25rem; display: inline-block; padding: .4rem 0; color: var(--ink); }
+
+@media (min-width: 50em) {
+  .sw-head { grid-template-columns: 1fr 1fr; }
+  .grid { grid-template-columns: 1.4fr 1fr; grid-template-rows: 14rem 14rem; }
+  .ph.a { grid-row: span 2; }
+  .ph img { height: 100%; object-fit: cover; }
+  .ph.b img { object-position: 50% 62%; }
+}
+
+/* Einstieg mit Bild „Wand in Petrol“ (Gemini, 12.12.2026): die Wand wird einmal Bahn für Bahn gestrichen, abwechselnd auf und ab wie mit der Rolle. Nur CSS. */
+.room { position: relative; margin: 2.5rem 0 0; aspect-ratio: 1; max-width: 34rem; border-radius: .25rem; overflow: hidden; box-shadow: 0 0 0 1px #e6e1d6; }
+.room img, .room svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.room .b { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(0); animation: rollen .62s cubic-bezier(.45,.05,.35,1) forwards; }
+.room .b:nth-child(even) { transform-origin: 50% 0; }
+.room .b1 { animation-delay: .9s; } .room .b2 { animation-delay: 1.38s; } .room .b3 { animation-delay: 1.86s; } .room .b4 { animation-delay: 2.34s; }
+.room .b5 { animation-delay: 2.82s; } .room .b6 { animation-delay: 3.3s; } .room .b7 { animation-delay: 3.78s; } .room .b8 { animation-delay: 4.26s; }
+@keyframes rollen { to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .room .b { transform: none; } }
+@media (max-width: 49.99em) {
+  .hero { display: flex; flex-direction: column; }
+  .hero-copy { display: contents; }
+  .room { order: 1; margin-top: 2rem; width: 100%; }
+  .hero .lead { order: 2; }
+}
+@media (min-width: 50em) {
+  .hero { display: grid; grid-template-columns: 1.1fr 1fr; column-gap: clamp(2rem, 4vw, 4rem); align-items: center; }
+  .hero h1 { font-size: clamp(3.4rem, 6.6vw, 7rem); }
+  .room { margin: 0; max-width: none; }
+  .stroke { width: 62%; top: 22%; }
+}
+/* Film oben im Einstieg: erst läuft die Zeichnung, dann blendet der echte Film darüber ein */
+.room .room-film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 35% 50%; opacity: 0; animation: filmein 1.2s ease 5.5s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .room .room-film { display: none; } }
+@media print { .room .room-film { display: none; } }
+/* Zimmer-Rechner (Erlebniswerk, 16.12.) */
+.example[hidden], .ex-static[hidden], .calc[hidden] { display: none; }
+.calc { display: grid; gap: 1.1rem; margin-top: .6rem; }
+.calc-hint, .calc-small { margin: 0; font-size: .9rem; color: var(--muted); }
+.calc-dims { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .75rem; }
+.calc label { font-weight: 600; }
+.calc-dims label { display: grid; gap: .3rem; }
+.calc .u { font-weight: 400; color: var(--muted); font-size: .85rem; }
+.calc input[type="number"] { font: inherit; min-height: 48px; padding: .5rem .7rem; border: 2px solid #8a857b; border-radius: .4rem; background: #fff; color: var(--ink); width: 100%; }
+.calc input:focus-visible { outline: 3px solid var(--petrol); outline-offset: 2px; }
+.calc-what { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+.calc-what legend { font-weight: 700; margin-bottom: .4rem; padding: 0; }
+.calc-what label { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; font-weight: 500; }
+.calc-what input { width: 1.15rem; height: 1.15rem; accent-color: var(--petrol); }
+.calc-ceil { flex-basis: 100%; }
+.calc-out { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .6rem; padding: 1rem 1.1rem; background: #fff; border-radius: .4rem; }
+.calc-area { color: var(--muted); }
+.calc-sum { font: italic 400 clamp(1.9rem, 4vw, 2.6rem)/1 "Instrument Serif", serif; color: var(--petrol); }
+
+/* Wunschwoche: freie Wochen (Inhalt über pflege/, Anfrage unter anfrage/) */
+.wochen { --w-akzent: var(--petrol); padding: clamp(3rem, 7vw, 5rem) clamp(1rem, 5vw, 4rem); background: #fff; color: #1b1b1b; border-top: 1px solid #d6d6d6; }
+.wochen h2 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; margin: 0 0 1rem; }
+.wochen .w-lead { max-width: 40rem; margin: 0; font-size: 1.1rem; }
+.wochen .kw-liste { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.75rem, 1fr)); gap: .6rem; }
+.wochen .kw { display: grid; gap: .1rem; padding: .7rem .85rem; border: 2px solid #c4c4c4; border-radius: 10px; background: #fff; }
+.wochen .kw-nr { font-weight: 700; font-size: 1.1rem; }
+.wochen .kw-dat { font-size: .95rem; color: #555; font-variant-numeric: tabular-nums; }
+.wochen .kw-stand { font-size: .9rem; font-weight: 700; }
+.wochen .kw-stand::before { content: ""; display: inline-block; width: .7rem; height: .7rem; margin-right: .35rem; border-radius: 50%; vertical-align: -.05em; }
+.wochen .kw-frei { border-color: #2f7a45; }
+.wochen .kw-frei .kw-stand::before { background: #2f7a45; }
+.wochen .kw-wenig { border-color: #c27c0e; }
+.wochen .kw-wenig .kw-stand::before { background: #c27c0e; }
+.wochen .kw-voll { border-style: dashed; color: #555; background: #f4f4f4; }
+.wochen .kw-voll .kw-nr { text-decoration: line-through; }
+.wochen .kw-voll .kw-stand::before { border: 2px solid currentColor; }
+.wochen .kw-info { max-width: 42rem; margin: 1rem 0 0; font-size: .95rem; color: #555; }
+.wochen .kw-los { margin: 1.5rem 0 0; }
+.wochen .kw-knopf { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--w-akzent); color: #fff; font-weight: 700; text-decoration: none; border-radius: 999px; }
+.wochen .kw-knopf:hover { filter: brightness(.85); }
+.wochen .kw-knopf:focus-visible { outline: 3px solid #1b1b1b; outline-offset: 3px; }

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Studio Perlmutt – Kosmetik und Nägel in Stuttgart (Demoseite)</title>
+<meta name="description" content="Demoseite Kosmetik- und Nagelstudio von Erlebniswerk mit Behandlungsplaner. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#f7f1ee">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/mulish-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Perlmutt <span>Kosmetik &amp; Nägel</span></a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#planer">Termin planen</a></li>
+      <li><a href="#hygiene">Hygiene</a></li>
+      <li><a href="#studio">Studio</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <figure class="spiegel">
+      <img src="img/studio-1200.webp" srcset="img/studio-700.webp 700w, img/studio-1200.webp 1200w" sizes="(min-width: 56em) 40vw, 80vw" width="1200" height="1500" alt="Zeichnung: ruhiger Behandlungsplatz mit Liege, Handtuchrollen, Pflanze und rundem Spiegel, daneben ein Maniküretisch mit Nagellackfläschchen">
+      <video class="hero-film" data-demo-film muted playsinline controls preload="none" poster="img/studio-film-poster.webp" width="960" height="540" aria-label="Kurzer Film ohne Ton, fünf Sekunden: heller Behandlungsraum mit Liege, rosa Handtüchern, Monstera, rundem Spiegel und einer Reihe Nagellacke">
+        <source src="img/studio-film.webm" type="video/webm">
+        <source src="img/studio-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+    <div class="hero-copy">
+      <p class="kicker">Kosmetikstudio · Stuttgart-West</p>
+      <h1 id="h1">Eine Stunde, die nur Ihnen gehört.</h1>
+      <p class="lead">Gesichtsbehandlungen, Maniküre, Pediküre und Wimpern. Zwei Kosmetikerinnen, zwei Plätze, kein Gedränge. Stellen Sie Ihren Termin selbst zusammen und sehen Sie sofort, wie lange er dauert.</p>
+      <p class="actions"><a class="btn" href="#planer">Termin zusammenstellen</a></p>
+    </div>
+  </section>
+
+  <section id="planer" class="planer" aria-labelledby="planer-h">
+    <h2 id="planer-h">Ihr Termin, Schritt für Schritt</h2>
+    <p class="intro">Wählen Sie Behandlungen aus. Die Zeitleiste zeigt, wann Sie wieder gehen.</p>
+    <div class="p-static">
+      <p>Termine vergeben wir telefonisch unter <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a>. Hier alle Preise:</p>
+    </div>
+    <form class="p-form">
+      <fieldset>
+        <legend>Gesicht</legend>
+        <label><input type="checkbox" value="Klassische Gesichtsbehandlung|75|69"><span class="nm">Klassische Gesichtsbehandlung</span><span class="d">75 Min.</span><span class="pr">69 €</span></label>
+        <label><input type="checkbox" value="Ausreinigung kurz|40|42"><span class="nm">Ausreinigung kurz</span><span class="d">40 Min.</span><span class="pr">42 €</span></label>
+        <label><input type="checkbox" value="Augenbrauen zupfen und färben|20|19"><span class="nm">Augenbrauen zupfen und färben</span><span class="d">20 Min.</span><span class="pr">19 €</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Hände und Füße</legend>
+        <label><input type="checkbox" value="Maniküre mit Lack|45|35"><span class="nm">Maniküre mit Lack</span><span class="d">45 Min.</span><span class="pr">35 €</span></label>
+        <label><input type="checkbox" value="Gel-Modellage Neu|90|65"><span class="nm">Gel-Modellage, neu</span><span class="d">90 Min.</span><span class="pr">65 €</span></label>
+        <label><input type="checkbox" value="Pediküre medizinisch|50|42"><span class="nm">Pediküre, medizinisch</span><span class="d">50 Min.</span><span class="pr">42 €</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Wimpern</legend>
+        <label><input type="checkbox" value="Wimpernlifting|60|59"><span class="nm">Wimpernlifting mit Färben</span><span class="d">60 Min.</span><span class="pr">59 €</span></label>
+      </fieldset>
+      <div class="zeitleiste" hidden>
+        <label class="start">Beginn <select name="start"><option>9:00</option><option>10:00</option><option selected>11:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option></select></label>
+        <ol class="leiste" aria-label="Ablauf Ihres Termins"></ol>
+        <p class="ergebnis" role="status" aria-live="polite"></p>
+        <p class="z-actions"><a class="btn z-mail" href="mailto:termin@studio-perlmutt.example">Termin per E-Mail anfragen</a> <a class="z-tel" href="tel:+490000000000">oder anrufen</a></p>
+      </div>
+    </form>
+  </section>
+
+  <section id="hygiene" class="hygiene" aria-labelledby="hyg-h">
+    <h2 id="hyg-h">Was Sie nicht sehen, aber wissen sollten</h2>
+    <ul class="punkte">
+      <li><h3>Instrumente sterilisiert</h3><p>Feilen und Zangen kommen nach jeder Kundin in den Sterilisator. Einwegfeilen nehmen Sie mit nach Hause.</p></li>
+      <li><h3>Ausgebildet und geprüft</h3><p>Staatlich geprüfte Kosmetikerin und medizinische Fußpflegerin, regelmäßige Hygieneschulung.</p></li>
+      <li><h3>Ehrliche Beratung</h3><p>Wenn eine Behandlung für Ihre Haut nicht passt, sagen wir es. Auch wenn wir dann weniger verdienen.</p></li>
+    </ul>
+  </section>
+
+  <section id="studio" class="studio" aria-labelledby="studio-h">
+    <h2 id="studio-h">Das Studio</h2>
+    <p>Rotebühlstraße 00, 70178 Stuttgart · zweiter Stock mit Aufzug · S-Bahn Feuersee</p>
+    <p>Dienstag bis Freitag 9 bis 19 Uhr · Samstag 9 bis 14 Uhr</p>
+    <p class="call"><a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+    <p class="small">Absagen bitte bis 24 Stunden vorher, sonst berechnen wir die Hälfte.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Studio Perlmutt · Stuttgart-West</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="planer.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

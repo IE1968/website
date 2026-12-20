@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Zweisam – Hochzeitsplanung in Potsdam und Berlin (Demoseite)</title>
+<meta name="description" content="Demoseite Hochzeitsplanerin von Erlebniswerk mit Hochzeitsplaner: Zeitplan, Budgetaufteilung und Erstgespräch. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#faf5ee">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/italiana.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/raleway-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Zweisam</a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#planer">Ihr Zeitplan</a></li>
+      <li><a href="#pakete">Pakete</a></li>
+      <li><a href="#ueber">Über uns</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <p class="kicker">Hochzeitsplanung in Potsdam und Berlin</p>
+      <h1 id="h1">Sie feiern. Wir denken an&nbsp;alles&nbsp;andere.</h1>
+      <svg class="ranke" viewBox="0 0 320 40" aria-hidden="true"><path d="M4 22c40-18 70 14 110 0 18-6 26-16 46-16s28 10 46 16c40 14 70-18 110 0"/><path d="M160 6c-6 8-6 16 0 24 6-8 6-16 0-24z"/><path d="M114 22c-8-10-20-12-28-6M206 22c8-10 20-12 28-6"/></svg>
+      <p class="lead">Von der Suche nach dem Ort bis zum letzten Tanz: Wir planen ganze Hochzeiten oder nur die Teile, die Ihnen über den Kopf wachsen. Geben Sie Ihr Datum ein und sehen Sie, was jetzt wichtig ist.</p>
+      <p class="actions"><a class="btn" href="#planer">Zeitplan ansehen</a> <a class="btn ghost" href="#pakete">Pakete</a></p>
+    </div>
+    <figure class="tafel">
+      <img src="img/tafel-1200.webp" srcset="img/tafel-700.webp 700w, img/tafel-1200.webp 1200w" sizes="(min-width: 60em) 40vw, 88vw" width="1200" height="1500" alt="Feine Strichzeichnung mit Aquarell: gedeckte Hochzeitstafel unter Bäumen mit Windlichtern, Rosen und Eukalyptus, Lichterketten in den Ästen">
+      <video class="hero-film" data-demo-film muted loop playsinline controls preload="none" poster="img/tafel-film-poster.webp" width="960" height="540" aria-label="Film: gedeckte Hochzeitstafel unter Bäumen in der Dämmerung, Kerzen und Lichterketten">
+        <source src="img/tafel-film.webm" type="video/webm">
+        <source src="img/tafel-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <section id="planer" class="planer" aria-labelledby="planer-h">
+    <div class="z-head">
+      <h2 id="planer-h">Ihr Hochzeitsplan</h2>
+      <p>Datum, Gäste und Budget eintragen. Wir zeigen, was jetzt ansteht, wie sich das Budget üblicherweise verteilt und welches Paket passt. Nichts davon wird gespeichert.</p>
+    </div>
+    <div class="z-static">
+      <p>Teilplanung ab 1.900 €, Komplettplanung ab 3.900 €, Koordination am Hochzeitstag 990 €. Erstgespräch kostenlos: <a href="mailto:hallo@zweisam.example">hallo@zweisam.example</a></p>
+    </div>
+    <form class="z-form" hidden>
+      <div class="eingaben">
+        <label class="feld">Hochzeitsdatum <input type="date" name="datum" required></label>
+        <div class="feld">
+          <label for="gaeste">Gäste: <output id="g-out" for="gaeste">70</output></label>
+          <input type="range" id="gaeste" name="gaeste" min="10" max="200" step="5" value="70">
+        </div>
+        <label class="feld">Budget in Euro <input type="number" name="budget" min="3000" max="200000" step="500" value="22000" inputmode="numeric"></label>
+      </div>
+      <div class="z-ausgabe" role="status" aria-live="polite">
+        <p class="countdown"></p>
+      </div>
+      <div class="z-spalten">
+        <div class="faellig">
+          <h3>Was jetzt dran ist</h3>
+          <ul class="aufgaben"></ul>
+        </div>
+        <div class="budget">
+          <h3>So verteilt sich das Budget</h3>
+          <ul class="balken"></ul>
+          <p class="b-hinweis"></p>
+        </div>
+      </div>
+      <div class="empfehlung">
+        <p class="e-text"></p>
+        <p><a class="btn z-mail" href="#planer">Kostenloses Erstgespräch anfragen</a></p>
+      </div>
+    </form>
+  </section>
+
+  <section id="pakete" class="pakete" aria-labelledby="pakete-h">
+    <h2 id="pakete-h">Pakete</h2>
+    <ul class="karten">
+      <li><h3>Am Hochzeitstag</h3><p class="preis">990 €</p><p>Wir übernehmen ab sechs Wochen vorher: Ablaufplan, Absprachen mit allen Dienstleistern und den ganzen Tag vor Ort.</p></li>
+      <li><h3>Teilplanung</h3><p class="preis">ab 1.900 €</p><p>Sie wählen drei Bereiche, zum Beispiel Ort, Dienstleister und Deko. Dazu die Koordination am Tag.</p></li>
+      <li><h3>Komplettplanung</h3><p class="preis">ab 3.900 €</p><p>Alles aus einer Hand, ab etwa zehn Monaten vor dem Datum. Ab 80 Gästen 15 € pro weiterem Gast.</p></li>
+    </ul>
+    <p class="hinweis">Alle Preise inklusive 19 % MwSt. Kosten für Ort, Essen und Dienstleister zahlen Sie direkt, ohne Aufschlag.</p>
+  </section>
+
+  <section id="ueber" class="ueber" aria-labelledby="ueber-h">
+    <h2 id="ueber-h">Wir sind Zweisam</h2>
+    <p>Hanna und Yusuf haben zusammen über 200 Hochzeiten begleitet, in Schlössern, Scheunen und Schrebergärten. Wir sagen auch, wenn etwas nicht nötig ist.</p>
+    <blockquote class="stimme">
+      <p>„Wir haben am Hochzeitstag kein einziges Mal auf die Uhr geschaut.“</p>
+      <footer><span class="namen">Lea &amp; Jonas</span> · Hochzeit im Neuen Garten</footer>
+    </blockquote>
+    <div class="adresse">
+      <p><strong>Zweisam Hochzeitsplanung</strong><br>Brandenburger Straße 00, 14467 Potsdam</p>
+      <p>Termine nach Vereinbarung, auch abends und am Samstag</p>
+      <p><a href="mailto:hallo@zweisam.example">hallo@zweisam.example</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Zweisam · Hochzeitsplanung · Potsdam</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="planer.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

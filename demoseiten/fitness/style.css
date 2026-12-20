@@ -1,0 +1,84 @@
+/* Halle 7 – Stahl, Beton, Kreide, ein Neonstreifen. Anton (Überschriften, groß) + Inter. Schwarz #0f0f0f, Beton #1c1d1f, Kreide #f2f2ee (17:1), Neon #c6f135 nur auf Dunkel (15:1) */
+@font-face { font-family: "Anton"; src: url("../fonts/anton.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/inter-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --schwarz: #0f0f0f; --beton: #1c1d1f; --beton2: #2a2c2f; --kreide: #f2f2ee; --neon: #c6f135; --grau: #b4b6b9; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--schwarz); color: var(--kreide); font: 400 1.0625rem/1.6 "Inter", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--neon); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--neon); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Anton", Impact, sans-serif; font-weight: 400; margin: 0; line-height: .95; text-transform: uppercase; letter-spacing: .01em; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; padding: .9rem var(--pad); border-bottom: 1px solid var(--beton2); }
+.brand { font: 400 2rem/1 "Anton", sans-serif; text-transform: uppercase; text-decoration: none; display: inline-flex; align-items: center; gap: .2rem; min-height: 44px; }
+.brand b { font-weight: 400; color: var(--schwarz); background: var(--neon); padding: 0 .3rem; }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0; padding: 0; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .875rem; }
+.top li a:hover { color: var(--neon); }
+
+.hero { position: relative; display: grid; overflow: hidden; }
+.lok { margin: 0; grid-area: 1 / 1; aspect-ratio: 16 / 9; min-height: 30rem; background: var(--beton); }
+.lok img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(.3) brightness(.55) contrast(1.1); }
+.hero-copy { grid-area: 1 / 1; align-self: end; padding: clamp(2rem, 6vw, 5rem) var(--pad); position: relative; background: linear-gradient(transparent, rgba(15,15,15,.92) 35%); }
+.hero h1 { font-size: clamp(3.2rem, 11vw, 8.5rem); }
+.hero h1 span { display: block; }
+.hero h1 span:last-child { color: var(--neon); }
+/* Neonröhre zündet einmal */
+.hero h1 span:last-child { animation: zuenden 1.4s steps(1) .5s both; }
+@keyframes zuenden { 0% { opacity: .15; } 12% { opacity: 1; } 18% { opacity: .2; } 30% { opacity: 1; } 36% { opacity: .35; } 46%, 100% { opacity: 1; } }
+.lead { font-size: 1.15rem; max-width: 34rem; margin: 1.5rem 0 0; color: #e0e0dc; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: .5rem 1.5rem; background: var(--neon); color: var(--schwarz); font-weight: 800; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%); }
+.btn:hover { background: #dbff5c; }
+.btn.ghost { background: var(--kreide); }
+
+.plan, .preise, .halle { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.plan h2, .preise h2, .halle h2 { font-size: clamp(2.8rem, 8vw, 5.5rem); }
+.intro { color: var(--grau); max-width: 40rem; margin: 1rem 0 0; }
+.filter { margin: 2rem 0 0; display: grid; gap: .75rem; }
+.filter[hidden] { display: none; }
+.f-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.f-h { font-weight: 800; text-transform: uppercase; letter-spacing: .08em; font-size: .875rem; min-width: 3.5rem; }
+.f-row button { min-height: 44px; padding: .3rem 1rem; font: 700 .95rem "Inter", sans-serif; color: var(--kreide); background: transparent; border: 2px solid #55585c; cursor: pointer; }
+.f-row button:hover { border-color: var(--kreide); }
+.f-row button[aria-pressed="true"] { background: var(--neon); border-color: var(--neon); color: var(--schwarz); }
+.f-status { margin: 0; color: var(--grau); min-height: 1.6em; }
+.woche { display: grid; gap: 1px; margin-top: 1.5rem; background: var(--beton2); border: 1px solid var(--beton2); }
+.tag { background: var(--beton); padding: 1rem; }
+.tag h3 { font-size: 1.6rem; display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.tag.heute { background: #23251c; box-shadow: inset 0 4px 0 var(--neon); }
+.heute-marke { font: 800 .75rem "Inter", sans-serif; letter-spacing: .1em; background: var(--neon); color: var(--schwarz); padding: .2rem .5rem; }
+.tag ul { list-style: none; margin: .8rem 0 0; padding: 0; display: grid; gap: .5rem; }
+.tag li { padding: .55rem .7rem; background: var(--beton2); border-left: 4px solid var(--grau); font-weight: 600; line-height: 1.35; }
+.tag li[hidden] { display: none; }
+.tag li[data-art="kraft"] { border-color: var(--neon); } .tag li[data-art="cardio"] { border-color: #ff8a3d; } .tag li[data-art="ruhe"] { border-color: #7cc4ff; } .tag li[data-art="kampf"] { border-color: #ff5c7a; }
+.tag time { display: block; font-variant-numeric: tabular-nums; color: var(--grau); font-weight: 700; font-size: .875rem; }
+.tag li span { display: block; font-weight: 400; color: var(--grau); font-size: .875rem; }
+.tag .leer { color: var(--grau); font-size: .9rem; margin: .8rem 0 0; }
+@media (min-width: 64em) { .woche { grid-template-columns: repeat(7, 1fr); } .tag { padding: .9rem .6rem; } .tag h3 { font-size: 1.35rem; } }
+@media (min-width: 40em) and (max-width: 63.99em) { .woche { grid-template-columns: repeat(2, 1fr); } }
+
+.preise { background: var(--beton); }
+.tarife { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.tarife li { padding: 1.5rem; border: 2px solid #55585c; }
+.tarife .top-t { border-color: var(--neon); background: #23251c; }
+.tarife h3 { font-size: 2rem; }
+.tarife .p { margin: .8rem 0 .3rem; font: 800 2.6rem/1 "Inter", sans-serif; font-variant-numeric: tabular-nums; color: var(--neon); }
+.tarife .p span { font-size: 1rem; font-weight: 500; color: var(--grau); }
+.tarife p { margin: 0; color: #d6d7d3; }
+.extra { margin: 2rem 0 0; max-width: 40rem; }
+
+.halle p { max-width: 40rem; color: #d6d7d3; }
+.gross { font: 400 clamp(2rem, 6vw, 3.4rem)/1 "Anton", sans-serif; text-transform: uppercase; color: var(--neon) !important; }
+.call a { font-weight: 800; font-size: clamp(1.8rem, 5vw, 2.6rem); display: inline-block; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); border-top: 1px solid var(--beton2); font-size: .95rem; color: var(--grau); }
+.foot p { margin: 0; } .foot a { margin-right: 1.25rem; color: var(--kreide); }
+@media (prefers-reduced-motion: reduce) { .hero h1 span:last-child { opacity: 1; } }
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.lok { position: relative; }
+.lok .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 1.9s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .lok .hero-film { display: none; } }
+@media print { .lok .hero-film { display: none; } }
+/* Fitness: Film läuft einmal 5 s und bleibt auf dem Neon-Bild stehen; gleicher Filter wie das Bild, Text liegt darüber */
+.lok .hero-film { filter: grayscale(.2) brightness(.75) contrast(1.1); }
+.hero-copy { z-index: 3; }

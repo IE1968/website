@@ -1,0 +1,107 @@
+/* Wolters Bedachungen – Schiefer und Ziegel. Oswald + Public Sans. Schiefer #263038, Ziegel #a33a24 (6,6:1 auf Weiß), Himmel #e8eef2 */
+@font-face { font-family: "Oswald"; src: url("../fonts/oswald-var.woff2") format("woff2"); font-weight: 200 700; font-display: swap; }
+@font-face { font-family: "Public Sans"; src: url("../fonts/public-sans-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --slate: #263038; --brick: #a33a24; --sky: #e8eef2; --muted: #4f5a63; --pad: clamp(1rem, 5vw, 4rem); }
+body { background: #fff; color: var(--slate); font: 400 1.0625rem/1.65 "Public Sans", system-ui, sans-serif; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--brick); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Oswald", Impact, sans-serif; font-weight: 600; margin: 0; line-height: 1.05; text-transform: uppercase; letter-spacing: .01em; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem var(--pad); background: var(--slate); color: #fff; }
+.brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; font: 600 1.6rem/1 "Oswald", sans-serif; text-transform: uppercase; }
+.brand small { display: block; font: 400 .7rem "Public Sans", sans-serif; letter-spacing: .3em; color: #c5ced5; margin-top: .25rem; }
+.roof { width: 2.4rem; height: 1.4rem; background: var(--brick); clip-path: polygon(50% 0, 100% 100%, 82% 100%, 50% 36%, 18% 100%, 0 100%); }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; margin: 0; padding: 0; }
+.top li a { text-decoration: none; text-transform: uppercase; letter-spacing: .1em; font-size: .9rem; display: inline-block; padding: .55rem 0; border-bottom: 2px solid transparent; }
+.top li a:hover { border-color: #e0937f; }
+
+.hero { display: grid; gap: 2rem; background: var(--sky); padding: clamp(3rem, 8vw, 6rem) var(--pad) 0; overflow: hidden; }
+.hero-copy { padding-bottom: clamp(2rem, 6vw, 5rem); }
+.kicker { font-weight: 700; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--brick); margin: 0 0 1rem; }
+.hero h1 { font-size: clamp(2.6rem, 7.5vw, 6rem); max-width: 13ch; }
+.lead { max-width: 34rem; font-size: 1.15rem; margin: 1.5rem 0; }
+.storm { display: inline-block; margin: 0; padding: .8rem 1rem; background: #fff; border-left: 5px solid var(--brick); }
+.storm a { font-weight: 700; }
+/* Einstieg: Dach wird Reihe für Reihe von der Traufe zum First eingedeckt (einmalig, ca. 3,5 s) */
+.dachbild { position: relative; width: 100%; margin: 0 0 clamp(2rem, 5vw, 4rem); aspect-ratio: 4 / 3; align-self: center; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent), linear-gradient(transparent, #000 5%, #000 95%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent), linear-gradient(transparent, #000 5%, #000 95%, transparent); mask-composite: intersect; }
+.dachbild img, .dachbild svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dachbild .b { transform-box: fill-box; transform-origin: 0 50%; transform: scaleX(0); animation: decken .42s cubic-bezier(.45,.05,.3,1) forwards; }
+.dachbild .b1 { animation-delay: .6s; } .dachbild .b2 { animation-delay: .95s; } .dachbild .b3 { animation-delay: 1.3s; } .dachbild .b4 { animation-delay: 1.65s; }
+.dachbild .b5 { animation-delay: 2s; } .dachbild .b6 { animation-delay: 2.35s; } .dachbild .b7 { animation-delay: 2.7s; } .dachbild .b8 { animation-delay: 3.05s; }
+@keyframes decken { to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .dachbild .b { transform: none; } }
+@media (max-width: 49.99em) {
+  .hero { display: flex; flex-direction: column; gap: 0; }
+  .hero-copy { display: contents; }
+  .dachbild { order: 1; margin: 1.5rem 0 1rem; }
+  .hero .lead { order: 2; } .hero .storm { order: 3; align-self: flex-start; margin-bottom: 2.5rem; }
+}
+
+.cost { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.cost h2, .services h2, .contact h2 { font-size: clamp(2rem, 5vw, 3.6rem); }
+.intro { max-width: 40rem; color: var(--muted); }
+.total { margin: 2rem 0 1rem; font: 600 clamp(2.6rem, 8vw, 5.5rem)/1 "Oswald", sans-serif; }
+.total span { display: block; font: 600 .85rem "Public Sans", sans-serif; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin-bottom: .4rem; }
+.bar { display: flex; height: 3rem; gap: 3px; }
+.bar span { height: 100%; transform-origin: left; animation: grow .9s cubic-bezier(.2,.8,.2,1) both; }
+.s1 { width: 7.1%; background: #8899a6; } .s2 { width: 10.7%; background: #5d6d79; animation-delay: .1s !important; } .s3 { width: 23.2%; background: #d9b48a; animation-delay: .2s !important; }
+.s4 { width: 14.3%; background: #6b4f3a; animation-delay: .3s !important; } .s5 { width: 35.5%; background: var(--brick); animation-delay: .4s !important; } .s6 { width: 9.2%; background: #b87333; animation-delay: .5s !important; }
+@keyframes grow { from { transform: scaleX(0); } }
+.legend { margin: 1.5rem 0 0; display: grid; gap: .2rem 3rem; }
+.legend div { display: flex; align-items: center; gap: .75rem; padding: .55rem 0; border-bottom: 1px solid #dde3e8; }
+.legend div::before { content: ""; width: 1rem; height: 1rem; flex: none; }
+.l1::before { background: #8899a6; } .l2::before { background: #5d6d79; } .l3::before { background: #d9b48a; } .l4::before { background: #6b4f3a; } .l5::before { background: var(--brick); } .l6::before { background: #b87333; }
+.legend dd { margin: 0 0 0 auto; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.note { margin: 1.5rem 0 0; color: var(--muted); max-width: 44rem; }
+
+.services { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--slate); color: #fff; }
+.layers { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: .5rem; }
+.layers li { padding: 1.25rem 1.5rem; background: #303c46; border-left: 6px solid var(--brick); transition: transform .3s; }
+.layers li:nth-child(2) { margin-left: 4%; } .layers li:nth-child(3) { margin-left: 8%; } .layers li:nth-child(4) { margin-left: 12%; }
+.layers li:hover { transform: translateX(.5rem); }
+.layers h3 { font-size: 1.4rem; margin-bottom: .3rem; }
+.layers p { margin: 0; color: #d3dbe1; }
+.services :focus-visible { outline-color: #fff; }
+
+.contact { display: grid; gap: 2rem 4rem; padding: clamp(3rem, 7vw, 6rem) var(--pad); align-items: end; }
+.contact p { max-width: 34rem; }
+address { font-style: normal; line-height: 1.9; font-size: 1.1rem; }
+address a { font: 600 1.8rem "Oswald", sans-serif; color: var(--brick); text-decoration: none; display: inline-block; padding: .2rem 0; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.5rem var(--pad); background: var(--slate); color: #c5ced5; font-size: .875rem; }
+.foot p { margin: 0; } .foot a { margin-left: 1.25rem; color: #fff; display: inline-block; padding: .4rem 0; }
+.foot :focus-visible { outline-color: #fff; }
+
+@media (min-width: 50em) {
+  .hero { grid-template-columns: 1fr 1.1fr; align-items: center; column-gap: clamp(2rem, 4vw, 4rem); }
+  .legend { grid-template-columns: 1fr 1fr; }
+  .contact { grid-template-columns: 1.3fr 1fr; }
+}
+.top :focus-visible { outline-color: #fff; }
+/* Film oben im Einstieg: erst läuft die Zeichnung, dann blendet der echte Film darüber ein */
+.dachbild .dachbild-film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0; animation: filmein 1.2s ease 4.2s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .dachbild .dachbild-film { display: none; } }
+@media print { .dachbild .dachbild-film { display: none; } }
+
+/* Wunschwoche: freie Wochen (Inhalt über pflege/, Anfrage unter anfrage/) */
+.wochen { --w-akzent: var(--brick); padding: clamp(3rem, 7vw, 5rem) clamp(1rem, 5vw, 4rem); background: #fff; color: #1b1b1b; border-top: 1px solid #d6d6d6; }
+.wochen h2 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; margin: 0 0 1rem; }
+.wochen .w-lead { max-width: 40rem; margin: 0; font-size: 1.1rem; }
+.wochen .kw-liste { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.75rem, 1fr)); gap: .6rem; }
+.wochen .kw { display: grid; gap: .1rem; padding: .7rem .85rem; border: 2px solid #c4c4c4; border-radius: 10px; background: #fff; }
+.wochen .kw-nr { font-weight: 700; font-size: 1.1rem; }
+.wochen .kw-dat { font-size: .95rem; color: #555; font-variant-numeric: tabular-nums; }
+.wochen .kw-stand { font-size: .9rem; font-weight: 700; }
+.wochen .kw-stand::before { content: ""; display: inline-block; width: .7rem; height: .7rem; margin-right: .35rem; border-radius: 50%; vertical-align: -.05em; }
+.wochen .kw-frei { border-color: #2f7a45; }
+.wochen .kw-frei .kw-stand::before { background: #2f7a45; }
+.wochen .kw-wenig { border-color: #c27c0e; }
+.wochen .kw-wenig .kw-stand::before { background: #c27c0e; }
+.wochen .kw-voll { border-style: dashed; color: #555; background: #f4f4f4; }
+.wochen .kw-voll .kw-nr { text-decoration: line-through; }
+.wochen .kw-voll .kw-stand::before { border: 2px solid currentColor; }
+.wochen .kw-info { max-width: 42rem; margin: 1rem 0 0; font-size: .95rem; color: #555; }
+.wochen .kw-los { margin: 1.5rem 0 0; }
+.wochen .kw-knopf { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--w-akzent); color: #fff; font-weight: 700; text-decoration: none; border-radius: 999px; }
+.wochen .kw-knopf:hover { filter: brightness(.85); }
+.wochen .kw-knopf:focus-visible { outline: 3px solid #1b1b1b; outline-offset: 3px; }

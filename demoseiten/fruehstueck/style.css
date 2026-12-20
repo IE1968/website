@@ -1,0 +1,90 @@
+/* Morgenstund – Butter, Eigelb, Himbeermarmelade. Shrikhand (nur Überschriften) + Nunito Sans. Butter #fff2c7, Nachtblau #1f2d55 (12:1), Marmelade #a3173f (7:1), Eigelb #f5a623 nur als Fläche */
+@font-face { font-family: "Shrikhand"; src: url("../fonts/shrikhand.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Nunito Sans"; src: url("../fonts/nunito-sans-var.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+:root { --butter: #fff2c7; --nacht: #1f2d55; --marm: #a3173f; --gelb: #f5a623; --milch: #fffaf0; --muted: #4a5170; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--butter); color: var(--nacht); font: 400 1.0625rem/1.6 "Nunito Sans", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--marm); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--marm); outline-offset: 3px; border-radius: 6px; }
+h1, h2 { font-family: "Shrikhand", Georgia, serif; font-weight: 400; margin: 0; line-height: 1.08; }
+h3 { margin: 0; font-weight: 900; line-height: 1.2; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; padding: 1rem var(--pad); }
+.brand { font: 400 1.8rem/1 "Shrikhand", serif; color: var(--marm); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; background: var(--milch); border-radius: 999px; text-decoration: none; font-weight: 800; box-shadow: 0 2px 0 var(--nacht); }
+.top li a:hover { background: #fff; transform: translateY(-1px); }
+
+.hero { position: relative; padding: clamp(2rem, 6vw, 5rem) var(--pad); display: grid; gap: 2.5rem; align-items: center; overflow: hidden; }
+/* Sonne geht einmal auf */
+.sonne { position: absolute; z-index: 0; width: 60vmin; height: 60vmin; right: -10vmin; top: 8%; border-radius: 50%; background: radial-gradient(circle, #ffd56b 0 55%, rgba(255, 213, 107, 0) 70%); animation: aufgang 2.4s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes aufgang { from { transform: translateY(50%); opacity: 0; } }
+.hero-copy, .tisch-bild { position: relative; z-index: 1; }
+.hero h1 { font-size: clamp(2.6rem, 7.5vw, 5.4rem); color: var(--marm); max-width: 12ch; }
+.lead { font-size: 1.2rem; max-width: 33rem; margin: 1.5rem 0 0; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: .5rem 1.5rem; background: var(--marm); color: #fff; font-weight: 900; text-decoration: none; border-radius: 999px; box-shadow: 0 4px 0 var(--nacht); transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translateY(2px); box-shadow: 0 2px 0 var(--nacht); }
+.btn.alt { background: var(--milch); color: var(--nacht); }
+.tisch-bild { margin: 0; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: var(--milch); border: 8px solid var(--milch); box-shadow: 0 0 0 3px var(--nacht); }
+.tisch-bild img { width: 100%; height: 100%; object-fit: cover; }
+
+.karte { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--milch); }
+.karte h2, .reserv h2, .zeiten h2 { font-size: clamp(2.2rem, 6vw, 3.8rem); }
+.filter { margin: 1.5rem 0 0; }
+.filter[hidden] { display: none; }
+.f-h { margin: 0 0 .5rem; font-weight: 800; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chips button { min-height: 44px; padding: .3rem 1.1rem; font: 800 1rem "Nunito Sans", sans-serif; color: var(--nacht); background: var(--butter); border: 2px solid var(--nacht); border-radius: 999px; cursor: pointer; }
+.chips button[aria-pressed="true"] { background: var(--nacht); color: #fff; }
+.f-status { margin: .5rem 0 0; color: var(--muted); min-height: 1.6em; }
+.teller { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.teller li { display: flex; flex-direction: column; padding: 1.4rem; background: #fff; border-radius: 2rem; border: 2px solid var(--nacht); }
+.teller li[hidden] { display: none; }
+.teller h3 { font-size: 1.3rem; }
+.teller p { margin: .5rem 0 0; color: var(--muted); }
+.teller .pr { margin-top: auto; padding-top: .8rem; font-weight: 900; font-size: 1.25rem; color: var(--marm); font-variant-numeric: tabular-nums; }
+.drinks { margin: 2rem 0 0; font-weight: 700; }
+
+.reserv { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.r-intro { max-width: 36rem; margin: 1rem 0 0; }
+.r-static { font-weight: 700; }
+.r-form[hidden], .r-static[hidden] { display: none; }
+.r-form { margin-top: 2rem; display: grid; gap: 1.5rem; }
+.r-form fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.r-h { display: block; font-weight: 900; font-size: 1.15rem; margin-bottom: .6rem; padding: 0; }
+.stepper { display: inline-flex; align-items: center; gap: .6rem; background: var(--milch); border-radius: 999px; padding: .3rem; border: 2px solid var(--nacht); }
+.stepper button { width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--nacht); color: #fff; font: 900 1.4rem/1 "Nunito Sans", sans-serif; cursor: pointer; }
+.stepper button:disabled { background: #b9bccb; cursor: not-allowed; }
+.pers { min-width: 2rem; text-align: center; font-weight: 900; font-size: 1.4rem; }
+.r-gross { margin: .6rem 0 0; font-weight: 700; color: var(--marm); }
+.r-tage, .r-zeiten { display: flex; flex-wrap: wrap; gap: .5rem; }
+.r-tage label, .r-zeiten label { position: relative; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 4.6rem; min-height: 52px; padding: .3rem .7rem; background: var(--milch); border: 2px solid var(--nacht); border-radius: 1rem; font-weight: 800; cursor: pointer; line-height: 1.2; }
+.r-tage small, .r-zeiten small { font-weight: 600; font-size: .8rem; }
+.r-tage input, .r-zeiten input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.r-tage label:has(input:checked), .r-zeiten label:has(input:checked) { background: var(--nacht); color: #fff; }
+.r-tage label:has(input:focus-visible), .r-zeiten label:has(input:focus-visible) { outline: 3px solid var(--marm); outline-offset: 2px; }
+.r-tage label.zu, .r-zeiten label.voll { background: transparent; border-style: dashed; color: #5c6078; cursor: not-allowed; text-decoration: line-through; }
+.r-out { padding: 1.4rem; background: var(--nacht); color: #fff; border-radius: 1.5rem; }
+.r-text { margin: 0; font-size: 1.2rem; font-weight: 700; }
+.r-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin: 1rem 0 0; }
+.r-out .btn { box-shadow: 0 4px 0 #0c1430; }
+.r-tel { display: inline-flex; align-items: center; min-height: 44px; color: #fff; font-weight: 700; }
+.r-small { margin: .8rem 0 0; color: #d7dcef; }
+.r-out :focus-visible { outline-color: var(--gelb); }
+.r-mail[aria-disabled="true"] { background: #6b7190; box-shadow: none; pointer-events: none; }
+
+.zeiten { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--marm); color: #fff; text-align: center; }
+.gross { font: 400 clamp(1.8rem, 5vw, 2.8rem)/1.2 "Shrikhand", serif; margin: 1rem 0; }
+.call a { font-weight: 900; font-size: clamp(1.8rem, 5vw, 2.6rem); color: #fff; display: inline-block; }
+.zeiten :focus-visible { outline-color: #fff; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); font-size: .95rem; }
+.foot p { margin: 0; } .foot a { margin-right: 1.25rem; }
+
+@media (min-width: 56em) { .hero { grid-template-columns: 1.15fr 1fr; } .r-form:not([hidden]) { grid-template-columns: 1fr 1fr; } .r-tag, .r-zeit { grid-column: span 1; } .r-pers, .r-out { grid-column: 1 / -1; } }
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.tisch-bild { position: relative; }
+.tisch-bild .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 2.6s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .tisch-bild .hero-film { display: none; } }
+@media print { .tisch-bild .hero-film { display: none; } }

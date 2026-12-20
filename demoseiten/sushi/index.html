@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Sushi Kaito – Sushi und Bento in Düsseldorf (Demoseite)</title>
+<meta name="description" content="Demoseite Sushi-Restaurant von Erlebniswerk mit Bento zum Zusammenstellen. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#f4f0e6">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/zen-old-mincho-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/zen-kaku-gothic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html"><span class="hanko" aria-hidden="true">魁</span>Sushi Kaito</a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#bento">Bento</a></li>
+      <li><a href="#theke">An der Theke</a></li>
+      <li><a href="#besuch">Besuch</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <figure class="theke">
+      <img src="img/theke-1200.webp" srcset="img/theke-700.webp 700w, img/theke-1200.webp 1200w" sizes="(min-width: 56em) 50vw, 100vw" width="1200" height="900" alt="Zeichnung: Hände formen an einer hellen Holztheke Nigiri, daneben ein Messer auf einem Tuch und eine Schale mit Reis">
+      <video class="hero-film" data-demo-film muted loop playsinline controls preload="none" poster="img/theke-film-poster.webp" width="960" height="540" aria-label="Kurzer Film ohne Ton: Nigiri mit Lachs und Thunfisch auf der Holztheke, dampfender Reis, Messer und Sojasauce">
+        <source src="img/theke-film.webm" type="video/webm">
+        <source src="img/theke-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+    <div class="hero-copy">
+      <h1 id="h1"><span>Morgens vom Großmarkt.</span> <span>Mittags in Ihrer Bento-Box.</span></h1>
+      <p class="lead">Kaito Mori hat in Osaka gelernt und schneidet seit 2011 an der Immermannstraße. Mittags gibt es Bento zum Mitnehmen, abends acht Plätze an der Theke.</p>
+      <p class="actions"><a class="btn" href="#bento">Bento zusammenstellen</a></p>
+    </div>
+  </section>
+
+  <section id="bento" class="bento" aria-labelledby="bento-h">
+    <div class="b-head">
+      <h2 id="bento-h">Ihr Bento, Fach für Fach</h2>
+      <p>Wählen Sie für jedes der vier Fächer. Abholung Montag bis Samstag von 11:30 bis 14:30 Uhr, bestellt bis 10 Uhr am selben Tag.</p>
+    </div>
+    <p class="b-static">Unsere Bento-Box kostet je nach Füllung 14 bis 24 €. Bestellen Sie bis 10 Uhr telefonisch unter <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a>.</p>
+    <form class="b-form" hidden>
+      <div class="faecher">
+        <fieldset data-fach="1">
+          <legend>Großes Fach: Nigiri, 4 Stück</legend>
+          <label><input type="radio" name="f1" value="Sake-Nigiri (Lachs)|7.90" checked><span>Sake <small>Lachs</small></span><b>7,90 €</b></label>
+          <label><input type="radio" name="f1" value="Maguro-Nigiri (Thunfisch)|9.50"><span>Maguro <small>Thunfisch</small></span><b>9,50 €</b></label>
+          <label><input type="radio" name="f1" value="Hamachi-Nigiri (Gelbschwanz)|10.50"><span>Hamachi <small>Gelbschwanz</small></span><b>10,50 €</b></label>
+          <label><input type="radio" name="f1" value="Tamago-Nigiri (Omelett, vegetarisch)|5.90"><span>Tamago <small>Omelett, vegetarisch</small></span><b>5,90 €</b></label>
+        </fieldset>
+        <fieldset data-fach="2">
+          <legend>Maki, 6 Stück</legend>
+          <label><input type="radio" name="f2" value="Kappa-Maki (Gurke, vegan)|3.90" checked><span>Kappa <small>Gurke, vegan</small></span><b>3,90 €</b></label>
+          <label><input type="radio" name="f2" value="Sake-Maki (Lachs)|4.90"><span>Sake <small>Lachs</small></span><b>4,90 €</b></label>
+          <label><input type="radio" name="f2" value="Futomaki (Gemüse, vegan)|5.90"><span>Futomaki <small>Gemüse, vegan</small></span><b>5,90 €</b></label>
+        </fieldset>
+        <fieldset data-fach="3">
+          <legend>Beilage</legend>
+          <label><input type="radio" name="f3" value="Edamame|3.50" checked><span>Edamame</span><b>3,50 €</b></label>
+          <label><input type="radio" name="f3" value="Gyoza mit Gemüse, 3 Stück|4.90"><span>Gyoza <small>3 Stück, Gemüse</small></span><b>4,90 €</b></label>
+          <label><input type="radio" name="f3" value="Wakame-Algensalat|3.90"><span>Wakame <small>Algensalat</small></span><b>3,90 €</b></label>
+        </fieldset>
+        <fieldset data-fach="4">
+          <legend>Suppe</legend>
+          <label><input type="radio" name="f4" value="Misosuppe|2.90" checked><span>Misosuppe</span><b>2,90 €</b></label>
+          <label><input type="radio" name="f4" value="ohne Suppe|0"><span>ohne Suppe</span><b>0,00 €</b></label>
+        </fieldset>
+      </div>
+      <div class="box-wrap">
+        <div class="box" aria-hidden="true">
+          <div class="fach f1"><span></span></div>
+          <div class="fach f2"><span></span></div>
+          <div class="fach f3"><span></span></div>
+          <div class="fach f4"><span></span></div>
+        </div>
+        <p class="b-sum" role="status" aria-live="polite">Ihr Bento <output class="b-total">18,20 €</output></p>
+        <label class="b-feld">Abholen um <select class="b-zeit"><option>11:30 Uhr</option><option>12:00 Uhr</option><option>12:30 Uhr</option><option>13:00 Uhr</option><option>13:30 Uhr</option><option>14:00 Uhr</option></select></label>
+        <p class="b-actions"><a class="btn b-mail" href="mailto:bento@sushi-kaito.example">Bento per E-Mail bestellen</a> <a class="b-tel" href="tel:+490000000000">oder anrufen</a></p>
+      </div>
+    </form>
+  </section>
+
+  <section id="theke" class="abend" aria-labelledby="theke-h">
+    <h2 id="theke-h">Abends: acht Plätze an der Theke</h2>
+    <div class="ab-grid">
+      <p>Omakase heißt: Der Koch entscheidet. Zwölf Gänge, was der Markt hergibt, rund zwei Stunden. Nur mit Reservierung, nur Donnerstag bis Samstag.</p>
+      <dl class="om">
+        <div><dt>Omakase, 12 Gänge</dt><dd>89 €</dd></div>
+        <div><dt>Sake-Begleitung, 5 Gläser</dt><dd>38 €</dd></div>
+        <div><dt>Beginn</dt><dd>18:30 und 20:45 Uhr</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="besuch" class="besuch" aria-labelledby="besuch-h">
+    <h2 id="besuch-h">Besuch</h2>
+    <p>Immermannstraße 00, 40210 Düsseldorf, fünf Minuten vom Hauptbahnhof</p>
+    <p>Mittag Mo bis Sa 11:30 bis 14:30 Uhr · Theke Do bis Sa ab 18:30 Uhr</p>
+    <p class="call"><a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Sushi Kaito · Düsseldorf-Immermannstraße</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="bento.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+/* Eichhorn Gartenbau – Gartenplan auf Papier. Petrona + Hanken Grotesk. Papier #f3f0e6, Moos #24401f (11:1), Ton #8a4422 (6:1 auf Papier), Blattgrün nur als Fläche */
+@font-face { font-family: "Petrona"; src: url("../fonts/petrona-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Petrona"; src: url("../fonts/petrona-var-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url("../fonts/hanken-grotesk-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --paper: #f3f0e6; --moss: #24401f; --clay: #8a4422; --leaf: #8fae6b; --leaf2: #c9d8b3; --muted: #4c5545; --line: #cfc9b6; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--paper); color: var(--moss); font: 400 1.0625rem/1.65 "Hanken Grotesk", system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--clay); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Petrona", Georgia, serif; margin: 0; line-height: 1.05; font-weight: 700; }
+h1 em, h2 em { font-style: italic; font-weight: 500; color: var(--clay); }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding: 1rem var(--pad); border-bottom: 1px solid var(--line); }
+.brand { font: 800 1.6rem/1 "Petrona", serif; text-decoration: none; display: inline-flex; align-items: baseline; gap: .35rem; }
+.brand span { font: 500 italic 1.1rem "Petrona", serif; color: var(--clay); }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0; padding: 0; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 600; background: linear-gradient(var(--leaf), var(--leaf)) 0 88% / 0 3px no-repeat; transition: background-size .3s; }
+.top li a:hover { background-size: 100% 3px; }
+
+.hero { padding: clamp(2rem, 6vw, 5rem) var(--pad); display: grid; gap: 2rem; align-items: center; }
+.kicker { margin: 0 0 1rem; font-weight: 700; font-size: .875rem; letter-spacing: .08em; text-transform: uppercase; color: var(--clay); }
+.hero h1 { font-size: clamp(2.6rem, 8vw, 5.4rem); letter-spacing: -.015em; max-width: 13ch; }
+.lead { font-size: 1.2rem; max-width: 34rem; margin: 1.5rem 0 0; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: .6rem 1.3rem; border-radius: 999px; background: var(--moss); color: #fff; font-weight: 700; text-decoration: none; border: 2px solid var(--moss); }
+.btn:hover { background: #335c2c; }
+.btn.line { background: transparent; color: var(--moss); }
+.btn.line:hover { background: var(--leaf2); }
+.plan { margin: 0; position: relative; aspect-ratio: 1; border-radius: 50% 50% 46% 54% / 52% 46% 54% 48%; overflow: hidden; background: #e9e4d4; box-shadow: 0 0 0 10px #fff, 0 0 0 11px var(--line); }
+.plan img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Vorher-Nachher */
+.vn-wrap { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #fff; }
+.vn-head { display: grid; gap: 1rem 3rem; max-width: 64rem; }
+.vn-head h2, .prices h2, .year h2, .contact h2 { font-size: clamp(2rem, 5vw, 3.4rem); }
+.vn-head p { margin: 0; color: var(--muted); max-width: 38rem; }
+.vn { display: grid; gap: 1rem; margin-top: 2.5rem; max-width: 64rem; }
+.vn figure { margin: 0; position: relative; }
+.vn img { width: 100%; height: auto; border-radius: .5rem; }
+.vn figcaption { position: absolute; top: .75rem; left: .75rem; background: #fff; color: var(--moss); font-weight: 800; font-size: .875rem; padding: .2rem .7rem; border-radius: 999px; }
+.vn-b figcaption { left: auto; right: .75rem; background: var(--moss); color: #fff; }
+/* mit JavaScript: Bilder übereinander, Regler darüber */
+.vn.aktiv { display: block; position: relative; aspect-ratio: 3 / 2; overflow: hidden; border-radius: .5rem; --x: 50%; }
+.vn.aktiv figure { position: absolute; inset: 0; }
+.vn.aktiv img { height: 100%; object-fit: cover; border-radius: 0; }
+.vn.aktiv .vn-b { clip-path: inset(0 0 0 var(--x)); }
+.vn.aktiv::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--x); width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); pointer-events: none; }
+.vn-label { position: absolute; inset: 0; display: block; }
+.vn-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; background: transparent; -webkit-appearance: none; appearance: none; cursor: ew-resize; }
+.vn-range::-webkit-slider-runnable-track { height: 100%; background: transparent; }
+.vn-range::-moz-range-track { height: 100%; background: transparent; }
+.vn-range::-webkit-slider-thumb { -webkit-appearance: none; width: 48px; height: 48px; margin-top: 0; border-radius: 50%; background: #fff; border: 3px solid var(--moss); box-shadow: 0 2px 10px rgba(0,0,0,.3); position: relative; top: 50%; transform: translateY(-50%); }
+.vn-range::-moz-range-thumb { width: 42px; height: 42px; border-radius: 50%; background: #fff; border: 3px solid var(--moss); box-shadow: 0 2px 10px rgba(0,0,0,.3); }
+.vn-range:focus-visible { outline: none; }
+.vn.aktiv:focus-within { outline: 3px solid var(--clay); outline-offset: 4px; }
+.vn-tip { color: var(--muted); font-size: .9375rem; margin: .8rem 0 0; }
+
+/* Preise als Beete */
+.prices { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.intro { color: var(--muted); max-width: 40rem; margin: 1rem 0 0; }
+.beete { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.beete li { position: relative; padding: 1.4rem 1.3rem 1.3rem; background: #fbfaf5; border: 1.5px dashed #a59c80; border-radius: 1.6rem .4rem 1.6rem .4rem; }
+.beete li::before { content: ""; position: absolute; top: -9px; left: 1.3rem; width: 18px; height: 18px; border-radius: 50% 0; background: var(--leaf); }
+.beete li:nth-child(2n)::before { background: var(--clay); border-radius: 0 50%; }
+.beete h3 { font-size: 1.35rem; }
+.beete .p { margin: .6rem 0 .3rem; font: 800 1.6rem/1.1 "Hanken Grotesk", sans-serif; font-variant-numeric: tabular-nums; color: var(--clay); }
+.beete .p span { font-size: .9rem; font-weight: 500; color: var(--muted); }
+.beete li > p:last-child { margin: 0; font-size: .95rem; color: var(--muted); }
+.beispiel { margin: 2rem 0 0; padding: 1rem 1.2rem; background: var(--leaf2); border-radius: .5rem; max-width: 46rem; }
+
+/* Gartenjahr */
+.year { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--moss); color: #f3f0e6; }
+.year .intro { color: #d6dccb; }
+.monate { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); counter-reset: m; }
+.monate li { border-top: 3px solid var(--leaf); padding-top: 1rem; }
+.monate .m-bau { border-color: #d9a37f; } .monate .m-pfl { border-color: #e8d48a; } .monate .m-pflege { border-color: #f3f0e6; }
+.mon { font-weight: 700; font-size: .875rem; letter-spacing: .06em; text-transform: uppercase; color: #d6dccb; }
+.monate h3 { font-size: 1.6rem; margin: .3rem 0 .4rem; }
+.monate p { margin: 0; color: #e6e9df; }
+.year :focus-visible { outline-color: #fff; }
+
+.contact { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.contact > p { max-width: 38rem; font-size: 1.125rem; }
+.call a { font: 700 clamp(2rem, 6vw, 3.4rem)/1.1 "Petrona", serif; color: var(--clay); text-decoration-thickness: 2px; display: inline-block; padding: .2rem 0; }
+.addr { color: var(--muted); font-size: 1rem !important; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
+.foot p { margin: 0; } .foot a { margin-right: 1.25rem; color: var(--moss); }
+
+@media (min-width: 54em) {
+  .hero { grid-template-columns: 1.1fr 1fr; }
+  .vn-head { grid-template-columns: 1fr 1fr; align-items: end; }
+}
+
+/* Einstieg: der Plan wird einmal von der Mitte aus aufgezeichnet */
+@media (prefers-reduced-motion: no-preference) {
+  .plan img { animation: plan-auf 2.2s cubic-bezier(.3,.6,.2,1) .2s both; }
+  @keyframes plan-auf { from { clip-path: circle(0% at 46% 52%); filter: grayscale(1) contrast(1.15); } 60% { filter: grayscale(.6); } to { clip-path: circle(75% at 46% 52%); filter: none; } }
+}
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.plan { position: relative; }
+.plan .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 2.8s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .plan .hero-film { display: none; } }
+@media print { .plan .hero-film { display: none; } }
+
+/* Wunschwoche: freie Wochen (Inhalt über pflege/, Anfrage unter anfrage/) */
+.wochen { --w-akzent: var(--moss); padding: clamp(3rem, 7vw, 5rem) clamp(1rem, 5vw, 4rem); background: #fff; color: #1b1b1b; border-top: 1px solid #d6d6d6; }
+.wochen h2 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; margin: 0 0 1rem; }
+.wochen .w-lead { max-width: 40rem; margin: 0; font-size: 1.1rem; }
+.wochen .kw-liste { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.75rem, 1fr)); gap: .6rem; }
+.wochen .kw { display: grid; gap: .1rem; padding: .7rem .85rem; border: 2px solid #c4c4c4; border-radius: 10px; background: #fff; }
+.wochen .kw-nr { font-weight: 700; font-size: 1.1rem; }
+.wochen .kw-dat { font-size: .95rem; color: #555; font-variant-numeric: tabular-nums; }
+.wochen .kw-stand { font-size: .9rem; font-weight: 700; }
+.wochen .kw-stand::before { content: ""; display: inline-block; width: .7rem; height: .7rem; margin-right: .35rem; border-radius: 50%; vertical-align: -.05em; }
+.wochen .kw-frei { border-color: #2f7a45; }
+.wochen .kw-frei .kw-stand::before { background: #2f7a45; }
+.wochen .kw-wenig { border-color: #c27c0e; }
+.wochen .kw-wenig .kw-stand::before { background: #c27c0e; }
+.wochen .kw-voll { border-style: dashed; color: #555; background: #f4f4f4; }
+.wochen .kw-voll .kw-nr { text-decoration: line-through; }
+.wochen .kw-voll .kw-stand::before { border: 2px solid currentColor; }
+.wochen .kw-info { max-width: 42rem; margin: 1rem 0 0; font-size: .95rem; color: #555; }
+.wochen .kw-los { margin: 1.5rem 0 0; }
+.wochen .kw-knopf { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--w-akzent); color: #fff; font-weight: 700; text-decoration: none; border-radius: 999px; }
+.wochen .kw-knopf:hover { filter: brightness(.85); }
+.wochen .kw-knopf:focus-visible { outline: 3px solid #1b1b1b; outline-offset: 3px; }

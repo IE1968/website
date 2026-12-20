@@ -1,0 +1,90 @@
+/* Physiotherapie Nowak – ruhig, weich, gut lesbar. Lexend (eine Schrift, für Lesbarkeit gemacht). Sand #f4efe7, Kanal-Petrol #0e4a55 (9,6:1), Koralle #a8401f (5,9:1) */
+@font-face { font-family: "Lexend"; src: url("../fonts/lexend-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --sand: #f4efe7; --sand2: #ebe3d6; --teal: #0e4a55; --teal2: #d5e6e6; --coral: #a8401f; --ink: #1d2a2d; --muted: #4a5659; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--sand); color: var(--ink); font: 300 1.125rem/1.7 "Lexend", system-ui, sans-serif; }
+strong, b { font-weight: 600; }
+a { color: var(--teal); text-underline-offset: .22em; }
+:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { margin: 0; line-height: 1.12; font-weight: 500; color: var(--teal); letter-spacing: -.02em; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 2rem; padding: 1rem var(--pad); }
+.brand { display: inline-flex; align-items: center; gap: .6rem; font-weight: 500; font-size: 1.15rem; text-decoration: none; color: var(--teal); }
+.mark { width: 34px; height: 34px; border-radius: 50%; border: 3px solid var(--teal); border-right-color: var(--coral); transform: rotate(-30deg); }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 .25rem; margin: 0; padding: 0; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .85rem; border-radius: 999px; text-decoration: none; color: var(--ink); font-weight: 400; transition: background .25s; }
+.top li a:hover { background: var(--teal2); }
+
+.hero { padding: clamp(2rem, 6vw, 5rem) var(--pad) clamp(3rem, 7vw, 6rem); display: grid; gap: 2.5rem; align-items: center; }
+.hero h1 { font-size: clamp(2.4rem, 6.4vw, 4.6rem); font-weight: 400; max-width: 15ch; }
+.lead { font-size: 1.25rem; max-width: 34rem; margin: 1.5rem 0 0; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: .6rem 1.6rem; border-radius: 999px; background: var(--coral); color: #fff; font-weight: 500; text-decoration: none; transition: transform .2s, background .2s; }
+.btn:hover { background: #8e3418; transform: translateY(-2px); }
+.tel { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
+.today { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; margin: 2.5rem 0 0; padding: 1.25rem 0 0; border-top: 1px solid #d3c9b8; }
+.today dt { font-size: .875rem; color: var(--muted); }
+.today dd { margin: 0; font-weight: 500; color: var(--teal); }
+.raum { margin: 0; border-radius: 12rem 12rem 1.5rem 1.5rem; overflow: hidden; background: var(--sand2); aspect-ratio: 4 / 5; max-width: 30rem; justify-self: center; width: 100%; }
+.raum img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Termin vereinbaren */
+.termin { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #fff; border-radius: 2.5rem 2.5rem 0 0; }
+.termin h2, .treat h2, .first h2, .praxis h2 { font-size: clamp(2rem, 4.6vw, 3.2rem); }
+.t-head p, .intro { color: var(--muted); max-width: 40rem; margin: 1rem 0 0; }
+.t-wege { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; gap: 1.25rem; max-width: 60rem; }
+.t-wege li { padding: 1.5rem; background: var(--sand); border-radius: 1.25rem; min-width: 0; }
+.t-wege h3 { font-size: 1.35rem; }
+.t-wege p { margin: .5rem 0 0; }
+.t-wege .btn { margin-top: .5rem; }
+.note { margin: 1rem 0 0; font-size: .95rem; color: var(--muted); max-width: 46rem; }
+@media (min-width: 48em) { .t-wege { grid-template-columns: 1fr 1fr; } }
+
+/* Behandlungen */
+.treat { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.list { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; gap: .5rem; max-width: 60rem; }
+.list li { display: grid; gap: .25rem 2rem; padding: 1.25rem 0; border-bottom: 1px solid #d3c9b8; }
+.list h3 { font-size: 1.3rem; }
+.list p { margin: 0; color: var(--muted); }
+.list .pr { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--coral); font-size: 1.3rem; }
+.min { display: inline-block; font-weight: 400; font-size: .95rem; color: var(--muted); margin-right: .5rem; }
+@media (min-width: 46em) { .list li { grid-template-columns: 15rem 1fr 9rem; align-items: baseline; } .list .pr { text-align: right; } }
+
+.first { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--teal); color: #fff; }
+.first h2, .first h3 { color: #fff; }
+.steps { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); counter-reset: s; }
+.steps li { counter-increment: s; position: relative; padding-top: 3.6rem; }
+.steps li::before { content: counter(s); position: absolute; top: 0; left: 0; width: 2.8rem; height: 2.8rem; display: grid; place-items: center; border: 2px solid #fff; border-radius: 50%; font-weight: 500; }
+.steps h3 { font-size: 1.4rem; }
+.steps p { margin: .4rem 0 0; color: #d9e9ea; }
+.first :focus-visible { outline-color: #fff; }
+
+.praxis { padding: clamp(3rem, 7vw, 6rem) var(--pad); display: grid; gap: 2.5rem; }
+.praxis p { max-width: 36rem; color: var(--muted); }
+.call a { font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 500; text-decoration: none; display: inline-block; padding: .2rem 0; border-bottom: 3px solid var(--coral); }
+.hours { border-collapse: collapse; align-self: start; width: 100%; max-width: 28rem; background: #fff; border-radius: 1rem; overflow: hidden; }
+.hours caption { text-align: left; font-weight: 600; color: var(--teal); font-size: 1.2rem; padding-bottom: .6rem; }
+.hours th, .hours td { text-align: left; padding: .8rem 1.1rem; border-bottom: 1px solid var(--sand2); font-weight: 400; }
+.hours td { font-weight: 500; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); font-size: .95rem; color: var(--muted); border-top: 1px solid #d3c9b8; }
+.foot p { margin: 0; } .foot a { margin-right: 1.25rem; }
+
+@media (min-width: 56em) {
+  .hero { grid-template-columns: 1.2fr 1fr; }
+  .praxis { grid-template-columns: 1.3fr 1fr; }
+}
+
+/* Einstieg: Licht fällt durchs Fenster, der Raum wird hell */
+.raum { position: relative; }
+@media (prefers-reduced-motion: no-preference) {
+  .raum img { animation: raum-licht 2.4s ease-out .2s both; }
+  .raum::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, transparent 30%, rgba(255,250,235,.55) 48%, transparent 66%); transform: translateX(-100%); animation: raum-strahl 2.6s ease-in-out .4s both; }
+  @keyframes raum-licht { from { filter: brightness(.72) saturate(.5); } to { filter: none; } }
+  @keyframes raum-strahl { from { transform: translateX(-100%); opacity: 0; } 30% { opacity: 1; } to { transform: translateX(100%); opacity: 0; } }
+}
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.raum { position: relative; }
+.raum .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 3.2s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .raum .hero-film { display: none; } }
+@media print { .raum .hero-film { display: none; } }

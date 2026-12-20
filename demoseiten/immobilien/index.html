@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Hansen &amp; Voss Immobilien – Makler in Kiel (Demoseite)</title>
+<meta name="description" content="Demoseite Immobilienmakler von Erlebniswerk mit filterbaren Objekten und Grundriss-Skizzen. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#f3f2ee">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/work-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Hansen <span>&amp;</span> Voss</a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#angebote">Angebote</a></li>
+      <li><a href="#verkaufen">Verkaufen</a></li>
+      <li><a href="#kosten">Kosten</a></li>
+      <li><a href="#buero">Büro</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <h1 id="h1">Erst der Grundriss. Dann das Hochglanz&shy;foto.</h1>
+      <p class="lead">Wir vermitteln Wohnungen und Häuser in Kiel und am Ostufer. Bei uns sehen Sie zuerst, wie die Räume liegen, was die Heizung verbraucht und was es wirklich kostet. Die schönen Fotos kommen im Exposé.</p>
+      <p class="actions"><a class="btn" href="#angebote">Aktuelle Angebote</a> <a class="btn line" href="#verkaufen">Immobilie bewerten lassen</a></p>
+    </div>
+    <figure class="foerde">
+      <img src="img/foerde-1200.webp" srcset="img/foerde-700.webp 700w, img/foerde-1200.webp 1200w" sizes="(min-width: 56em) 46vw, 92vw" width="1200" height="900" alt="Zeichnung: Altbauhäuser an der Kieler Förde, davor ein Segelschiff, darüber feine Grundrisslinien wie auf einem Bauplan">
+      <video class="hero-film" data-demo-film muted loop playsinline controls preload="none" poster="img/foerde-film-poster.webp" width="960" height="540" aria-label="Kurzer Film ohne Ton: Altbauten am Ufer der Kieler Förde, ein Segelschiff zieht vorbei, vorn Kopfsteinpflaster und ein Poller">
+        <source src="img/foerde-film.webm" type="video/webm">
+        <source src="img/foerde-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <section id="angebote" class="angebote" aria-labelledby="angebote-h">
+    <h2 id="angebote-h">Aktuelle Angebote</h2>
+    <form class="filter" hidden>
+      <fieldset class="f-art">
+        <legend class="vh">Kaufen oder mieten</legend>
+        <label><input type="radio" name="art" value="" checked><span>Alle</span></label>
+        <label><input type="radio" name="art" value="kauf"><span>Kaufen</span></label>
+        <label><input type="radio" name="art" value="miete"><span>Mieten</span></label>
+      </fieldset>
+      <label class="f-feld">Art <select name="typ"><option value="">Haus und Wohnung</option><option value="wohnung">Wohnung</option><option value="haus">Haus</option></select></label>
+      <label class="f-feld">Zimmer <select name="zi"><option value="0">egal</option><option value="2">ab 2</option><option value="3">ab 3</option><option value="4">ab 4</option></select></label>
+      <label class="f-feld">Sortieren <select name="sort"><option value="">neueste zuerst</option><option value="preis">Preis aufsteigend</option><option value="qm">größte zuerst</option></select></label>
+      <p class="f-status" role="status" aria-live="polite"></p>
+    </form>
+    <ul class="objekte">
+      <li data-art="kauf" data-typ="wohnung" data-zi="3" data-preis="389000" data-qm="84">
+        <svg class="gr" viewBox="0 0 128 88" role="img" aria-label="Grundriss-Skizze, 3 Zimmer"><rect x="4" y="4" width="60" height="50"/><rect x="64" y="4" width="60" height="50"/><rect x="4" y="54" width="40" height="30"/><rect x="44" y="54" width="35" height="30"/><rect x="79" y="54" width="45" height="30"/><path class="tuer" d="M16 54 a10 10 0 0 1 10 -10"/></svg>
+        <p class="tag">Kaufen · Wohnung</p>
+        <h3>Altbauwohnung mit Erker</h3>
+        <p class="ort">Kiel-Ravensberg</p>
+        <p class="eck"><span>3 Zi.</span><span>84 m²</span><span>Baujahr 1912</span></p>
+        <p class="pr">389.000 €</p>
+        <p class="ea">Energieausweis: Verbrauchsausweis, 128 kWh/(m²·a), Gas, Klasse D</p>
+        <a class="mehr" href="mailto:objekte@hansen-voss.example?subject=Expos%C3%A9%20Objekt%20001">Exposé anfordern<span class="vh"> für Altbauwohnung mit Erker, Kiel-Ravensberg</span></a>
+      </li>
+      <li data-art="kauf" data-typ="haus" data-zi="5" data-preis="598000" data-qm="142">
+        <svg class="gr" viewBox="0 0 128 88" role="img" aria-label="Grundriss-Skizze, 5 Zimmer"><rect x="4" y="4" width="50" height="45"/><rect x="54" y="4" width="70" height="45"/><rect x="4" y="49" width="35" height="35"/><rect x="39" y="49" width="30" height="35"/><rect x="69" y="49" width="55" height="35"/><path class="tuer" d="M16 49 a10 10 0 0 1 10 -10"/></svg>
+        <p class="tag">Kaufen · Haus</p>
+        <h3>Einfamilienhaus mit Garten</h3>
+        <p class="ort">Kronshagen</p>
+        <p class="eck"><span>5 Zi.</span><span>142 m²</span><span>Baujahr 1978</span></p>
+        <p class="pr">598.000 €</p>
+        <p class="ea">Energieausweis: Bedarfsausweis, 96 kWh/(m²·a), Wärmepumpe, Klasse C</p>
+        <a class="mehr" href="mailto:objekte@hansen-voss.example?subject=Expos%C3%A9%20Objekt%20002">Exposé anfordern<span class="vh"> für Einfamilienhaus mit Garten, Kronshagen</span></a>
+      </li>
+      <li data-art="miete" data-typ="wohnung" data-zi="2" data-preis="690" data-qm="58">
+        <svg class="gr" viewBox="0 0 128 88" role="img" aria-label="Grundriss-Skizze, 2 Zimmer"><rect x="4" y="4" width="70" height="45"/><rect x="74" y="4" width="50" height="45"/><rect x="4" y="49" width="45" height="35"/><rect x="49" y="49" width="75" height="35"/><path class="tuer" d="M16 49 a10 10 0 0 1 10 -10"/></svg>
+        <p class="tag">Mieten · Wohnung</p>
+        <h3>Helle Zweizimmerwohnung</h3>
+        <p class="ort">Kiel-Gaarden</p>
+        <p class="eck"><span>2 Zi.</span><span>58 m²</span><span>Baujahr 1960</span></p>
+        <p class="pr">690 € kalt</p>
+        <p class="ea">Energieausweis: Verbrauchsausweis, 145 kWh/(m²·a), Fernwärme, Klasse E</p>
+        <a class="mehr" href="mailto:objekte@hansen-voss.example?subject=Expos%C3%A9%20Objekt%20003">Exposé anfordern<span class="vh"> für Helle Zweizimmerwohnung, Kiel-Gaarden</span></a>
+      </li>
+      <li data-art="miete" data-typ="wohnung" data-zi="3" data-preis="1180" data-qm="78">
+        <svg class="gr" viewBox="0 0 128 88" role="img" aria-label="Grundriss-Skizze, 3 Zimmer"><rect x="4" y="4" width="55" height="50"/><rect x="59" y="4" width="65" height="50"/><rect x="4" y="54" width="40" height="30"/><rect x="44" y="54" width="80" height="30"/><path class="tuer" d="M16 54 a10 10 0 0 1 10 -10"/></svg>
+        <p class="tag">Mieten · Wohnung</p>
+        <h3>Dreizimmerwohnung mit Balkon</h3>
+        <p class="ort">Kiel-Düsternbrook</p>
+        <p class="eck"><span>3 Zi.</span><span>78 m²</span><span>Baujahr 1928</span></p>
+        <p class="pr">1.180 € kalt</p>
+        <p class="ea">Energieausweis: Verbrauchsausweis, 118 kWh/(m²·a), Gas, Klasse D</p>
+        <a class="mehr" href="mailto:objekte@hansen-voss.example?subject=Expos%C3%A9%20Objekt%20004">Exposé anfordern<span class="vh"> für Dreizimmerwohnung mit Balkon, Kiel-Düsternbrook</span></a>
+      </li>
+      <li data-art="kauf" data-typ="wohnung" data-zi="2" data-preis="315000" data-qm="61">
+        <svg class="gr" viewBox="0 0 128 88" role="img" aria-label="Grundriss-Skizze, 2 Zimmer"><rect x="4" y="4" width="80" height="50"/><rect x="84" y="4" width="40" height="50"/><rect x="4" y="54" width="60" height="30"/><rect x="64" y="54" width="60" height="30"/><path class="tuer" d="M16 54 a10 10 0 0 1 10 -10"/></svg>
+        <p class="tag">Kaufen · Wohnung</p>
+        <h3>Neubauwohnung mit Fördeblick</h3>
+        <p class="ort">Kiel-Holtenau</p>
+        <p class="eck"><span>2 Zi.</span><span>61 m²</span><span>Baujahr 2019</span></p>
+        <p class="pr">315.000 €</p>
+        <p class="ea">Energieausweis: Bedarfsausweis, 38 kWh/(m²·a), Fernwärme, Klasse A</p>
+        <a class="mehr" href="mailto:objekte@hansen-voss.example?subject=Expos%C3%A9%20Objekt%20005">Exposé anfordern<span class="vh"> für Neubauwohnung mit Fördeblick, Kiel-Holtenau</span></a>
+      </li>
+      <li data-art="kauf" data-typ="haus" data-zi="4" data-preis="465000" data-qm="118">
+        <svg class="gr" viewBox="0 0 128 88" role="img" aria-label="Grundriss-Skizze, 4 Zimmer"><rect x="4" y="4" width="120" height="40"/><rect x="4" y="44" width="50" height="40"/><rect x="54" y="44" width="30" height="40"/><rect x="84" y="44" width="40" height="40"/><path class="tuer" d="M16 44 a10 10 0 0 1 10 -10"/></svg>
+        <p class="tag">Kaufen · Haus</p>
+        <h3>Reihenmittelhaus mit Terrasse</h3>
+        <p class="ort">Kiel-Suchsdorf</p>
+        <p class="eck"><span>4 Zi.</span><span>118 m²</span><span>Baujahr 2004</span></p>
+        <p class="pr">465.000 €</p>
+        <p class="ea">Energieausweis: Bedarfsausweis, 72 kWh/(m²·a), Gas, Klasse B</p>
+        <a class="mehr" href="mailto:objekte@hansen-voss.example?subject=Expos%C3%A9%20Objekt%20006">Exposé anfordern<span class="vh"> für Reihenmittelhaus mit Terrasse, Kiel-Suchsdorf</span></a>
+      </li>
+      <li data-art="miete" data-typ="haus" data-zi="4" data-preis="1650" data-qm="120">
+        <svg class="gr" viewBox="0 0 128 88" role="img" aria-label="Grundriss-Skizze, 4 Zimmer"><rect x="4" y="4" width="65" height="40"/><rect x="69" y="4" width="55" height="40"/><rect x="4" y="44" width="40" height="40"/><rect x="44" y="44" width="40" height="40"/><rect x="84" y="44" width="40" height="40"/><path class="tuer" d="M16 44 a10 10 0 0 1 10 -10"/></svg>
+        <p class="tag">Mieten · Haus</p>
+        <h3>Doppelhaushälfte am Park</h3>
+        <p class="ort">Kiel-Wellingdorf</p>
+        <p class="eck"><span>4 Zi.</span><span>120 m²</span><span>Baujahr 1995</span></p>
+        <p class="pr">1.650 € kalt</p>
+        <p class="ea">Energieausweis: Verbrauchsausweis, 88 kWh/(m²·a), Gas, Klasse C</p>
+        <a class="mehr" href="mailto:objekte@hansen-voss.example?subject=Expos%C3%A9%20Objekt%20007">Exposé anfordern<span class="vh"> für Doppelhaushälfte am Park, Kiel-Wellingdorf</span></a>
+      </li>
+      <li data-art="miete" data-typ="wohnung" data-zi="1" data-preis="520" data-qm="34">
+        <svg class="gr" viewBox="0 0 128 88" role="img" aria-label="Grundriss-Skizze, 1 Zimmer"><rect x="4" y="4" width="75" height="80"/><rect x="79" y="4" width="45" height="40"/><rect x="79" y="44" width="45" height="40"/><path class="tuer" d="M16 84 a10 10 0 0 1 10 -10"/></svg>
+        <p class="tag">Mieten · Wohnung</p>
+        <h3>Einzimmerwohnung nahe Uni</h3>
+        <p class="ort">Kiel-Innenstadt</p>
+        <p class="eck"><span>1 Zi.</span><span>34 m²</span><span>Baujahr 1972</span></p>
+        <p class="pr">520 € kalt</p>
+        <p class="ea">Energieausweis: Verbrauchsausweis, 160 kWh/(m²·a), Fernwärme, Klasse F</p>
+        <a class="mehr" href="mailto:objekte@hansen-voss.example?subject=Expos%C3%A9%20Objekt%20008">Exposé anfordern<span class="vh"> für Einzimmerwohnung nahe Uni, Kiel-Innenstadt</span></a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="verkaufen" class="verkaufen" aria-labelledby="verk-h">
+    <h2 id="verk-h">Sie wollen verkaufen?</h2>
+    <div class="v-grid">
+      <p>Wir schauen uns Ihr Haus oder Ihre Wohnung an und sagen Ihnen innerhalb einer Woche schriftlich, welcher Preis realistisch ist. Mit Vergleichsverkäufen aus der Nachbarschaft, nicht mit einer Zahl aus dem Bauch.</p>
+      <ol class="v-steps">
+        <li>Besichtigung, rund eine Stunde</li>
+        <li>Schriftliche Bewertung, kostenlos</li>
+        <li>Exposé mit Grundriss, Fotos und Energieausweis</li>
+        <li>Besichtigungen, Notartermin, Übergabe</li>
+      </ol>
+    </div>
+    <p><a class="btn" href="mailto:bewertung@hansen-voss.example?subject=Bewertung%20anfragen">Bewertung anfragen</a></p>
+  </section>
+
+  <section id="kosten" class="kosten" aria-labelledby="kosten-h">
+    <h2 id="kosten-h">Was kostet der Makler?</h2>
+    <dl>
+      <div><dt>Beim Kauf einer Wohnung oder eines Einfamilienhauses</dt><dd>Käufer und Verkäufer zahlen je 3,57 % des Kaufpreises inklusive MwSt. So schreibt es das Gesetz seit 2020 vor.</dd></div>
+      <div><dt>Bei der Vermietung</dt><dd>Wer den Makler beauftragt, zahlt ihn. Als Mieterin oder Mieter zahlen Sie bei uns keine Provision.</dd></div>
+      <div><dt>Bewertung</dt><dd>Kostenlos und unverbindlich, auch wenn Sie danach ohne uns verkaufen.</dd></div>
+    </dl>
+  </section>
+
+  <section id="buero" class="buero" aria-labelledby="buero-h">
+    <h2 id="buero-h">Büro an der Förde</h2>
+    <p>Hindenburgufer 00, 24105 Kiel · Montag bis Freitag 9 bis 18 Uhr, Besichtigungen auch samstags</p>
+    <p class="call"><a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Hansen &amp; Voss Immobilien · Kiel</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="objekte.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

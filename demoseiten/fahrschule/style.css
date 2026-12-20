@@ -1,0 +1,101 @@
+/* Fahrschule Spurwechsel – Straße und Verkehrsschild. Overpass (aus der Autobahn-Schrift entstanden). Asphalt #1e2226, Schilderblau #0a4d96 (8,9:1 auf Weiß), Markierungsgelb #f4c430 nur auf Asphalt (10:1), Weiß */
+@font-face { font-family: "Overpass"; src: url("../fonts/overpass-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Overpass Mono"; src: url("../fonts/overpass-mono-var.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+:root { --asph: #1e2226; --asph2: #2b3036; --blau: #0a4d96; --gelb: #f4c430; --weiss: #fff; --grau: #eef0f2; --muted: #4d5560; --gruen: #1d6b3a; --rot: #b3261e; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--weiss); color: var(--asph); font: 400 1.0625rem/1.6 "Overpass", system-ui, sans-serif; }
+a { color: var(--blau); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; box-shadow: 0 0 0 6px var(--asph); }
+h1, h2, h3 { margin: 0; line-height: 1.05; font-weight: 800; letter-spacing: -.01em; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; padding: .75rem var(--pad); background: var(--asph); color: #fff; }
+.brand { display: inline-flex; align-items: center; gap: .7rem; color: #fff; text-decoration: none; font-size: 1.15rem; }
+.brand b { font-weight: 800; }
+.schild { display: grid; place-items: center; width: 40px; height: 40px; background: var(--blau); border: 3px solid #fff; border-radius: 6px; font-weight: 900; font-size: 1.4rem; }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0; padding: 0; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; text-decoration: none; font-weight: 600; border-bottom: 3px dashed transparent; }
+.top li a:hover { border-bottom-color: var(--gelb); }
+
+.hero { position: relative; padding: clamp(2.5rem, 7vw, 6rem) var(--pad); background: var(--asph); color: #fff; display: grid; gap: 2.5rem; align-items: center; overflow: hidden; }
+/* Mittellinie, die einmal ins Bild fährt */
+.hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 1.4rem; height: 6px; background: repeating-linear-gradient(90deg, var(--gelb) 0 48px, transparent 48px 84px); transform-origin: left; animation: linie 1.6s cubic-bezier(.3,.7,.2,1) .2s both; }
+@keyframes linie { from { transform: scaleX(0); } }
+.hero h1 { font-size: clamp(2.6rem, 7.5vw, 5.4rem); max-width: 13ch; }
+.lead { font-size: 1.2rem; max-width: 34rem; margin: 1.5rem 0 0; color: #d7dbe0; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 1rem; }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: .55rem 1.4rem; background: var(--gelb); color: var(--asph); font-weight: 800; text-decoration: none; border-radius: 6px; border: 2px solid var(--gelb); }
+.btn:hover { background: #ffd95c; }
+.btn.ghost { background: transparent; color: #fff; border-color: #fff; }
+.btn.ghost:hover { background: var(--asph2); }
+.strasse { margin: 0; border: 4px solid #fff; border-radius: 10px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--asph2); }
+.strasse img { width: 100%; height: 100%; object-fit: cover; }
+
+.kurse, .kosten, .weg, .buero { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.kurse h2, .kosten h2, .weg h2, .buero h2 { font-size: clamp(2rem, 5vw, 3.4rem); max-width: 22ch; }
+.intro { color: var(--muted); max-width: 42rem; margin: 1rem 0 0; }
+.filter { margin: 2rem 0 0; display: grid; gap: .75rem; }
+.filter[hidden] { display: none; }
+.f-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.f-h { font-weight: 800; min-width: 5.5rem; }
+.f-row button { min-height: 44px; padding: .3rem 1rem; font: 700 1rem "Overpass", sans-serif; color: var(--blau); background: #fff; border: 2px solid var(--blau); border-radius: 6px; cursor: pointer; }
+.f-row button[aria-pressed="true"] { background: var(--blau); color: #fff; }
+.f-row button:focus-visible { outline: 3px solid var(--asph); box-shadow: none; }
+.f-status { margin: 0; color: var(--muted); min-height: 1.6em; }
+.kursliste { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.kursliste li { position: relative; display: flex; flex-direction: column; gap: .35rem; padding: 1.25rem 1.25rem 1.25rem 1.5rem; background: var(--grau); border-left: 8px solid var(--blau); border-radius: 0 10px 10px 0; }
+.kursliste li[hidden] { display: none; }
+.code { margin: 0; font: 500 .875rem "Overpass Mono", monospace; color: var(--muted); }
+.kursliste h3 { font-size: 1.45rem; }
+.kursliste p { margin: 0; }
+.dat { font-weight: 600; }
+.kl { color: var(--muted); }
+.frei { display: flex; align-items: center; gap: .5rem; font-weight: 700; }
+.dot { width: .8rem; height: .8rem; border-radius: 50%; background: var(--gruen); }
+.dot.knapp { background: #c77700; } .dot.voll { background: var(--rot); }
+.anm { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: .3rem 1.1rem; margin-top: .6rem; background: var(--blau); color: #fff; font-weight: 800; text-decoration: none; border-radius: 6px; }
+.anm:hover { background: #083c75; }
+
+.kosten { background: var(--grau); }
+.k-grid { display: grid; gap: 2rem; margin-top: 2.5rem; align-items: start; }
+.preise { width: 100%; border-collapse: collapse; background: #fff; border: 3px solid var(--blau); border-radius: 10px; }
+.preise th, .preise td { padding: .85rem 1rem; text-align: left; border-bottom: 1px solid #d9dde2; font-weight: 400; }
+.preise td { text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--blau); }
+.beispiel { background: var(--asph); color: #fff; padding: 1.5rem; border-radius: 10px; }
+.b-h { margin: 0 0 1.2rem; font-weight: 800; font-size: 1.2rem; }
+.balken { list-style: none; padding: 0; margin: 0; display: grid; gap: .8rem; }
+.balken li { display: grid; grid-template-columns: 1fr auto; gap: .2rem .8rem; }
+.balken li::after { content: ""; grid-column: 1 / -1; height: 10px; width: var(--w); min-width: 12px; background: var(--gelb); border-radius: 5px; }
+.balken b { font-variant-numeric: tabular-nums; }
+.b-sum { margin: 1.4rem 0 0; padding-top: 1rem; border-top: 2px dashed var(--gelb); font-size: 1.15rem; }
+.b-sum b { font-size: 1.8rem; color: var(--gelb); font-variant-numeric: tabular-nums; }
+.beispiel :focus-visible { outline-color: var(--gelb); }
+
+.strecke { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; gap: 0; counter-reset: w; }
+.strecke li { counter-increment: w; position: relative; padding: 0 0 2rem 4.5rem; }
+.strecke li::before { content: counter(w); position: absolute; left: 0; top: 0; width: 3rem; height: 3rem; display: grid; place-items: center; background: var(--blau); color: #fff; font-weight: 900; font-size: 1.3rem; border-radius: 6px; border: 3px solid #fff; box-shadow: 0 0 0 2px var(--blau); }
+.strecke li::after { content: ""; position: absolute; left: 1.5rem; top: 3.4rem; bottom: .3rem; width: 0; border-left: 4px dashed #b6bdc5; margin-left: -2px; }
+.strecke li:last-child::after { display: none; }
+.strecke h3 { font-size: 1.5rem; padding-top: .5rem; }
+.strecke p { margin: .4rem 0 0; max-width: 36rem; color: var(--muted); }
+
+.buero { background: var(--blau); color: #fff; }
+.buero p { margin: .6rem 0 0; }
+.call a { color: #fff; font-weight: 900; font-size: clamp(2rem, 6vw, 3.2rem); display: inline-block; text-decoration-color: var(--gelb); text-decoration-thickness: 4px; }
+.buero :focus-visible { outline-color: #fff; box-shadow: none; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); background: var(--asph); color: #d7dbe0; font-size: .95rem; }
+.foot p { margin: 0; } .foot a { margin-right: 1.25rem; color: #fff; }
+
+@media (min-width: 56em) {
+  .hero { grid-template-columns: 1.1fr 1fr; }
+  .k-grid { grid-template-columns: 1.1fr 1fr; }
+  .strecke { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+  .strecke li { padding: 4.5rem 0 0; }
+  .strecke li::after { left: 3.8rem; right: -1.2rem; top: 1.5rem; bottom: auto; width: auto; height: 0; border-left: 0; border-top: 4px dashed #b6bdc5; margin: -2px 0 0; }
+}
+.w1 { --w: 10%; } .w2 { --w: 50%; } .w3 { --w: 26%; } .w4 { --w: 14%; }
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.strasse { position: relative; }
+.strasse .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 2.0s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .strasse .hero-film { display: none; } }
+@media print { .strasse .hero-film { display: none; } }

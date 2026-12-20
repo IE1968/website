@@ -1,0 +1,87 @@
+/* Studio Perlmutt – Perlmutt, Pflaume, Rosé. Bodoni Moda + Mulish. Perle #f7f1ee, Pflaume #45203d (12:1), Altrosa #9c3d5a (6,2:1), Rosé #ecd3d0 nur als Fläche */
+@font-face { font-family: "Bodoni Moda"; src: url("../fonts/bodoni-moda.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Bodoni Moda"; src: url("../fonts/bodoni-moda-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Mulish"; src: url("../fonts/mulish-var.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+:root { --perle: #f7f1ee; --pfl: #45203d; --rosa: #9c3d5a; --rose: #ecd3d0; --rose2: #f3e3e0; --muted: #6a4d63; --pad: clamp(1rem, 5vw, 5rem); }
+body { background: var(--perle); color: var(--pfl); font: 400 1.0625rem/1.7 "Mulish", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--rosa); text-underline-offset: .22em; }
+:focus-visible { outline: 2px solid var(--rosa); outline-offset: 4px; }
+h1, h2, h3 { font-family: "Bodoni Moda", Georgia, serif; font-weight: 500; margin: 0; line-height: 1.08; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 2rem; padding: 1.25rem var(--pad); }
+.brand { font: italic 500 1.9rem/1 "Bodoni Moda", serif; text-decoration: none; display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: .1rem .6rem; min-height: 44px; }
+.brand span { font: 600 .75rem "Mulish", sans-serif; letter-spacing: .25em; text-transform: uppercase; color: var(--muted); font-style: normal; }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 2rem; margin: 0; padding: 0; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-size: .9rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+.top li a:hover { color: var(--rosa); }
+
+.hero { padding: clamp(1.5rem, 5vw, 4rem) var(--pad) clamp(3rem, 7vw, 6rem); display: grid; gap: 2.5rem; align-items: center; }
+.spiegel { margin: 0 auto; width: min(100%, 26rem); aspect-ratio: 4 / 5; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%; overflow: hidden; background: var(--rose2); position: relative; }
+/* Perlmuttschimmer läuft einmal über den Rahmen */
+.spiegel::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 6px rgba(255,255,255,.7); background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,.55) 50%, transparent 65%) no-repeat; background-size: 250% 100%; background-position: 120% 0; animation: schimmer 2.2s ease .6s forwards; pointer-events: none; }
+@keyframes schimmer { to { background-position: -120% 0; } }
+.spiegel img { width: 100%; height: 100%; object-fit: cover; }
+.kicker { margin: 0 0 1rem; font-weight: 700; font-size: .8rem; letter-spacing: .24em; text-transform: uppercase; color: var(--rosa); }
+.hero h1 { font-size: clamp(2.6rem, 7vw, 5.2rem); max-width: 12ch; }
+.lead { max-width: 34rem; margin: 1.5rem 0 0; font-size: 1.15rem; color: var(--muted); }
+.actions { margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: .5rem 1.8rem; background: var(--pfl); color: var(--perle); text-decoration: none; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: .9rem; border-radius: 999px; transition: background .25s; }
+.btn:hover { background: var(--rosa); }
+
+.planer { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #fff; }
+.planer h2, .hygiene h2, .studio h2 { font-size: clamp(2rem, 5vw, 3.4rem); }
+.intro { color: var(--muted); margin: 1rem 0 0; max-width: 36rem; }
+.p-static[hidden] { display: none; }
+.p-form { margin-top: 2rem; display: grid; gap: 1.75rem; }
+.p-form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.p-form legend { font: italic 500 1.5rem "Bodoni Moda", serif; padding: 0 0 .5rem; }
+.p-form fieldset label { display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "c n p" "c d p"; align-items: center; gap: 0 .9rem; min-height: 56px; padding: .5rem .9rem; border-bottom: 1px solid var(--rose); cursor: pointer; border-radius: .5rem; }
+.p-form fieldset label:hover { background: var(--rose2); }
+.p-form fieldset label:has(input:checked) { background: var(--rose); }
+.p-form input[type="checkbox"] { grid-area: c; width: 1.2rem; height: 1.2rem; accent-color: var(--pfl); margin: 0; }
+.no-js-input .p-form input[type="checkbox"] { display: none; }
+.nm { grid-area: n; font-weight: 700; }
+.d { grid-area: d; font-size: .9rem; color: var(--muted); }
+.pr { grid-area: p; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--rosa); }
+.zeitleiste[hidden] { display: none; }
+.zeitleiste { padding: 1.5rem; background: var(--pfl); color: var(--perle); border-radius: 1.5rem; }
+.start { display: inline-grid; gap: .3rem; font-weight: 700; }
+.start select { font: inherit; font-weight: 400; min-height: 48px; padding: .3rem .6rem; border-radius: .5rem; border: 0; background: var(--perle); color: var(--pfl); }
+.leiste { list-style: none; display: flex; gap: 4px; margin: 1.5rem 0 0; padding: 0; min-height: 4.5rem; }
+.leiste li { flex: var(--min) 1 0; min-width: 3.2rem; display: flex; flex-direction: column; justify-content: space-between; padding: .5rem .55rem; background: var(--rose); color: var(--pfl); border-radius: .6rem; font-size: .8125rem; line-height: 1.25; overflow: hidden; transform-origin: left; animation: wachsen .4s ease-out both; }
+.leiste li:nth-child(even) { background: #fff; }
+.leiste li b { font-weight: 800; font-variant-numeric: tabular-nums; }
+.leiste li.leer { flex: 1; background: transparent; border: 1px dashed rgba(247,241,238,.5); color: #e4d3df; animation: none; justify-content: center; }
+@keyframes wachsen { from { transform: scaleX(0); } }
+.ergebnis { margin: 1.2rem 0 0; font: italic 500 1.4rem/1.3 "Bodoni Moda", serif; }
+.z-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin: 1.2rem 0 0; }
+.zeitleiste .btn { background: var(--perle); color: var(--pfl); }
+.zeitleiste .btn:hover { background: var(--rose); }
+.z-tel { display: inline-flex; align-items: center; min-height: 44px; color: var(--perle); font-weight: 700; }
+.zeitleiste :focus-visible { outline-color: var(--perle); }
+.z-mail[aria-disabled="true"] { opacity: .55; pointer-events: none; }
+@media (max-width: 40em) { .leiste { flex-direction: column; } .leiste li { flex: none; min-height: 3rem; transform-origin: top; } }
+@media (min-width: 62em) { .p-form { grid-template-columns: 1fr 1fr; } .zeitleiste { grid-column: 1 / -1; } }
+
+.hygiene { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.punkte { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.punkte li { padding-top: 1.2rem; border-top: 1px solid var(--pfl); }
+.punkte h3 { font-size: 1.5rem; font-style: italic; }
+.punkte p { margin: .5rem 0 0; color: var(--muted); }
+
+.studio { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--rose); text-align: center; }
+.studio p { margin: .6rem auto 0; max-width: 40rem; }
+.call a { font: italic 500 clamp(2rem, 6vw, 3.2rem) "Bodoni Moda", serif; display: inline-block; padding: .3rem 0; }
+.small { font-size: .95rem; color: var(--muted); }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); font-size: .95rem; }
+.foot p { margin: 0; } .foot a { margin-right: 1.25rem; }
+
+@media (min-width: 56em) { .hero { grid-template-columns: 1fr 1.25fr; } }
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.spiegel { position: relative; }
+.spiegel .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 2.9s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .spiegel .hero-film { display: none; } }
+@media print { .spiegel .hero-film { display: none; } }
+.spiegel::after { z-index: 3; }

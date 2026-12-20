@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Fahrschule Spurwechsel – Führerschein in Dortmund (Demoseite)</title>
+<meta name="description" content="Demoseite Fahrschule von Erlebniswerk mit filterbarem Kursplan und Anmeldung. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#1e2226">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/overpass-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html"><span class="schild" aria-hidden="true">S</span><span>Fahrschule <b>Spurwechsel</b></span></a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#kurse">Kurse</a></li>
+      <li><a href="#kosten">Kosten</a></li>
+      <li><a href="#weg">Ablauf</a></li>
+      <li><a href="#buero">Büro</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <h1 id="h1">Führerschein mit Plan statt Warteliste.</h1>
+      <p class="lead">Theorie als Ferienkurs oder abends, Fahrstunden ab der dritten Woche. Sechs Fahrlehrerinnen und Fahrlehrer, Autos mit Schaltung und Automatik, dazu zwei Motorräder.</p>
+      <p class="actions"><a class="btn" href="#kurse">Nächste Kurse ansehen</a> <a class="btn ghost" href="#kosten">Was kostet das?</a></p>
+    </div>
+    <figure class="strasse">
+      <img src="img/kreuzung-1200.webp" srcset="img/kreuzung-700.webp 700w, img/kreuzung-1200.webp 1200w" sizes="(min-width: 56em) 46vw, 92vw" width="1200" height="900" alt="Zeichnung: Fahrschulauto mit Dachschild biegt an einer Kreuzung im Kreuzviertel ab, Ampel auf Grün, Altbauten am Straßenrand">
+      <video class="hero-film" data-demo-film muted loop playsinline controls preload="none" poster="img/kreuzung-film-poster.webp" width="800" height="600" aria-label="Kurzer Film ohne Ton: Kreuzung zwischen Altbauten im Herbst mit Zebrastreifen, ein kleines weißes Auto fährt vorbei, gelbes Laub fällt">
+        <source src="img/kreuzung-film.webm" type="video/webm">
+        <source src="img/kreuzung-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <section id="kurse" class="kurse" aria-labelledby="kurse-h">
+    <h2 id="kurse-h">Die nächsten Theoriekurse</h2>
+    <p class="intro">Ein Kurs umfasst 14 Doppelstunden Grundstoff und die Zusatzstunden Ihrer Klasse. Anmelden per E-Mail, die Bestätigung kommt am selben Tag.</p>
+    <div class="filter" hidden>
+      <div class="f-row" role="group" aria-labelledby="f-klasse"><span id="f-klasse" class="f-h">Klasse</span>
+        <button type="button" aria-pressed="true" data-k="">Alle</button><button type="button" aria-pressed="false" data-k="B">B</button><button type="button" aria-pressed="false" data-k="BE">BE</button><button type="button" aria-pressed="false" data-k="A">A2 und A</button>
+      </div>
+      <div class="f-row" role="group" aria-labelledby="f-art"><span id="f-art" class="f-h">Kursart</span>
+        <button type="button" aria-pressed="true" data-a="">Alle</button><button type="button" aria-pressed="false" data-a="ferien">Ferienkurs</button><button type="button" aria-pressed="false" data-a="abend">Abendkurs</button>
+      </div>
+      <p class="f-status" role="status" aria-live="polite"></p>
+    </div>
+    <ul class="kursliste">
+      <li data-k="B BE A" data-a="ferien"><p class="code">K-0104</p><h3>Ferienkurs Winter</h3><p class="dat">4. bis 15. Januar 2027 · Mo bis Fr 9 bis 12:30 Uhr</p><p class="kl">Klassen B, BE, A2, A</p><p class="frei"><span class="dot ok" aria-hidden="true"></span>6 Plätze frei</p><a class="anm" href="mailto:anmeldung@fahrschule-spurwechsel.example?subject=Anmeldung%20Kurs%20K-0104">Anmelden<span class="vh"> zum Ferienkurs Winter</span></a></li>
+      <li data-k="B BE" data-a="abend"><p class="code">K-0118</p><h3>Abendkurs Januar</h3><p class="dat">18. Januar bis 24. Februar 2027 · Mo und Mi 18 bis 19:30 Uhr</p><p class="kl">Klassen B, BE</p><p class="frei"><span class="dot knapp" aria-hidden="true"></span>2 Plätze frei</p><a class="anm" href="mailto:anmeldung@fahrschule-spurwechsel.example?subject=Anmeldung%20Kurs%20K-0118">Anmelden<span class="vh"> zum Abendkurs Januar</span></a></li>
+      <li data-k="A" data-a="abend"><p class="code">K-0202</p><h3>Motorrad-Theorie</h3><p class="dat">2. Februar bis 11. März 2027 · Di und Do 18 bis 19:30 Uhr</p><p class="kl">Klassen A2, A</p><p class="frei"><span class="dot ok" aria-hidden="true"></span>9 Plätze frei</p><a class="anm" href="mailto:anmeldung@fahrschule-spurwechsel.example?subject=Anmeldung%20Kurs%20K-0202">Anmelden<span class="vh"> zur Motorrad-Theorie</span></a></li>
+      <li data-k="B BE A" data-a="ferien"><p class="code">K-0215</p><h3>Ferienkurs Fasching</h3><p class="dat">15. bis 26. Februar 2027 · Mo bis Fr 9 bis 12:30 Uhr</p><p class="kl">Klassen B, BE, A2, A</p><p class="frei"><span class="dot ok" aria-hidden="true"></span>11 Plätze frei</p><a class="anm" href="mailto:anmeldung@fahrschule-spurwechsel.example?subject=Anmeldung%20Kurs%20K-0215">Anmelden<span class="vh"> zum Ferienkurs Fasching</span></a></li>
+      <li data-k="B" data-a="abend"><p class="code">K-0301</p><h3>Abendkurs März</h3><p class="dat">1. März bis 7. April 2027 · Mo und Mi 18 bis 19:30 Uhr</p><p class="kl">Klasse B</p><p class="frei"><span class="dot voll" aria-hidden="true"></span>ausgebucht, Warteliste</p><a class="anm" href="mailto:anmeldung@fahrschule-spurwechsel.example?subject=Warteliste%20Kurs%20K-0301">Auf die Warteliste<span class="vh"> für den Abendkurs März</span></a></li>
+      <li data-k="B BE A" data-a="ferien"><p class="code">K-0329</p><h3>Ferienkurs Ostern</h3><p class="dat">29. März bis 9. April 2027 · Mo bis Fr 9 bis 12:30 Uhr</p><p class="kl">Klassen B, BE, A2, A</p><p class="frei"><span class="dot ok" aria-hidden="true"></span>14 Plätze frei</p><a class="anm" href="mailto:anmeldung@fahrschule-spurwechsel.example?subject=Anmeldung%20Kurs%20K-0329">Anmelden<span class="vh"> zum Ferienkurs Ostern</span></a></li>
+    </ul>
+  </section>
+
+  <section id="kosten" class="kosten" aria-labelledby="kosten-h">
+    <h2 id="kosten-h">Was kostet der Führerschein Klasse B?</h2>
+    <p class="intro">Alle Preise inklusive MwSt. Die Zahl der Fahrstunden hängt von Ihnen ab. Wir sagen Ihnen nach jeder fünften Stunde ehrlich, wo Sie stehen.</p>
+    <div class="k-grid">
+      <table class="preise">
+        <caption class="vh">Preisliste Klasse B</caption>
+        <tbody>
+          <tr><th scope="row">Grundbetrag mit Theorie und Lernapp</th><td>390 €</td></tr>
+          <tr><th scope="row">Fahrstunde, 45 Minuten</th><td>68 €</td></tr>
+          <tr><th scope="row">Sonderfahrt Autobahn, Überland, Nacht</th><td>82 €</td></tr>
+          <tr><th scope="row">Vorstellung zur Theorieprüfung</th><td>120 €</td></tr>
+          <tr><th scope="row">Vorstellung zur Praxisprüfung</th><td>240 €</td></tr>
+          <tr><th scope="row">Prüfgebühren TÜV und Amt</th><td>rund 190 €</td></tr>
+        </tbody>
+      </table>
+      <div class="beispiel">
+        <p class="b-h">So rechnen unsere Schülerinnen und Schüler im Schnitt</p>
+        <ul class="balken">
+          <li class="w1"><span>Grundbetrag</span><b>390 €</b></li>
+          <li class="w2"><span>28 Fahrstunden</span><b>1.904 €</b></li>
+          <li class="w3"><span>12 Sonderfahrten</span><b>984 €</b></li>
+          <li class="w4"><span>Prüfungen und Gebühren</span><b>550 €</b></li>
+        </ul>
+        <p class="b-sum">zusammen rund <b>3.830 €</b></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="weg" class="weg" aria-labelledby="weg-h">
+    <h2 id="weg-h">Ihr Weg zum Führerschein</h2>
+    <ol class="strecke">
+      <li><h3>Anmelden</h3><p>Personalausweis, biometrisches Foto, Sehtest und Erste-Hilfe-Kurs. Den Antrag beim Amt stellen wir mit Ihnen.</p></li>
+      <li><h3>Theorie</h3><p>Ferien- oder Abendkurs, dazu Lernapp. Prüfung beim TÜV nach etwa vier Wochen.</p></li>
+      <li><h3>Fahren</h3><p>Erste Stunde auf dem Übungsplatz, dann in die Stadt. Wann Sie fahren, sprechen Sie direkt mit Ihrer Fahrlehrerin ab.</p></li>
+      <li><h3>Prüfung</h3><p>Mit der Fahrlehrerin, die Sie kennen. Danach gibt es den Führerschein direkt auf die Hand.</p></li>
+    </ol>
+  </section>
+
+  <section id="buero" class="buero" aria-labelledby="buero-h">
+    <h2 id="buero-h">Büro und Unterrichtsraum</h2>
+    <p>Lindemannstraße 00, 44137 Dortmund, U-Bahn Möllerbrücke</p>
+    <p>Büro Mo bis Do 15 bis 18:30 Uhr, Fr 13 bis 16 Uhr</p>
+    <p class="call"><a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Fahrschule Spurwechsel · Dortmund-Kreuzviertel</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="kurse.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

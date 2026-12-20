@@ -1,0 +1,114 @@
+/* Linnea Brandt Fotografie – Abzug, Kontaktbogen, Dunkelkammer-Rot. Libre Caslon Display + Schibsted Grotesk. Papier #f6f3ee, Tinte #161514, Dunkelkammer #9b2b1f (auf Papier 7,2:1), Grau #5d5955 */
+@font-face { font-family: "Libre Caslon Display"; src: url("../fonts/libre-caslon-display.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Schibsted Grotesk"; src: url("../fonts/schibsted-grotesk-var.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+:root { --papier: #f6f3ee; --papier2: #ece7df; --tinte: #161514; --rot: #9b2b1f; --grau: #5d5955; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--papier); color: var(--tinte); font: 400 1.0625rem/1.65 "Schibsted Grotesk", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--rot); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--rot); outline-offset: 3px; }
+h1, h2 { font-family: "Libre Caslon Display", Didot, Georgia, serif; font-weight: 400; margin: 0; line-height: 1.04; letter-spacing: -.01em; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .3rem 1.5rem; padding: .9rem var(--pad); }
+.brand { font: 400 1.7rem/1 "Libre Caslon Display", serif; text-decoration: none; display: inline-flex; align-items: baseline; gap: .5rem; min-height: 44px; padding-top: .7rem; }
+.brand span { font: 600 .75rem/1 "Schibsted Grotesk", sans-serif; letter-spacing: .24em; text-transform: uppercase; color: var(--grau); }
+.top ul { list-style: none; display: flex; gap: 0 1.6rem; margin: 0; padding: 0; flex-wrap: wrap; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 500; }
+.top li a:hover { color: var(--rot); text-decoration: underline; }
+
+.hero { padding: clamp(1.5rem, 5vw, 4rem) var(--pad) clamp(3rem, 7vw, 6rem); display: grid; gap: 2.5rem; align-items: end; }
+.kicker { margin: 0 0 1.2rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; font-size: .8125rem; color: var(--rot); }
+.hero h1 { font-size: clamp(2.6rem, 7.4vw, 5.6rem); max-width: 13ch; }
+.lead { font-size: 1.15rem; max-width: 32rem; margin: 1.5rem 0 0; color: var(--grau); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--tinte); color: var(--papier); font-weight: 600; text-decoration: none; border: 2px solid var(--tinte); }
+.btn:hover { background: var(--rot); border-color: var(--rot); color: #fff; }
+.btn.ghost { background: transparent; color: var(--tinte); }
+.btn.ghost:hover { background: var(--papier2); color: var(--tinte); border-color: var(--tinte); }
+
+/* Abzug: weißer Rand wie ein Barytabzug, Bildnummer darunter */
+.abzug { position: relative; margin: 0; background: #fff; padding: clamp(.6rem, 1.6vw, 1rem) clamp(.6rem, 1.6vw, 1rem) 0; box-shadow: 0 1px 0 rgba(0,0,0,.08), 0 18px 40px -22px rgba(22,21,20,.45); overflow: hidden; }
+.abzug img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.abzug figcaption { font-size: .8125rem; letter-spacing: .12em; text-transform: uppercase; color: var(--grau); padding: .7rem 0 .8rem; }
+/* Einstieg einmalig: das Bild „entwickelt“ sich wie in der Schale, Rotlicht blendet aus */
+@media (prefers-reduced-motion: no-preference) {
+  .abzug img { animation: entwickeln 2.6s cubic-bezier(.4,.1,.3,1) .3s backwards; }
+  .abzug::before { content: ""; position: absolute; inset: 0; background: #7a1d12; mix-blend-mode: multiply; opacity: 0; animation: rotlicht 3.2s ease-out forwards; pointer-events: none; z-index: 2; }
+  .abzug figcaption { animation: auf .6s ease-out 2.6s backwards; }
+}
+@keyframes entwickeln { from { filter: brightness(2.4) contrast(.25) grayscale(1); } 60% { filter: brightness(1.15) contrast(.9) grayscale(.6); } to { filter: none; } }
+@keyframes rotlicht { 0% { opacity: .55; } 70% { opacity: .2; } 100% { opacity: 0; } }
+@keyframes auf { from { opacity: 0; transform: translateY(.4rem); } }
+
+.bilder { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--tinte); color: var(--papier); }
+.b-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1.2rem 2rem; }
+.bilder h2, .paket h2, .ueber h2 { font-size: clamp(2.2rem, 6vw, 3.8rem); }
+.filter:not([hidden]) { display: flex; flex-wrap: wrap; gap: .5rem; }
+.filter button { font: 600 .9375rem/1 "Schibsted Grotesk", sans-serif; min-height: 44px; padding: 0 1.1rem; background: transparent; color: var(--papier); border: 1px solid #8a847d; cursor: pointer; }
+.filter button[aria-pressed="true"] { background: var(--papier); color: var(--tinte); border-color: var(--papier); }
+.filter button:focus-visible { outline-color: #f2b8ae; }
+.raster { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; }
+.raster li { margin: 0; }
+.raster li.breit { grid-column: 1 / -1; }
+.raster li[hidden] { display: none; }
+.raster figure { margin: 0; position: relative; }
+.raster img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 5; }
+.raster .breit img { aspect-ratio: 3 / 2; }
+.raster figcaption { position: absolute; left: .6rem; bottom: .6rem; background: rgba(22,21,20,.85); color: var(--papier); padding: .2rem .6rem; font-size: .8125rem; letter-spacing: .1em; text-transform: uppercase; }
+.b-zahl { margin: 1.2rem 0 0; color: #cfc9c1; }
+.bilder :focus-visible { outline-color: #f2b8ae; }
+
+.paket { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.p-head p { max-width: 40rem; color: var(--grau); margin: .8rem 0 0; }
+.p-static { margin-top: 1.5rem; }
+.p-form:not([hidden]) { display: grid; gap: 2rem; margin-top: 2.5rem; }
+fieldset { border: 0; margin: 0; padding: 0; }
+legend, .p-std > label { font: 400 1.5rem/1.1 "Libre Caslon Display", serif; margin-bottom: .9rem; display: block; }
+.p-art { display: flex; flex-wrap: wrap; gap: .5rem; }
+.p-art label { position: relative; display: inline-flex; align-items: center; min-height: 50px; padding: 0 1.3rem 0 2.6rem; border: 1px solid var(--tinte); cursor: pointer; background: #fff; }
+.p-art input { position: absolute; left: .9rem; accent-color: var(--rot); width: 1.1rem; height: 1.1rem; margin: 0; }
+.p-art label:has(input:checked) { background: var(--tinte); color: var(--papier); }
+.p-std output { font-family: "Schibsted Grotesk", sans-serif; font-weight: 700; color: var(--rot); }
+input[type=range] { width: 100%; max-width: 34rem; height: 44px; accent-color: var(--rot); margin: 0; }
+.p-min { margin: .3rem 0 0; color: var(--grau); font-size: .9375rem; }
+.p-extra { display: grid; gap: .5rem; }
+.p-extra label { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; align-items: center; min-height: 52px; padding: .5rem 1rem .5rem 2.8rem; background: #fff; border: 1px solid var(--papier2); cursor: pointer; }
+.p-extra input { position: absolute; left: 1rem; top: 50%; margin: -.55rem 0 0; width: 1.1rem; height: 1.1rem; accent-color: var(--rot); }
+.p-extra label[hidden] { display: none; }
+.info { color: var(--grau); font-size: .9375rem; }
+.p-beleg { background: #fff; padding: 1.5rem; border-top: 4px solid var(--rot); }
+.p-preis { margin: 0; font-size: 1.15rem; }
+.p-preis b { display: block; font-size: clamp(2.4rem, 6vw, 3.4rem); font-weight: 700; color: var(--rot); line-height: 1.1; }
+.p-liste { margin: 1rem 0 0; padding: 0; list-style: none; color: var(--grau); }
+.p-liste li { display: flex; justify-content: space-between; gap: 1rem; padding: .35rem 0; border-bottom: 1px solid var(--papier2); }
+.p-actions { margin: 0; }
+
+.ueber { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--papier2); display: grid; gap: 1.5rem 3rem; }
+.u-text p { margin: 0 0 1rem; max-width: 36rem; }
+.fakten { margin: 0; display: grid; gap: .3rem; }
+.fakten div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; border-bottom: 1px solid #cfc7bb; padding: .6rem 0; }
+.fakten dt { font-weight: 700; }
+.fakten dd { margin: 0; color: var(--grau); }
+.adresse { margin: 0; color: var(--grau); }
+
+@media (min-width: 40em) {
+  .raster { grid-template-columns: repeat(3, 1fr); }
+  .raster li.breit { grid-column: span 2; }
+  .raster .breit img { aspect-ratio: auto; height: 100%; }
+}
+@media (min-width: 60em) {
+  .hero { grid-template-columns: .9fr 1.1fr; }
+  .p-form:not([hidden]) { grid-template-columns: 1.2fr .8fr; align-items: start; }
+  .p-form > :not(.p-beleg):not(.p-actions) { grid-column: 1; }
+  .p-beleg { grid-column: 2; grid-row: 1 / span 2; }
+  .p-actions { grid-column: 2; grid-row: 3; align-self: start; }
+  .ueber { grid-template-columns: 1fr 1fr; }
+  .ueber h2 { grid-column: 1 / -1; }
+  .adresse { grid-column: 1 / -1; }
+}
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.abzug { position: relative; }
+.abzug .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 3.3s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .abzug .hero-film { display: none; } }
+@media print { .abzug .hero-film { display: none; } }
+.abzug .hero-film { inset: clamp(.6rem, 1.6vw, 1rem) clamp(.6rem, 1.6vw, 1rem) auto; width: calc(100% - 2 * clamp(.6rem, 1.6vw, 1rem)); height: auto; aspect-ratio: 3 / 2; }

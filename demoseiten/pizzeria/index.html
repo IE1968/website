@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Pizzeria Da Lucia – Holzofenpizza in Mainz (Demoseite)</title>
+<meta name="description" content="Demoseite Pizzeria von Erlebniswerk mit Speisekarte, Abholbestellung und Tischanfrage. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#fff7ea">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/dm-serif-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/dm-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Da <i>Lucia</i></a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#karte">Karte</a></li>
+      <li><a href="#abholen">Abholen</a></li>
+      <li><a href="#zeiten">Zeiten</a></li>
+      <li><a href="#tisch">Tisch</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <p class="kicker">Pizzeria seit 1987 · Mainz-Neustadt</p>
+      <h1 id="h1">Holzofen an. Teig <em>48 Stunden</em> gereift.</h1>
+      <p class="lead">Lucia Russo backt neapolitanisch: dünner Boden, luftiger Rand, 90 Sekunden bei 450 Grad. Bestellen Sie zum Abholen und nehmen Sie die Pizza warm mit nach Hause.</p>
+      <p class="actions"><a class="btn" href="#karte">Zur Karte</a> <a class="btn ghost" href="anfrage/">Tisch anfragen</a></p>
+      <p class="stempel" aria-hidden="true"><span>Abholung</span><b>20</b><span>Minuten</span></p>
+    </div>
+    <figure class="ofen">
+      <img src="img/forno-1200.webp" srcset="img/forno-700.webp 700w, img/forno-1200.webp 1200w" sizes="(min-width: 56em) 44vw, 92vw" width="1200" height="1200" alt="Zeichnung: gemauerter Holzofen mit Glut, davor eine Pizza Margherita auf dem Schieber, Basilikumtopf auf der Arbeitsplatte">
+      <video class="hero-film" data-demo-film muted loop playsinline controls preload="none" poster="img/forno-film-poster.webp" width="960" height="540" aria-label="Kurzer Film ohne Ton: Holzfeuer im Ziegelofen, davor geht eine Pizza Margherita auf dem Schieber auf">
+        <source src="img/forno-film.webm" type="video/webm">
+        <source src="img/forno-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <div class="karte-wrap">
+  <section id="karte" class="karte" aria-labelledby="karte-h">
+    <h2 id="karte-h">La carta</h2>
+    <!-- PFLEGE:speisekarte ANFANG – wird über pflege/ erzeugt, Änderungen hier werden beim nächsten Speichern überschrieben -->
+    <p class="intro">Alle Pizzen 30 cm. Glutenfreier Boden für 2 € Aufpreis.</p>
+    <h3 class="sec">Pizze</h3>
+    <ul class="menu">
+      <li data-id="margherita" data-preis="9.50"><span class="nm">Margherita</span><span class="z">Tomate San Marzano, Fior di Latte, Basilikum</span><span class="pr">9,50 €</span></li>
+      <li data-id="marinara" data-preis="8.00"><span class="nm">Marinara <abbr title="vegan">vg</abbr></span><span class="z">Tomate, Knoblauch, Oregano, Olivenöl</span><span class="pr">8,00 €</span></li>
+      <li data-id="diavola" data-preis="12.50"><span class="nm">Diavola</span><span class="z">scharfe Salami aus Kalabrien, Fior di Latte</span><span class="pr">12,50 €</span></li>
+      <li data-id="ortolana" data-preis="12.00"><span class="nm">Ortolana</span><span class="z">Zucchini, Aubergine, Paprika vom Grill</span><span class="pr">12,00 €</span></li>
+      <li data-id="crudo" data-preis="14.50"><span class="nm">Crudo e Rucola</span><span class="z">Parmaschinken, Rucola, Grana nach dem Backen</span><span class="pr">14,50 €</span></li>
+      <li data-id="lucia" data-preis="15.00"><span class="nm">Pizza Lucia</span><span class="z">Salsiccia, Friarielli, Provola, wie in Neapel</span><span class="pr">15,00 €</span></li>
+    </ul>
+    <h3 class="sec">Pasta</h3>
+    <ul class="menu">
+      <li data-id="carbonara" data-preis="13.50"><span class="nm">Spaghetti Carbonara</span><span class="z">Guanciale, Eigelb, Pecorino, ohne Sahne</span><span class="pr">13,50 €</span></li>
+      <li data-id="lasagne" data-preis="14.00"><span class="nm">Lasagne della Nonna</span><span class="z">Ragù, sechs Stunden geschmort</span><span class="pr">14,00 €</span></li>
+    </ul>
+    <h3 class="sec">Dolci</h3>
+    <ul class="menu">
+      <li data-id="tiramisu" data-preis="6.50"><span class="nm">Tiramisù</span><span class="z">im Glas, zum Mitnehmen</span><span class="pr">6,50 €</span></li>
+      <li data-id="cannoli" data-preis="5.50"><span class="nm">Cannoli</span><span class="z">zwei Stück, mit Ricotta und Pistazie</span><span class="pr">5,50 €</span></li>
+    </ul>
+    <!-- PFLEGE:speisekarte ENDE -->
+  </section>
+
+  <section id="abholen" class="abholen" aria-labelledby="abholen-h">
+    <h2 id="abholen-h">Zum Abholen bestellen</h2>
+    <p class="a-static">Rufen Sie an unter <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a>. Wir sagen Ihnen, wann die Pizza fertig ist. Wir liefern nicht, dafür ist sie bei uns nach 20 Minuten fertig.</p>
+    <div class="bestellung" hidden>
+      <p class="hinweis">Tippen Sie in der Karte auf <b>Hinzufügen</b>.</p>
+      <ul class="b-list" aria-live="polite"></ul>
+      <p class="b-sum">Summe <output class="b-total">0,00 €</output></p>
+      <label class="b-feld">Abholen um <select class="b-zeit"></select></label>
+      <p class="b-actions"><a class="btn b-tel" href="tel:+490000000000">Anrufen und durchgeben</a> <a class="b-mail" href="mailto:ordine@da-lucia.example">per E-Mail bestellen</a></p>
+      <p class="b-small">Am Telefon lesen Sie einfach Ihre Liste vor. Bezahlt wird bei Abholung.</p>
+    </div>
+  </section>
+  </div>
+
+  <section id="zeiten" class="zeiten" aria-labelledby="zeiten-h">
+    <h2 id="zeiten-h">Wann der Ofen brennt</h2>
+    <!-- PFLEGE:zeiten ANFANG – wird über pflege/ erzeugt -->
+    <dl>
+      <div><dt>Dienstag bis Freitag</dt><dd>11:30 bis 14:00 und 17:30 bis 22:00 Uhr</dd></div>
+      <div><dt>Samstag und Sonntag</dt><dd>17:00 bis 22:30 Uhr</dd></div>
+      <div><dt>Montag</dt><dd>Ruhetag, der Ofen kühlt ab</dd></div>
+    </dl>
+    <!-- PFLEGE:zeiten ENDE -->
+    <p class="adr">Frauenlobstraße 00, 55118 Mainz · 32 Plätze drinnen, 20 im Hof</p>
+    <p class="call"><a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+  </section>
+
+  <section id="tisch" class="tisch" aria-labelledby="tisch-h">
+    <h2 id="tisch-h">Einen Tisch anfragen</h2>
+    <p>Sehen Sie nach, wann noch Plätze frei sind, und schicken Sie uns eine Anfrage. Wir bestätigen sie per E-Mail, meist innerhalb einer Stunde. Erst dann ist der Tisch für Sie reserviert.</p>
+    <p class="actions"><a class="btn" href="anfrage/">Freie Zeiten ansehen</a> <a class="btn ghost" href="tel:+490000000000">Lieber anrufen</a></p>
+    <p class="t-klein">Ab 9 Personen planen wir am Telefon mit Ihnen.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Pizzeria Da Lucia · Mainz-Neustadt</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="bestellen.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

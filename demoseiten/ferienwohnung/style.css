@@ -1,0 +1,97 @@
+/* Haus Strandhafer – Watt, Sand, Reetdach. Newsreader + Karla. Sand #f4ede0, Watt #12405a (10:1), Dünengras #5d6b2f, Abendrot #b4532a nur als Fläche/Großschrift */
+@font-face { font-family: "Newsreader"; src: url("../fonts/newsreader-var.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Newsreader"; src: url("../fonts/newsreader-var-italic.woff2") format("woff2"); font-weight: 200 800; font-style: italic; font-display: swap; }
+@font-face { font-family: "Karla"; src: url("../fonts/karla-var.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+:root { --sand: #f4ede0; --watt: #12405a; --gras: #5d6b2f; --rot: #b4532a; --muted: #4b5b63; --weiss: #fffdf8; --pad: clamp(1rem, 5vw, 5rem); }
+body { background: var(--sand); color: var(--watt); font: 400 1.0625rem/1.65 "Karla", system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--rot); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Newsreader", Georgia, serif; font-weight: 500; margin: 0; line-height: 1.08; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; padding: 1rem var(--pad); }
+.brand { font: italic 500 1.7rem/1 "Newsreader", serif; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0; padding: 0; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 700; }
+.top li a:hover { text-decoration: underline; }
+
+.hero { display: grid; }
+.duene { margin: 0; aspect-ratio: 4 / 3; background: #e4dccb; overflow: hidden; }
+.duene img { width: 100%; height: 100%; object-fit: cover; }
+.hero-copy { padding: clamp(2rem, 5vw, 4rem) var(--pad) clamp(3rem, 6vw, 5rem); max-width: 58rem; }
+.hero h1 { font-size: clamp(2.3rem, 6vw, 4.4rem); font-weight: 400; }
+.lead { font-size: 1.2rem; max-width: 38rem; margin: 1.5rem 0 0; color: var(--muted); }
+.actions { margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: .5rem 1.5rem; background: var(--watt); color: #fff; font-weight: 800; text-decoration: none; border-radius: 3px; }
+.btn:hover { background: #0b2c3f; }
+
+.kal { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--weiss); }
+.kal h2, .whg h2, .anreise h2 { font-size: clamp(2.2rem, 5.4vw, 3.6rem); }
+.intro { color: var(--muted); max-width: 40rem; margin: 1rem 0 0; }
+.anfrage-static[hidden], .k-app[hidden] { display: none; }
+.saison { border-collapse: collapse; margin: 2rem 0 0; width: 100%; max-width: 30rem; }
+.saison caption { text-align: left; font-weight: 800; padding-bottom: .5rem; }
+.saison th, .saison td { text-align: left; padding: .6rem 0; border-bottom: 1px solid #d9cfbc; font-weight: 400; }
+.saison td { text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; }
+.k-app { margin-top: 2rem; }
+.k-nav { display: flex; align-items: center; gap: 1rem; }
+.k-nav button { width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--watt); background: #fff; color: var(--watt); font-size: 1.3rem; cursor: pointer; }
+.k-nav button:disabled { opacity: .35; cursor: not-allowed; }
+.k-monate { margin: 0; font: italic 500 1.4rem "Newsreader", serif; }
+.k-grid { display: grid; gap: 2rem; margin-top: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.monat h3 { font-size: 1.5rem; margin-bottom: .6rem; }
+.wt, .tage { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; }
+.wt span { text-align: center; font-size: .8125rem; font-weight: 800; color: var(--muted); padding: .2rem 0; }
+.tage button, .tage span { aspect-ratio: 1; min-height: 44px; display: grid; place-items: center; font: 700 1rem "Karla", sans-serif; border-radius: 4px; }
+.tage button { border: 1px solid #c9d6dc; background: #fff; color: var(--watt); cursor: pointer; }
+.tage button:hover { border-color: var(--watt); }
+.tage .belegt { background: repeating-linear-gradient(135deg, #e3dccd 0 5px, #d3c9b5 5px 7px); color: #5b5446; border-color: transparent; text-decoration: line-through; cursor: not-allowed; }
+.tage .vorbei { color: #8a8f92; border-color: transparent; background: transparent; cursor: not-allowed; }
+.tage .an, .tage .ab { background: var(--watt); color: #fff; border-color: var(--watt); }
+.tage .mitte { background: #cfe0e8; border-color: #cfe0e8; }
+.k-legende { list-style: none; padding: 0; margin: 1.25rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: .95rem; }
+.k-legende li { display: flex; align-items: center; gap: .4rem; }
+.sw { width: 1.1rem; height: 1.1rem; border-radius: 3px; border: 1px solid #c9d6dc; background: #fff; }
+.sw.belegt { background: repeating-linear-gradient(135deg, #e3dccd 0 5px, #d3c9b5 5px 7px); border-color: transparent; }
+.sw.wahl { background: var(--watt); border-color: var(--watt); }
+.k-out { margin-top: 1.5rem; padding: 1.4rem; background: var(--sand); border-left: 6px solid var(--gras); max-width: 46rem; }
+.k-text { margin: 0; font-weight: 800; font-size: 1.15rem; }
+.k-preis { margin: .4rem 0 0; }
+.k-preis b { font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.k-preis:empty { display: none; }
+.k-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; margin: 1rem 0 0; }
+.k-mail[aria-disabled="true"] { background: #8597a1; pointer-events: none; }
+.k-reset { min-height: 44px; padding: 0 .6rem; background: none; border: 0; font: 700 1rem "Karla", sans-serif; color: var(--watt); text-decoration: underline; cursor: pointer; }
+.k-small { margin: .8rem 0 0; font-size: .9rem; color: var(--muted); }
+
+.whg { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.fakten { margin: 2rem 0 0; display: grid; gap: 0 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.fakten div { padding: 1rem 0; border-top: 1px solid #cfc4ae; }
+.fakten dt { font: italic 500 1.25rem "Newsreader", serif; color: var(--gras); }
+.fakten dd { margin: .2rem 0 0; }
+
+.anreise { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--watt); color: #f4ede0; }
+.anreise p { max-width: 40rem; }
+.adr { font-weight: 800; }
+.anreise :focus-visible { outline-color: #fff; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); font-size: .95rem; }
+.foot p { margin: 0; } .foot a { margin-right: 1.25rem; }
+
+@media (min-width: 60em) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-copy { margin-top: -7rem; margin-left: var(--pad); padding: 2.5rem 3rem; background: var(--sand); position: relative; z-index: 3; max-width: 48rem; }
+}
+@media (min-width: 40em) { .duene { aspect-ratio: 2 / 1; } }
+@media (max-width: 23.99em) { .k-grid { margin-inline: calc(3px - var(--pad)); } .wt, .tage { gap: 1px; } .tage button { min-width: 0; } }
+
+/* Einstieg: aus der blauen Stunde wird Abendrot */
+@media (prefers-reduced-motion: no-preference) {
+  .duene img { animation: duene-abend 3s ease-out .2s both; }
+  @keyframes duene-abend { from { filter: saturate(.35) brightness(.78) hue-rotate(-18deg); transform: scale(1.04); } to { filter: none; transform: none; } }
+}
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.duene { position: relative; }
+.duene .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 3.6s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .duene .hero-film { display: none; } }
+@media print { .duene .hero-film { display: none; } }

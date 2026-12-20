@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Kante &amp; Klinge – Barbier in Hannover-Linden (Demoseite)</title>
+<meta name="description" content="Demoseite Barbershop von Erlebniswerk mit Schnitt- und Bartauswahl und Terminwunsch. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#22170f">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/alfa-slab-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/red-hat-text-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Kante <span aria-hidden="true">&amp;</span><span class="vh">und</span> Klinge</a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#stuhl">Termin</a></li>
+      <li><a href="#preise">Preise</a></li>
+      <li><a href="#laden">Laden</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <p class="kicker">Barbier seit 2016 · Limmerstraße</p>
+      <h1 id="h1"><span>Kurz an</span> <span>den Seiten.</span> <span class="gold">Lang im</span> <span class="gold">Gedächtnis.</span></h1>
+      <p class="lead">Zwei Stühle, heiße Tücher, scharfe Klingen. Stellen Sie Schnitt und Bart zusammen, wir sagen Ihnen sofort, wie lange es dauert und was es kostet.</p>
+      <p class="actions"><a class="btn" href="#stuhl">Schnitt und Bart wählen</a> <a class="btn ghost" href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+    </div>
+    <figure class="spiegel">
+      <img src="img/stuhl-1200.webp" srcset="img/stuhl-700.webp 700w, img/stuhl-1200.webp 1200w" sizes="(min-width: 56em) 38vw, 86vw" width="1200" height="1500" alt="Zeichnung im Siebdruckstil: Barbierstuhl aus Leder vor einem großen Spiegel, auf der Ablage Rasiermesser, Rasierpinsel und ein dampfendes heißes Tuch">
+      <video class="hero-film" data-demo-film muted playsinline controls preload="none" poster="img/salon-film-poster.webp" width="960" height="540" aria-label="Kurzer Film: Dampf steigt von einem heißen Handtuch vor dem Barbierspiegel auf">
+        <source src="img/salon-film.webm" type="video/webm">
+        <source src="img/salon-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <p class="laufband" aria-hidden="true"><span>Schnitt · Bart · Nassrasur · heißes Tuch · Schnitt · Bart · Nassrasur · heißes Tuch ·</span></p>
+
+  <section id="stuhl" class="stuhl" aria-labelledby="stuhl-h">
+    <div class="s-head">
+      <h2 id="stuhl-h">Was darf es heute sein?</h2>
+      <p>Schnitt wählen, Bart wählen, Wunschtag aussuchen. Am Ende öffnet sich eine fertige E-Mail an uns. Wir bestätigen innerhalb von zwei Stunden.</p>
+    </div>
+    <div class="s-static">
+      <p>Termine gern unter <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a>. Alle Preise stehen weiter unten.</p>
+    </div>
+    <form class="s-form" hidden>
+      <div class="s-wahl">
+        <fieldset>
+          <legend>Schnitt</legend>
+          <label><input type="radio" name="schnitt" value="maschine|Maschinenschnitt|20|18"><span class="nm">Maschinenschnitt</span><span class="info">20 Min. · 18 €</span></label>
+          <label><input type="radio" name="schnitt" value="klassisch|Klassischer Herrenschnitt|30|29" checked><span class="nm">Klassisch mit Schere</span><span class="info">30 Min. · 29 €</span></label>
+          <label><input type="radio" name="schnitt" value="fade|Skin Fade|40|34"><span class="nm">Skin Fade</span><span class="info">40 Min. · 34 €</span></label>
+          <label><input type="radio" name="schnitt" value="lang|Lange Haare|45|39"><span class="nm">Lange Haare</span><span class="info">45 Min. · 39 €</span></label>
+          <label><input type="radio" name="schnitt" value="keiner|Kein Schnitt|0|0"><span class="nm">Nur Bart</span><span class="info">–</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>Bart</legend>
+          <label><input type="radio" name="bart" value="keiner|Kein Bart|0|0" checked><span class="nm">Nichts am Bart</span><span class="info">–</span></label>
+          <label><input type="radio" name="bart" value="kontur|Konturen schneiden|15|12"><span class="nm">Konturen</span><span class="info">15 Min. · 12 €</span></label>
+          <label><input type="radio" name="bart" value="form|Bart formen|25|19"><span class="nm">Bart formen</span><span class="info">25 Min. · 19 €</span></label>
+          <label><input type="radio" name="bart" value="rasur|Nassrasur mit heißem Tuch|30|26"><span class="nm">Nassrasur, heißes Tuch</span><span class="info">30 Min. · 26 €</span></label>
+        </fieldset>
+      </div>
+      <div class="s-bild" aria-hidden="true">
+        <svg viewBox="0 0 200 230" class="kopf">
+          <g class="h h-lang"><path d="M44 150C30 60 70 30 100 32c30-2 70 28 56 118h-8c2-60-18-86-48-86s-50 26-48 86z"/></g>
+          <ellipse class="ohr" cx="48" cy="124" rx="8" ry="14"/><ellipse class="ohr" cx="152" cy="124" rx="8" ry="14"/>
+          <ellipse class="haut" cx="100" cy="122" rx="52" ry="66"/>
+          <g class="h h-klassisch"><path d="M46 112C40 50 80 30 108 34c32 4 50 28 46 78l-8-16c-4-22-20-30-50-26-26 2-38 16-42 30z"/></g>
+          <g class="h h-fade"><path d="M50 110C48 60 80 45 100 45s52 15 50 65l-6-10c-4-28-24-38-44-38s-40 10-44 38z"/><path class="fade" d="M50 110c0-8 2-14 4-18M150 110c0-8-2-14-4-18"/></g>
+          <g class="h h-maschine"><path d="M54 104c0-40 22-52 46-52s46 12 46 52c-8-22-26-32-46-32s-38 10-46 32z"/></g>
+          <path class="braue" d="M72 104c6-4 14-4 20 0M108 104c6-4 14-4 20 0"/>
+          <circle class="auge" cx="82" cy="114" r="3.2"/><circle class="auge" cx="118" cy="114" r="3.2"/>
+          <path class="nase" d="M100 116c-2 12-6 20-2 24 2 2 6 2 8 0"/>
+          <g class="b b-form"><path d="M52 124c0 56 26 80 48 80s48-24 48-80c-6 18-18 24-30 24-6-8-30-8-36 0-12 0-24-6-30-24z"/></g>
+          <g class="b b-kontur"><path d="M56 132c4 36 22 52 44 52s40-16 44-52c-6 18-20 32-44 34-24-2-38-16-44-34z"/><path d="M84 150c8-6 24-6 32 0-6 2-26 2-32 0z"/></g>
+          <path class="mund" d="M90 160c6 3 14 3 20 0"/>
+          <g class="b b-rasur"><path class="glanz" d="M66 158l4-4M136 158l-4-4M100 196v-6"/><path class="dampf" d="M170 60c-8-10 8-14 0-24M184 74c-8-10 8-14 0-24"/></g>
+        </svg>
+        <p class="s-schild"><span class="s-name"></span></p>
+      </div>
+      <div class="s-termin">
+        <label>Wunschtag <select name="tag"></select></label>
+        <label>Uhrzeit <select name="zeit"></select></label>
+      </div>
+      <p class="s-ergebnis" role="status" aria-live="polite"></p>
+      <p class="s-actions"><a class="btn s-mail" href="#stuhl">Termin per E-Mail anfragen</a></p>
+    </form>
+  </section>
+
+  <section id="preise" class="preise" aria-labelledby="preise-h">
+    <h2 id="preise-h">Preise</h2>
+    <div class="p-cols">
+      <dl>
+        <div><dt>Maschinenschnitt</dt><dd>18 €</dd></div>
+        <div><dt>Klassischer Herrenschnitt</dt><dd>29 €</dd></div>
+        <div><dt>Skin Fade</dt><dd>34 €</dd></div>
+        <div><dt>Lange Haare</dt><dd>39 €</dd></div>
+        <div><dt>Kinder bis 12 Jahre</dt><dd>16 €</dd></div>
+      </dl>
+      <dl>
+        <div><dt>Konturen schneiden</dt><dd>12 €</dd></div>
+        <div><dt>Bart formen</dt><dd>19 €</dd></div>
+        <div><dt>Nassrasur mit heißem Tuch</dt><dd>26 €</dd></div>
+        <div><dt>Augenbrauen in Form</dt><dd>8 €</dd></div>
+      </dl>
+    </div>
+    <p class="hinweis">Donnerstags ab 18 Uhr ohne Termin: Wer kommt, setzt sich auf die Bank. Kartenzahlung und bar.</p>
+  </section>
+
+  <section id="laden" class="laden" aria-labelledby="laden-h">
+    <h2 id="laden-h">Zwei Stühle, zwei Barbiere</h2>
+    <ul class="team">
+      <li><h3>Deniz</h3><p>Hat in Istanbul gelernt, wie man mit Faden und heißem Tuch arbeitet. Macht die schärfsten Fades in Linden.</p></li>
+      <li><h3>Marek</h3><p>Kommt vom Damenfriseur und ist bei langen Haaren und Bärten mit Geschichte der Ruhigere von beiden.</p></li>
+    </ul>
+    <div class="adresse">
+      <p><strong>Kante &amp; Klinge</strong><br>Limmerstraße 00, 30451 Hannover</p>
+      <p>Di bis Fr 10 bis 20 Uhr<br>Sa 9 bis 16 Uhr<br>Montag geschlossen</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Kante &amp; Klinge · Barbier · Hannover-Linden</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="stuhl.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

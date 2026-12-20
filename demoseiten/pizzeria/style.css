@@ -1,0 +1,101 @@
+/* Pizzeria Da Lucia – Trattoria-Karte, Holzofen, Stempel. DM Serif Display + DM Sans. Crema #fff7ea, Tinte #231a16, Pomodoro #a3241a (7:1), Basilikum #2d5a36 (7,6:1) */
+@font-face { font-family: "DM Serif Display"; src: url("../fonts/dm-serif-display.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "DM Serif Display"; src: url("../fonts/dm-serif-display-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../fonts/dm-sans-var.woff2") format("woff2"); font-weight: 100 1000; font-display: swap; }
+:root { --crema: #fff7ea; --ink: #231a16; --pom: #a3241a; --bas: #2d5a36; --muted: #5b4d45; --mehl: #f3e6cf; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--crema); color: var(--ink); font: 400 1.0625rem/1.6 "DM Sans", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--pom); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--bas); outline-offset: 3px; }
+h1, h2, h3 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; margin: 0; line-height: 1; }
+em, i { font-style: italic; color: var(--pom); }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; padding: .9rem var(--pad); border-bottom: 3px double var(--ink); }
+.brand { font: 400 2rem/1 "DM Serif Display", serif; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.top ul { list-style: none; display: flex; gap: 0 1.6rem; margin: 0; padding: 0; flex-wrap: wrap; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; font-size: .9rem; }
+.top li a:hover { color: var(--pom); }
+
+.hero { padding: clamp(2rem, 6vw, 5rem) var(--pad); display: grid; gap: 2.5rem; align-items: center; }
+.hero-copy { position: relative; }
+.kicker { margin: 0 0 1rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: .875rem; color: var(--bas); }
+.hero h1 { font-size: clamp(2.8rem, 8vw, 5.8rem); letter-spacing: -.01em; max-width: 12ch; }
+.lead { font-size: 1.2rem; max-width: 33rem; margin: 1.5rem 0 0; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--pom); color: #fff; font-weight: 700; text-decoration: none; border-radius: 999px; border: 2px solid var(--pom); }
+.btn:hover { background: #82190f; }
+.btn.ghost { background: transparent; color: var(--pom); }
+.btn.ghost:hover { background: var(--mehl); }
+.stempel { position: absolute; right: 0; top: -.5rem; display: none; width: 7.5rem; height: 7.5rem; border: 3px solid var(--bas); border-radius: 50%; color: var(--bas); text-align: center; flex-direction: column; justify-content: center; line-height: 1.05; font-weight: 700; text-transform: uppercase; font-size: .75rem; letter-spacing: .08em; }
+.stempel b { font: 400 2.6rem/1 "DM Serif Display", serif; }
+.stempel { opacity: 0; animation: stempel .45s cubic-bezier(.3,1.6,.5,1) 1.2s forwards; }
+@keyframes stempel { from { opacity: 0; transform: scale(1.6); } to { opacity: 1; transform: scale(1); } }
+.ofen { margin: 0; aspect-ratio: 1; border-radius: 50% 50% 0 0; overflow: hidden; background: var(--mehl); box-shadow: 0 0 0 3px var(--crema), 0 0 0 6px var(--ink); }
+.ofen img { width: 100%; height: 100%; object-fit: cover; }
+
+.karte-wrap { display: grid; gap: 0; background: var(--mehl); }
+.karte { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.karte h2 { font-size: clamp(3rem, 8vw, 5.4rem); font-style: italic; color: var(--pom); }
+.intro { color: var(--muted); margin: .6rem 0 0; }
+.sec { margin: 2.5rem 0 .6rem; font-size: 1.8rem; display: flex; align-items: center; gap: 1rem; }
+.sec::after { content: ""; flex: 1; border-top: 1px solid var(--ink); }
+.menu { list-style: none; margin: 0; padding: 0; }
+.menu li { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; padding: .85rem 0; border-bottom: 1px dotted #b09a85; }
+.nm { font-weight: 700; font-size: 1.15rem; }
+.nm abbr { text-decoration: none; font-size: .8rem; font-weight: 700; color: #fff; background: var(--bas); border-radius: 3px; padding: .05rem .3rem; vertical-align: .15em; }
+.z { grid-column: 1; color: var(--muted); font-size: .98rem; }
+.pr { grid-column: 2; grid-row: 1; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--pom); }
+.add { grid-column: 2; grid-row: 2 / span 2; align-self: end; justify-self: end; min-height: 44px; padding: .25rem 1rem; font: 700 .95rem "DM Sans", sans-serif; color: var(--bas); background: #fff; border: 2px solid var(--bas); border-radius: 999px; cursor: pointer; }
+.add:hover { background: var(--bas); color: #fff; }
+.add.drin { background: var(--bas); color: #fff; }
+
+.abholen { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--ink); color: var(--crema); }
+.abholen h2 { font-size: clamp(2rem, 5vw, 3rem); }
+.a-static { max-width: 32rem; }
+.a-static[hidden], .bestellung[hidden] { display: none; }
+.abholen a { color: #fff; }
+.abholen :focus-visible { outline-color: #fff; }
+.hinweis { color: #e5d8c6; }
+.b-list { list-style: none; padding: 0; margin: 1rem 0; }
+.b-list li { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .6rem; padding: .4rem 0; border-bottom: 1px dashed #6d5b50; }
+.b-list .q { display: inline-flex; align-items: center; gap: .2rem; }
+.b-list button { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--crema); background: transparent; color: var(--crema); font: 700 1.2rem/1 "DM Sans", sans-serif; cursor: pointer; }
+.b-list button:hover { background: #3a2c25; }
+.b-list .n { min-width: 1.6rem; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+.b-list .p { font-variant-numeric: tabular-nums; font-weight: 700; }
+.b-sum { display: flex; justify-content: space-between; align-items: baseline; font-size: 1.2rem; font-weight: 700; margin: 0 0 1rem; }
+.b-total { font-size: 2rem; font-variant-numeric: tabular-nums; }
+.b-feld { display: grid; gap: .3rem; font-weight: 700; }
+.b-feld select { font: inherit; font-weight: 400; min-height: 48px; padding: .3rem .6rem; border: 2px solid var(--crema); border-radius: 6px; background: #fff; color: var(--ink); max-width: 14rem; }
+.b-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; margin: 1.4rem 0 0; }
+.b-mail { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.b-small { font-size: .95rem; color: #e5d8c6; }
+@media (min-width: 62em) {
+  .karte-wrap { grid-template-columns: 1.5fr 1fr; align-items: start; }
+  .abholen { position: sticky; top: 0; min-height: 100vh; }
+  .stempel { display: flex; }
+}
+
+.zeiten { padding: clamp(3rem, 7vw, 6rem) var(--pad); text-align: center; }
+.zeiten h2 { font-size: clamp(2.2rem, 6vw, 3.8rem); }
+.zeiten dl { margin: 2rem auto 0; max-width: 40rem; display: grid; gap: 1rem; }
+.zeiten dt { font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .9rem; color: var(--bas); }
+.zeiten dd { margin: .2rem 0 0; font: 400 1.5rem/1.2 "DM Serif Display", serif; }
+.adr { color: var(--muted); margin: 2rem 0 0; }
+.call a { font: 400 clamp(2rem, 6vw, 3.4rem)/1.1 "DM Serif Display", serif; color: var(--pom); display: inline-block; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); border-top: 3px double var(--ink); font-size: .95rem; }
+.foot p { margin: 0; } .foot a { margin-right: 1.25rem; }
+
+@media (min-width: 56em) { .hero { grid-template-columns: 1.1fr 1fr; } }
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.ofen { position: relative; }
+.ofen .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 2.2s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .ofen .hero-film { display: none; } }
+@media print { .ofen .hero-film { display: none; } }
+
+/* Tischanfrage */
+.tisch { padding: clamp(3rem, 7vw, 5rem) var(--pad); background: var(--mehl); border-top: 3px double var(--ink); }
+.tisch h2 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 1rem; }
+.tisch p { max-width: 38rem; }
+.t-klein { color: var(--muted); font-size: .95rem; }

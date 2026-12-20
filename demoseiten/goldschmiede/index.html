@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Morgengold – Goldschmiede in Lübeck (Demoseite)</title>
+<meta name="description" content="Demoseite Goldschmiede von Erlebniswerk mit Ringgestalter für Metall, Profil, Breite, Stein und Gravur. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#1b1916">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/cinzel-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/albert-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Morgengold</a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#ring">Ring gestalten</a></li>
+      <li><a href="#werkstatt">Werkstatt</a></li>
+      <li><a href="#besuch">Besuch</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-copy">
+      <p class="kicker">Goldschmiede an der Trave · seit 1987</p>
+      <h1 id="h1">Ein Ring, den es nur <span class="gold">einmal</span> gibt.</h1>
+      <p class="lead">Trauringe, Verlobungsringe und Umarbeitungen aus altem Familienschmuck, von Hand gefertigt in unserer Werkstatt in der Altstadt. Gestalten Sie Ihren Ring hier vor und bringen Sie die Idee mit zum Termin.</p>
+      <p class="actions"><a class="btn" href="#ring">Ring gestalten</a> <a class="btn ghost" href="#besuch">Termin vereinbaren</a></p>
+    </div>
+    <figure class="werkbank">
+      <img src="img/werkbank-1200.webp" srcset="img/werkbank-700.webp 700w, img/werkbank-1200.webp 1200w" sizes="(min-width: 60em) 50vw, 92vw" width="1200" height="900" alt="Goldschmiedewerkbank mit Feilnagel, darauf ein Goldring mit Brillant auf einem Ringriegel, warmes Licht">
+      <video class="hero-film" data-demo-film muted loop playsinline controls preload="none" poster="img/ring-film-poster.webp" width="960" height="540" aria-label="Film: Goldring mit Brillant auf dem Ringriegel, Licht wandert über das Gold">
+        <source src="img/ring-film.webm" type="video/webm">
+        <source src="img/ring-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <section id="ring" class="ring" aria-labelledby="ring-h">
+    <div class="r-head">
+      <h2 id="ring-h">Ihr Ring</h2>
+      <p>Wählen Sie Metall, Form, Breite und Stein. Der Preis ist ein Richtwert für einen Ring in Größe 56, inklusive Handarbeit und 19&nbsp;% MwSt. Den genauen Preis nennen wir nach dem Gespräch.</p>
+    </div>
+    <div class="r-static">
+      <p>Ringe aus Gold 585 ab etwa 350 €, aus Silber 925 ab etwa 110 €. Termin unter <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a>.</p>
+    </div>
+    <form class="r-form" hidden>
+      <div class="r-bild">
+        <svg viewBox="0 0 240 200" class="r-svg gelb gewoelbt" aria-hidden="true">
+          <defs>
+            <linearGradient id="glanz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="s1"/><stop offset=".45" class="s2"/><stop offset=".55" class="s3"/><stop offset="1" class="s1"/></linearGradient>
+          </defs>
+          <ellipse class="schatten" cx="120" cy="164" rx="70" ry="7"/>
+          <ellipse class="band" cx="120" cy="110" rx="70" ry="40" stroke="url(#glanz)"/>
+          <ellipse class="kante" cx="120" cy="110" rx="70" ry="40"/>
+          <g class="stein">
+            <path class="fassung" d="M106 62l14-12 14 12-14 8z"/>
+            <path class="kristall" d="M110 60l10-8 10 8-10 6z"/>
+            <path class="funkel" d="M120 34v8M108 40l4 5M132 40l-4 5"/>
+          </g>
+        </svg>
+        <p class="r-name"></p>
+        <p class="r-gravur" hidden></p>
+      </div>
+      <div class="r-wahl">
+        <fieldset class="chips">
+          <legend>Metall</legend>
+          <label><input type="radio" name="metall" value="gelb" checked><span><i class="m gelb"></i>Gelbgold 585</span></label>
+          <label><input type="radio" name="metall" value="weiss"><span><i class="m weiss"></i>Weißgold 585</span></label>
+          <label><input type="radio" name="metall" value="rose"><span><i class="m rose"></i>Roségold 585</span></label>
+          <label><input type="radio" name="metall" value="silber"><span><i class="m silber"></i>Silber 925</span></label>
+          <label><input type="radio" name="metall" value="platin"><span><i class="m platin"></i>Platin 950</span></label>
+        </fieldset>
+        <fieldset class="chips">
+          <legend>Profil</legend>
+          <label><input type="radio" name="profil" value="gewoelbt" checked><span>Gewölbt</span></label>
+          <label><input type="radio" name="profil" value="flach"><span>Flach</span></label>
+          <label><input type="radio" name="profil" value="kante"><span>Mit Kante</span></label>
+        </fieldset>
+        <div class="breite">
+          <label for="breite">Breite: <output id="b-out" for="breite">4 mm</output></label>
+          <input type="range" id="breite" name="breite" min="2" max="7" step="0.5" value="4">
+        </div>
+        <fieldset class="chips">
+          <legend>Stein</legend>
+          <label><input type="radio" name="stein" value="0|ohne Stein" checked><span>Ohne</span></label>
+          <label><input type="radio" name="stein" value="290|Brillant 0,05 ct"><span>Brillant 0,05 ct</span></label>
+          <label><input type="radio" name="stein" value="590|Brillant 0,10 ct"><span>Brillant 0,10 ct</span></label>
+          <label><input type="radio" name="stein" value="240|Saphir, blau"><span>Saphir</span></label>
+        </fieldset>
+        <div class="gravurfeld">
+          <label for="gravur">Gravur innen (bis 20 Zeichen)</label>
+          <input type="text" id="gravur" name="gravur" maxlength="20" autocomplete="off" aria-describedby="g-info">
+          <p id="g-info" class="klein">Von Hand graviert, 35 €. Leer lassen für keine Gravur.</p>
+        </div>
+      </div>
+      <div class="r-beleg" role="status" aria-live="polite">
+        <p class="r-preis"></p>
+        <p class="r-text"></p>
+      </div>
+      <p class="r-actions"><a class="btn r-mail" href="#ring">Entwurf mitschicken und Termin anfragen</a></p>
+    </form>
+  </section>
+
+  <section id="werkstatt" class="werkstatt" aria-labelledby="werkstatt-h">
+    <h2 id="werkstatt-h">So entsteht Ihr Ring</h2>
+    <ol class="schritte">
+      <li><h3>Gespräch</h3><p>Wir sitzen am Werktisch, probieren Musterringe und messen die Größe. Etwa eine Stunde.</p></li>
+      <li><h3>Entwurf</h3><p>Sie bekommen eine Zeichnung und einen festen Preis. Altgold rechnen wir an.</p></li>
+      <li><h3>Schmieden</h3><p>Gießen, walzen, biegen, löten, polieren. Bei Trauringen dürfen Sie mitarbeiten.</p></li>
+      <li><h3>Abholen</h3><p>Nach etwa vier Wochen, mit Pflegetuch und Zertifikat für den Stein.</p></li>
+    </ol>
+  </section>
+
+  <section id="besuch" class="besuch" aria-labelledby="besuch-h">
+    <h2 id="besuch-h">Besuch in der Werkstatt</h2>
+    <div class="adresse">
+      <p><strong>Morgengold</strong><br>Hüxstraße 00, 23552 Lübeck</p>
+      <p>Di bis Fr 10 bis 18 Uhr<br>Sa 10 bis 14 Uhr<br>Beratung nach Termin</p>
+      <p><a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a><br><a href="mailto:werkstatt@morgengold.example">werkstatt@morgengold.example</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Morgengold · Goldschmiede · Lübeck</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="ring.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

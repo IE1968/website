@@ -1,0 +1,111 @@
+/* Zweisam Hochzeitsplanung – feine Linie, Aquarell, Champagner. Italiana + Raleway, Pinyon Script nur für Paarnamen. Champagner #faf5ee, Tinte #2e2a2b, Terrakotta #8c4a36 (auf Champagner 6,6:1), Puder #ecd5cc, Olive #6f7656 */
+@font-face { font-family: "Italiana"; src: url("../fonts/italiana.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Raleway"; src: url("../fonts/raleway-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Pinyon Script"; src: url("../fonts/pinyon-script.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+:root { --champ: #faf5ee; --champ2: #f2e8dc; --tinte: #2e2a2b; --terra: #8c4a36; --puder: #ecd5cc; --olive: #6f7656; --grau: #5f5654; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--champ); color: var(--tinte); font: 400 1.0625rem/1.7 "Raleway", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--terra); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--terra); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Italiana", Didot, serif; font-weight: 400; margin: 0; line-height: 1.08; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .3rem 1.5rem; padding: 1rem var(--pad); }
+.brand { font: 400 2rem/1 "Italiana", serif; letter-spacing: .12em; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.top ul { list-style: none; display: flex; gap: 0 1.6rem; margin: 0; padding: 0; flex-wrap: wrap; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 500; letter-spacing: .04em; }
+.top li a:hover { color: var(--terra); text-decoration: underline; }
+
+.hero { padding: clamp(1.5rem, 5vw, 4rem) var(--pad) clamp(3rem, 7vw, 6rem); display: grid; gap: 2.5rem; align-items: center; }
+.kicker { margin: 0 0 1.2rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; font-size: .8125rem; color: var(--terra); }
+.hero h1 { font-size: clamp(2.8rem, 7.6vw, 5.6rem); max-width: 12ch; }
+.ranke { display: block; width: min(100%, 20rem); height: auto; margin: 1.4rem 0 0; }
+.ranke path { fill: none; stroke: var(--olive); stroke-width: 1.4; stroke-linecap: round; }
+.lead { font-size: 1.1rem; max-width: 33rem; margin: 1.2rem 0 0; color: var(--grau); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.6rem; background: var(--terra); color: #fff; font-weight: 600; letter-spacing: .04em; text-decoration: none; border: 1px solid var(--terra); }
+.btn:hover { background: #6e3828; }
+.btn.ghost { background: transparent; color: var(--terra); }
+.btn.ghost:hover { background: var(--champ2); }
+
+.tafel { position: relative; margin: 0 auto; width: min(100%, 30rem); padding: 1rem; background: #fff; box-shadow: 0 0 0 1px var(--puder); }
+.tafel::before { content: ""; position: absolute; inset: .45rem; border: 1px solid var(--puder); pointer-events: none; z-index: 2; }
+.tafel img { width: 100%; height: auto; display: block; }
+/* Einstieg einmalig: Ranke zeichnet sich, das Bild wird vom Bleistift zum Aquarell */
+@media (prefers-reduced-motion: no-preference) {
+  .ranke path { stroke-dasharray: 420; stroke-dashoffset: 420; animation: zeichnen 2.2s ease-in-out .3s forwards; }
+  .ranke path:nth-child(2) { animation-delay: 1.4s; animation-duration: 1s; }
+  .ranke path:nth-child(3) { animation-delay: 1.8s; animation-duration: 1s; }
+  .tafel img { animation: aquarell 2.8s ease-out .4s backwards; }
+}
+@keyframes zeichnen { to { stroke-dashoffset: 0; } }
+@keyframes aquarell { from { filter: grayscale(1) contrast(1.4) brightness(1.15); opacity: .5; } 50% { opacity: 1; } to { filter: none; } }
+
+.planer { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #fff; }
+.planer h2, .pakete h2, .ueber h2 { font-size: clamp(2.4rem, 6vw, 4rem); }
+.z-head p { max-width: 40rem; color: var(--grau); margin: .8rem 0 0; }
+.z-static { margin-top: 1.5rem; }
+.z-form:not([hidden]) { display: grid; gap: 2rem; margin-top: 2.5rem; }
+.eingaben { display: grid; gap: 1.2rem; }
+.feld { display: grid; gap: .3rem; font-weight: 600; }
+.feld > label { display: block; }
+input[type=date], input[type=number] { font: inherit; min-height: 50px; padding: .4rem .8rem; border: 1px solid #b9a79c; background: var(--champ); color: var(--tinte); max-width: 18rem; }
+input[type=range] { width: 100%; max-width: 24rem; height: 44px; accent-color: var(--terra); margin: 0; }
+output { color: var(--terra); font-variant-numeric: tabular-nums; }
+.countdown { margin: 0; font: 400 clamp(1.6rem, 4vw, 2.4rem)/1.2 "Italiana", serif; }
+.countdown b { font-family: "Raleway", sans-serif; font-weight: 700; color: var(--terra); font-variant-numeric: tabular-nums; }
+.z-spalten { display: grid; gap: 2rem; }
+.z-spalten h3 { font-size: 1.7rem; margin-bottom: 1rem; }
+.aufgaben { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.aufgaben li { display: grid; grid-template-columns: auto 1fr; gap: .2rem .8rem; align-items: baseline; padding: .7rem .9rem; background: var(--champ); border-left: 4px solid var(--puder); }
+.aufgaben .stand { font-size: .8125rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; min-width: 6.5rem; }
+.aufgaben li.jetzt { border-left-color: var(--terra); }
+.aufgaben li.jetzt .stand { color: var(--terra); }
+.aufgaben li.ueber { border-left-color: #b22d2d; }
+.aufgaben li.ueber .stand { color: #9e2626; }
+.aufgaben li.spaeter .stand { color: var(--grau); }
+.aufgaben li.erledigt { opacity: .9; border-left-color: var(--olive); }
+.aufgaben li.erledigt .stand { color: var(--olive); }
+.balken { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.balken li { display: grid; grid-template-columns: 1fr auto; gap: .2rem 1rem; }
+.balken .wert { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--terra); }
+.balken .bar { grid-column: 1 / -1; height: 10px; background: var(--champ2); border-radius: 5px; overflow: hidden; }
+.balken .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--puder), var(--terra)); border-radius: 5px; }
+@media (prefers-reduced-motion: no-preference) { .balken .bar i { transition: width .6s cubic-bezier(.3,.7,.3,1); } }
+.b-hinweis { margin: 1rem 0 0; color: var(--grau); font-size: .9375rem; }
+.empfehlung { background: var(--puder); padding: 1.5rem; }
+.empfehlung p { margin: 0 0 1rem; }
+.empfehlung p:last-child { margin: 0; }
+.e-text b { color: var(--terra); font-variant-numeric: tabular-nums; }
+.empfehlung .e-text b { color: #6e3828; }
+
+.pakete { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.karten { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.karten li { background: #fff; padding: 1.6rem; border: 1px solid var(--puder); text-align: center; }
+.karten h3 { font-size: 1.8rem; }
+.preis { margin: .4rem 0 .6rem; font-weight: 700; font-size: 1.3rem; color: var(--terra); font-variant-numeric: tabular-nums; }
+.karten p:last-child { margin: 0; color: var(--grau); }
+.hinweis { margin: 1.5rem 0 0; color: var(--grau); }
+
+.ueber { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--champ2); }
+.ueber > p { max-width: 38rem; }
+.stimme { margin: 2rem 0; padding: 0; max-width: 36rem; }
+.stimme p { font: 400 clamp(1.6rem, 4vw, 2.2rem)/1.25 "Italiana", serif; margin: 0; }
+.stimme footer { margin-top: .6rem; color: var(--grau); }
+.namen { font: 400 1.9rem/1 "Pinyon Script", cursive; color: var(--terra); }
+.adresse { display: grid; gap: 1rem; }
+.adresse p { margin: 0; }
+.adresse a { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (min-width: 40em) { .eingaben { grid-template-columns: repeat(3, 1fr); align-items: end; } .adresse { display: flex; flex-wrap: wrap; gap: 1rem 3rem; } }
+@media (min-width: 60em) {
+  .hero { grid-template-columns: 1.1fr .9fr; }
+  .z-spalten { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .karten { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.tafel { position: relative; }
+.tafel .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 3.3s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .tafel .hero-film { display: none; } }
+@media print { .tafel .hero-film { display: none; } }
+.tafel .hero-film { inset: 1rem; width: calc(100% - 2rem); height: calc(100% - 2rem); }

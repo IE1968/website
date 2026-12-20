@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Morgenstund – Frühstückscafé in Freiburg (Demoseite)</title>
+<meta name="description" content="Demoseite Frühstückscafé von Erlebniswerk mit filterbarer Frühstückskarte und Tischreservierung. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#fff2c7">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/nunito-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Morgenstund</a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#karte">Frühstück</a></li>
+      <li><a href="#tisch">Tisch anfragen</a></li>
+      <li><a href="#zeiten">Zeiten</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="sonne" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <h1 id="h1">Frühstück bis 15 Uhr. Auch am Montag.</h1>
+      <p class="lead">Wir machen nur Frühstück, das aber den ganzen Vormittag und länger. Eier vom Hof Kaiser in Merzhausen, Brot aus der Bäckerei um die Ecke, Marmelade selbst gekocht.</p>
+      <p class="actions"><a class="btn" href="#tisch">Tisch anfragen</a> <a class="btn alt" href="#karte">Was gibt’s?</a></p>
+    </div>
+    <figure class="tisch-bild">
+      <img src="img/tisch-1200.webp" srcset="img/tisch-700.webp 700w, img/tisch-1200.webp 1200w" sizes="(min-width: 56em) 44vw, 92vw" width="1200" height="1200" alt="Zeichnung von oben: gedeckter Frühstückstisch mit Spiegeleiern in der Pfanne, Brotkorb, Marmeladengläsern, Obstschale und zwei Kaffeetassen">
+      <video class="hero-film" data-demo-film muted playsinline controls preload="none" poster="img/tisch-film-poster.webp" width="960" height="540" aria-label="Kurzer Film ohne Ton, fünf Sekunden: Frühstückstisch mit kariertem Tuch, Spiegeleier in der Pfanne, Brötchenkorb, Pfannkuchen und dampfender Kaffee">
+        <source src="img/tisch-film.webm" type="video/webm">
+        <source src="img/tisch-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+  </section>
+
+  <section id="karte" class="karte" aria-labelledby="karte-h">
+    <h2 id="karte-h">Frühstückskarte</h2>
+    <div class="filter" hidden>
+      <p class="f-h" id="f-h">Zeigen:</p>
+      <div class="chips" role="group" aria-labelledby="f-h">
+        <button type="button" aria-pressed="true" data-f="">Alles</button>
+        <button type="button" aria-pressed="false" data-f="herzhaft">Herzhaft</button>
+        <button type="button" aria-pressed="false" data-f="suess">Süß</button>
+        <button type="button" aria-pressed="false" data-f="vegan">Vegan</button>
+        <button type="button" aria-pressed="false" data-f="zwei">Für zwei</button>
+      </div>
+      <p class="f-status" role="status" aria-live="polite"></p>
+    </div>
+    <ul class="teller">
+      <li data-f="herzhaft"><h3>Bauernfrühstück</h3><p>Bratkartoffeln, zwei Spiegeleier, Speck, Gewürzgurke, Schwarzbrot</p><p class="pr">13,90 €</p></li>
+      <li data-f="herzhaft vegan"><h3>Shakshuka grün</h3><p>Spinat, Erbsen, Kichererbsen, Tahin, Fladenbrot. Mit Ei oder vegan mit Tofu.</p><p class="pr">12,50 €</p></li>
+      <li data-f="suess"><h3>Buttermilch-Pancakes</h3><p>drei Stück, Ahornsirup, Beeren, gesalzene Butter</p><p class="pr">10,90 €</p></li>
+      <li data-f="suess vegan"><h3>Porridge Schwarzwald</h3><p>Haferflocken mit Hafermilch, Sauerkirschen, Kakaonibs, geröstete Haselnüsse</p><p class="pr">8,50 €</p></li>
+      <li data-f="herzhaft"><h3>Eggs Benedict</h3><p>pochierte Eier, Schinken vom Schwarzwälder Metzger, Hollandaise, Brioche</p><p class="pr">13,50 €</p></li>
+      <li data-f="herzhaft suess zwei"><h3>Morgenstund für zwei</h3><p>Etagere mit Brötchen, Käse, Aufschnitt, Rührei, Joghurt mit Granola, Obst, Marmeladen, zwei Säfte</p><p class="pr">36,00 €</p></li>
+      <li data-f="suess vegan"><h3>Brot mit Marmelade</h3><p>zwei Scheiben Sauerteigbrot, Butter oder Margarine, zwei hausgemachte Marmeladen</p><p class="pr">5,90 €</p></li>
+    </ul>
+    <p class="drinks">Filterkaffee mit Nachschenken 3,60 € · Cappuccino 3,90 € · frisch gepresster Orangensaft 4,80 €</p>
+  </section>
+
+  <section id="tisch" class="reserv" aria-labelledby="tisch-h">
+    <h2 id="tisch-h">Tisch anfragen</h2>
+    <p class="r-intro">Am Wochenende ist es voll. Fragen Sie einen Tisch an, dann steht Ihr Kaffee schon bereit.</p>
+    <p class="r-static">Reservierungen telefonisch unter <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a>, täglich ab 8 Uhr.</p>
+    <form class="r-form" hidden>
+      <div class="r-pers">
+        <span class="r-h" id="pers-h">Personen</span>
+        <div class="stepper" role="group" aria-labelledby="pers-h">
+          <button type="button" class="minus" aria-label="eine Person weniger">−</button>
+          <output class="pers" aria-live="polite">2</output>
+          <button type="button" class="plus" aria-label="eine Person mehr">+</button>
+        </div>
+        <p class="r-gross" hidden>Ab 9 Personen rufen Sie uns bitte an, dann stellen wir Tische zusammen.</p>
+      </div>
+      <fieldset class="r-tag"><legend class="r-h">Tag</legend><div class="r-tage"></div></fieldset>
+      <fieldset class="r-zeit"><legend class="r-h">Uhrzeit</legend><div class="r-zeiten"></div></fieldset>
+      <div class="r-out">
+        <p class="r-text" role="status" aria-live="polite"></p>
+        <p class="r-actions"><a class="btn r-mail" href="mailto:tisch@morgenstund.example">Anfrage per E-Mail</a> <a class="r-tel" href="tel:+490000000000">oder anrufen</a></p>
+        <p class="r-small">Wir bestätigen innerhalb einer Stunde. Erst dann ist der Tisch reserviert, dann für zwei Stunden.</p>
+      </div>
+    </form>
+  </section>
+
+  <section id="zeiten" class="zeiten" aria-labelledby="zeiten-h">
+    <h2 id="zeiten-h">Wann wir für Sie da sind</h2>
+    <p class="gross">Täglich 8 bis 15 Uhr</p>
+    <p>Dienstag Ruhetag · Günterstalstraße 00, 79100 Freiburg · Straßenbahn 2, Haltestelle Lorettostraße</p>
+    <p class="call"><a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Morgenstund Frühstückscafé · Freiburg-Wiehre</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="tisch.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

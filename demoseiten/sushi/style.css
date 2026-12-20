@@ -1,0 +1,88 @@
+/* Sushi Kaito – Reispapier, Tusche, Hinoki-Holz, ein roter Stempel. Zen Old Mincho + Zen Kaku Gothic New. Reis #f4f0e6, Tusche #171717, Zinnober #a8321f (6,4:1), Hinoki #d8c29b, Matcha #4d5c2c */
+@font-face { font-family: "Zen Old Mincho"; src: url("../fonts/zen-old-mincho-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Zen Old Mincho"; src: url("../fonts/zen-old-mincho-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Zen Kaku Gothic New"; src: url("../fonts/zen-kaku-gothic-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Zen Kaku Gothic New"; src: url("../fonts/zen-kaku-gothic-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root { --reis: #f4f0e6; --tusche: #171717; --zin: #a8321f; --hino: #d8c29b; --hino2: #efe4cf; --matcha: #4d5c2c; --muted: #545049; --pad: clamp(1rem, 5vw, 5rem); }
+body { background: var(--reis); color: var(--tusche); font: 400 1.0625rem/1.75 "Zen Kaku Gothic New", system-ui, sans-serif; letter-spacing: .02em; }
+a { color: inherit; text-decoration-color: var(--zin); text-underline-offset: .25em; }
+:focus-visible { outline: 2px solid var(--zin); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Zen Old Mincho", Georgia, serif; font-weight: 700; margin: 0; line-height: 1.2; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 2rem; padding: 1.25rem var(--pad); }
+.brand { display: inline-flex; align-items: center; gap: .75rem; font: 700 1.35rem/1 "Zen Old Mincho", serif; text-decoration: none; letter-spacing: .12em; }
+.hanko { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; background: var(--zin); color: #fff; border-radius: 4px; font-size: 1.25rem; letter-spacing: 0; }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 2rem; margin: 0; padding: 0; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-size: .95rem; letter-spacing: .15em; }
+.top li a:hover { text-decoration: underline; }
+
+.hero { display: grid; gap: 2rem; padding: 0 0 clamp(3rem, 7vw, 6rem); }
+.theke { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; background: var(--hino2); }
+.theke img { width: 100%; height: 100%; object-fit: cover; object-position: 65% 60%; }
+.hero-copy { padding: 0 var(--pad); }
+.hero h1 { font-size: clamp(2rem, 5.4vw, 3.8rem); font-weight: 500; }
+.hero h1 span { display: block; }
+.hero h1 span + span { color: var(--zin); font-weight: 700; }
+.lead { max-width: 32rem; margin: 1.5rem 0 0; color: var(--muted); }
+.actions { margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: .5rem 1.6rem; background: var(--tusche); color: var(--reis); text-decoration: none; letter-spacing: .12em; font-weight: 700; border-radius: 2px; }
+.btn:hover { background: var(--zin); }
+
+.bento { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #fff; }
+.bento h2, .abend h2, .besuch h2 { font-size: clamp(1.8rem, 4.4vw, 3rem); }
+.b-head p, .b-static { color: var(--muted); max-width: 40rem; margin: 1rem 0 0; }
+.b-form[hidden], .b-static[hidden] { display: none; }
+.b-form { display: grid; gap: 2.5rem; margin-top: 2.5rem; align-items: start; }
+.faecher { display: grid; gap: 1.75rem; }
+.faecher fieldset { border: 0; border-top: 1px solid var(--tusche); margin: 0; padding: .8rem 0 0; min-width: 0; }
+.faecher legend { float: left; width: 100%; font: 700 1.2rem "Zen Old Mincho", serif; margin-bottom: .5rem; padding: 0; }
+.faecher label { clear: both; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .75rem; min-height: 48px; padding: .25rem .6rem; border-radius: 3px; cursor: pointer; }
+.faecher label:hover { background: var(--hino2); }
+.faecher label:has(input:checked) { background: var(--hino2); box-shadow: inset 3px 0 0 var(--zin); }
+.faecher input { width: 1.1rem; height: 1.1rem; accent-color: var(--zin); margin: 0; }
+.faecher small { color: var(--muted); font-size: .9rem; margin-left: .3rem; }
+.faecher b { font-variant-numeric: tabular-nums; }
+.box-wrap { display: grid; gap: 1.2rem; }
+.box { display: grid; grid-template-columns: 1.4fr 1fr; grid-template-rows: 1fr 1fr; gap: 8px; padding: 12px; aspect-ratio: 4 / 3; background: var(--tusche); border-radius: 6px; box-shadow: inset 0 0 0 4px #2c2a27, 0 14px 30px -18px rgba(0,0,0,.6); }
+.fach { position: relative; display: grid; place-items: center; text-align: center; padding: .5rem; background: var(--hino); border-radius: 3px; overflow: hidden; font: 700 clamp(.85rem, 1.8vw, 1.05rem)/1.3 "Zen Old Mincho", serif; color: var(--tusche); }
+.fach.f1 { grid-row: span 2; }
+.fach.f4 { border-radius: 50%; margin: 6%; }
+.fach span { position: relative; z-index: 1; }
+.fach::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 30% 30%, #fff8e8, transparent 70%); opacity: 0; }
+.fach.neu::before { animation: fuell .6s ease-out; }
+@keyframes fuell { from { opacity: 1; } to { opacity: 0; } }
+.b-sum { display: flex; justify-content: space-between; align-items: baseline; margin: 0; font-weight: 700; }
+.b-total { font: 700 2rem/1 "Zen Kaku Gothic New", sans-serif; font-variant-numeric: tabular-nums; color: var(--zin); }
+.b-feld { display: grid; gap: .3rem; font-weight: 700; }
+.b-feld select { font: inherit; font-weight: 400; min-height: 48px; padding: .3rem .6rem; border: 1px solid var(--tusche); border-radius: 2px; background: #fff; max-width: 14rem; }
+.b-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin: 0; }
+.b-tel { display: inline-flex; align-items: center; min-height: 44px; }
+@media (min-width: 60em) { .b-form:not([hidden]) { grid-template-columns: 1fr 1fr; } .box-wrap { position: sticky; top: 1.5rem; } }
+
+.abend { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--tusche); color: var(--reis); }
+.ab-grid { display: grid; gap: 2rem; margin-top: 2rem; }
+.ab-grid p { margin: 0; max-width: 34rem; color: #ddd6c8; }
+.om { margin: 0; display: grid; gap: 0; }
+.om div { display: flex; justify-content: space-between; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid #4a4640; }
+.om dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+.abend :focus-visible { outline-color: #fff; }
+
+.besuch { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.besuch p { margin: .6rem 0 0; color: var(--muted); }
+.call a { font: 700 clamp(1.8rem, 5vw, 2.8rem) "Zen Old Mincho", serif; color: var(--zin); display: inline-block; padding: .3rem 0; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem var(--pad); border-top: 1px solid var(--tusche); font-size: .95rem; }
+.foot p { margin: 0; } .foot a { margin-right: 1.5rem; }
+
+@media (min-width: 56em) {
+  .hero { grid-template-columns: 1fr 1fr; align-items: center; padding-top: 1rem; }
+  .theke { aspect-ratio: 1; }
+  .hero-copy { padding: 0 var(--pad) 0 0; }
+  .ab-grid { grid-template-columns: 1.2fr 1fr; }
+}
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.theke { position: relative; }
+.theke .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 0.6s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .theke .hero-film { display: none; } }
+@media print { .theke .hero-film { display: none; } }

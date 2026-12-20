@@ -1,0 +1,124 @@
+/* Tischlerei Brandt – Werkstatt. Bricolage Grotesque. Tannengrün #1f3b2d (auf Holz 9,3:1), Holz #ecdfc8, Bleistiftrot #a32a1c (auf Holz 5,5:1) */
+@font-face { font-family: "Bricolage Grotesque"; src: url("../fonts/bricolage-grotesque.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+:root { --green: #1f3b2d; --wood: #ecdfc8; --ink: #1b1a17; --red: #a32a1c; --grey: #57503f; }
+body { color: var(--ink); font: 400 1.0625rem/1.6 "Bricolage Grotesque", system-ui, sans-serif;
+  background-color: var(--wood);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='120'%3E%3Cpath d='M0 20 Q150 5 300 22 T600 18 M0 50 Q160 38 300 55 T600 46 M0 85 Q140 70 300 90 T600 80 M0 110 Q170 100 300 112 T600 106' fill='none' stroke='%23d9c6a3' stroke-width='1.2'/%3E%3C/svg%3E"); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+h1, h2, h3 { margin: 0; line-height: 1.05; letter-spacing: -.02em; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 2rem; padding: 1rem clamp(1rem, 5vw, 3.5rem); background: var(--green); color: #fff; }
+.brand { text-decoration: none; font-size: .875rem; display: flex; align-items: baseline; gap: .6rem; }
+.brand strong { font-size: 1.7rem; font-weight: 800; letter-spacing: -.03em; }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0; padding: 0; }
+.top a:not(.brand) { display: inline-block; padding: .55rem 0; text-underline-offset: .3em; }
+.top a.tel { margin-left: auto; font-weight: 700; background: var(--wood); color: var(--green); padding: .55rem .9rem; border-radius: 3px; text-decoration: none; }
+.top :focus-visible { outline-color: #fff; }
+
+.hero { padding: clamp(2.5rem, 7vw, 5.5rem) clamp(1rem, 5vw, 3.5rem) 3rem; }
+.hero h1 { font-size: clamp(2.6rem, 8vw, 6.4rem); font-weight: 800; max-width: 14ch; color: var(--green); }
+.lead { font-size: clamp(1.15rem, 2vw, 1.35rem); max-width: 38ch; margin: 1.75rem 0 0; }
+.facts { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: .75rem; }
+.plan { position: relative; margin: 0; aspect-ratio: 4 / 3; border-radius: 2px; overflow: hidden; box-shadow: 0 0 0 1px #d9c6a3, 6px 6px 0 rgba(31,59,45,.12); }
+.plan img, .plan svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.plan .werkbank-film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0; animation: filmein 1.2s ease 4.7s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .plan .werkbank-film { display: none; } }
+@media print { .plan .werkbank-film { display: none; } }
+.plan .mass path { fill: none; stroke: var(--red); stroke-width: 5; stroke-linecap: round; }
+.plan .mass text { fill: var(--red); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: 70px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.facts li { border-top: 2px solid var(--green); padding-top: .4rem; }
+.facts strong { display: block; font-size: 2rem; font-weight: 800; color: var(--green); line-height: 1.1; }
+
+.book, .wood { padding: clamp(3rem, 7vw, 5rem) clamp(1rem, 5vw, 3.5rem); }
+.book { background: #fbf6ec; }
+.book h2, .wood h2, .visit h2 { font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 800; color: var(--green); }
+.sub { color: var(--grey); max-width: 46ch; }
+.entries { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; gap: 3rem; }
+.entries li { display: grid; gap: 1.25rem; }
+.entries li > * { min-width: 0; }
+.entries .ph { width: 100%; height: auto; }
+.ph { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px; background: #e2d0b0; box-shadow: 6px 6px 0 rgba(31,59,45,.12); }
+.meta { color: var(--grey); font-size: .875rem; margin: 0 0 .3rem; }
+.entries h3 { font-size: 1.6rem; font-weight: 700; margin-bottom: .5rem; }
+.spec { display: inline-block; border: 1.5px solid var(--red); color: var(--red); padding: .2rem .6rem; font-weight: 600; font-size: .9375rem; font-variant-numeric: tabular-nums; }
+
+.swatches { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.swatches li { display: grid; grid-template-columns: 4.5rem 1fr; gap: .2rem 1rem; align-items: center; }
+.swatches strong { font-size: 1.25rem; grid-column: 2; }
+.sw { grid-row: span 2; width: 4.5rem; height: 4.5rem; border-radius: 50%; box-shadow: inset 0 0 0 2px rgba(0,0,0,.15); transition: transform .4s; }
+.swatches li:hover .sw { transform: rotate(25deg); }
+.eiche { background: repeating-radial-gradient(circle at 30% 120%, #c49a5a 0 3px, #b78a4a 3px 7px, #cfa86b 7px 9px); }
+.nuss { background: repeating-radial-gradient(circle at 70% 130%, #5a3b25 0 3px, #4a2f1c 3px 8px, #6a4630 8px 10px); }
+.esche { background: repeating-radial-gradient(circle at 20% 140%, #e6d3ad 0 3px, #d9c194 3px 7px, #efe0c2 7px 9px); }
+.kirsch { background: repeating-radial-gradient(circle at 60% 125%, #a5603a 0 3px, #96512d 3px 7px, #b36d45 7px 9px); }
+
+.visit { display: grid; gap: 2rem; padding: clamp(3rem, 7vw, 5rem) clamp(1rem, 5vw, 3.5rem); background: var(--green); color: #fff; }
+.visit h2 { color: #fff; }
+.addr { font-size: 1.35rem; font-weight: 600; }
+.btn { display: inline-block; background: var(--wood); color: var(--green); font-weight: 700; padding: .8rem 1.2rem; border-radius: 3px; text-decoration: none; box-shadow: 4px 4px 0 #0f2219; transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #0f2219; }
+.visit :focus-visible { outline-color: #fff; }
+.hours { margin: 0; align-self: end; }
+.hours div { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid rgba(255,255,255,.35); padding: .7rem 0; }
+.hours dd { margin: 0; font-weight: 600; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem clamp(1rem, 5vw, 3.5rem); font-size: .875rem; background: var(--ink); color: #e8e1d3; }
+.foot p { margin: 0; } .foot a { margin-left: 1rem; display: inline-block; padding: .4rem 0; } .foot :focus-visible { outline-color: #fff; }
+
+@media (min-width: 48em) {
+  .entries li { grid-template-columns: 1fr 1.3fr; align-items: center; gap: 2.5rem; }
+  .entries li:nth-child(even) { grid-template-columns: 1.3fr 1fr; }
+  .entries li:nth-child(even) .ph { order: 2; }
+  .swatches { grid-template-columns: 1fr 1fr; }
+  .visit { grid-template-columns: 1.3fr 1fr; }
+}
+.facts strong { font-variant-numeric: tabular-nums; }
+@media (max-width: 49.99em) {
+  .hero { display: flex; flex-direction: column; }
+  .hero-copy { display: contents; }
+  .plan { order: 1; margin-top: 2rem; }
+  .hero .lead { order: 2; }
+  .hero .facts { order: 3; }
+}
+@media (min-width: 50em) {
+  .hero { display: grid; grid-template-columns: 1fr 1.15fr; column-gap: clamp(2rem, 4vw, 4rem); align-items: center; }
+  .hero h1 { font-size: clamp(2.6rem, 5.4vw, 5.6rem); }
+  .facts { grid-template-columns: repeat(3, auto); gap: 1.25rem; }
+}
+/* Einstieg: erst wird gemessen, dann sitzt Tür für Tür (einmalig, ca. 4 s) */
+.plan .mass path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: messen 1s cubic-bezier(.3,.7,.2,1) forwards; }
+.plan .mass path + path { animation-delay: .5s; }
+.plan .mass path:first-child { animation-delay: .25s; }
+.plan .mass text { opacity: 0; animation: zeigen .4s 1.35s forwards; }
+.plan .t { transform-box: fill-box; transform-origin: 0 50%; transform: scaleX(0); animation: einsetzen .55s cubic-bezier(.45,.05,.3,1) forwards; }
+.plan .t1 { animation-delay: 1.7s; } .plan .t2 { animation-delay: 2.15s; } .plan .t3 { animation-delay: 2.6s; } .plan .t4 { animation-delay: 3.05s; } .plan .t5 { animation-delay: 3.5s; }
+@keyframes messen { to { stroke-dashoffset: 0; } }
+@keyframes zeigen { to { opacity: 1; } }
+@keyframes einsetzen { to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .plan .mass path { stroke-dashoffset: 0; } .plan .mass text { opacity: 1; } .plan .t { transform: none; }
+}
+
+/* Wunschwoche: freie Wochen (Inhalt über pflege/, Anfrage unter anfrage/) */
+.wochen { --w-akzent: var(--green); padding: clamp(3rem, 7vw, 5rem) clamp(1rem, 5vw, 4rem); background: #fff; color: #1b1b1b; border-top: 1px solid #d6d6d6; }
+.wochen h2 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; margin: 0 0 1rem; }
+.wochen .w-lead { max-width: 40rem; margin: 0; font-size: 1.1rem; }
+.wochen .kw-liste { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.75rem, 1fr)); gap: .6rem; }
+.wochen .kw { display: grid; gap: .1rem; padding: .7rem .85rem; border: 2px solid #c4c4c4; border-radius: 10px; background: #fff; }
+.wochen .kw-nr { font-weight: 700; font-size: 1.1rem; }
+.wochen .kw-dat { font-size: .95rem; color: #555; font-variant-numeric: tabular-nums; }
+.wochen .kw-stand { font-size: .9rem; font-weight: 700; }
+.wochen .kw-stand::before { content: ""; display: inline-block; width: .7rem; height: .7rem; margin-right: .35rem; border-radius: 50%; vertical-align: -.05em; }
+.wochen .kw-frei { border-color: #2f7a45; }
+.wochen .kw-frei .kw-stand::before { background: #2f7a45; }
+.wochen .kw-wenig { border-color: #c27c0e; }
+.wochen .kw-wenig .kw-stand::before { background: #c27c0e; }
+.wochen .kw-voll { border-style: dashed; color: #555; background: #f4f4f4; }
+.wochen .kw-voll .kw-nr { text-decoration: line-through; }
+.wochen .kw-voll .kw-stand::before { border: 2px solid currentColor; }
+.wochen .kw-info { max-width: 42rem; margin: 1rem 0 0; font-size: .95rem; color: #555; }
+.wochen .kw-los { margin: 1.5rem 0 0; }
+.wochen .kw-knopf { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--w-akzent); color: #fff; font-weight: 700; text-decoration: none; border-radius: 999px; }
+.wochen .kw-knopf:hover { filter: brightness(.85); }
+.wochen .kw-knopf:focus-visible { outline: 3px solid #1b1b1b; outline-offset: 3px; }

@@ -1,0 +1,121 @@
+/* Rittersporn – Aquarell, Bogen, Papier. Cormorant + Outfit. Blütenweiß #fbf3ee, Tinte #2b2330, Rittersporn #34449a (auf Weiß 8,5:1), Pfirsich #f3c9ae, Altrosa #d99aa0, Salbei #8fa98d */
+@font-face { font-family: "Cormorant"; src: url("../fonts/cormorant-var.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Cormorant"; src: url("../fonts/cormorant-var-italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Outfit"; src: url("../fonts/outfit-var.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --grund: #fbf3ee; --grund2: #f4e6dc; --tinte: #2b2330; --blau: #34449a; --pfirsich: #f3c9ae; --rosa: #d99aa0; --salbei: #8fa98d; --grau: #5e5560; --pad: clamp(1rem, 5vw, 4.5rem); }
+body { background: var(--grund); color: var(--tinte); font: 400 1.0625rem/1.65 "Outfit", system-ui, sans-serif; }
+a { color: inherit; text-decoration-color: var(--blau); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--blau); outline-offset: 3px; }
+h1, h2, h3 { font-family: "Cormorant", Garamond, serif; font-weight: 500; margin: 0; line-height: 1.02; }
+em { font-style: italic; color: var(--blau); }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .3rem 1.5rem; padding: .9rem var(--pad); }
+.brand { font: italic 600 2.1rem/1 "Cormorant", serif; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; color: var(--blau); }
+.top ul { list-style: none; display: flex; gap: 0 1.6rem; margin: 0; padding: 0; flex-wrap: wrap; }
+.top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 500; }
+.top li a:hover { color: var(--blau); text-decoration: underline; }
+
+.hero { padding: clamp(1.5rem, 5vw, 4rem) var(--pad) clamp(3rem, 7vw, 6rem); display: grid; gap: 2.5rem; align-items: center; }
+.kicker { margin: 0 0 1rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; font-size: .8125rem; color: var(--grau); }
+.hero h1 { font-size: clamp(2.8rem, 8vw, 5.8rem); max-width: 12ch; }
+.lead { font-size: 1.15rem; max-width: 32rem; margin: 1.5rem 0 0; color: var(--grau); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--blau); color: #fff; font-weight: 500; text-decoration: none; border: 2px solid var(--blau); border-radius: 999px; }
+.btn:hover { background: #26337a; border-color: #26337a; }
+.btn.ghost { background: transparent; color: var(--blau); }
+.btn.ghost:hover { background: var(--grund2); }
+
+.bogen { position: relative; margin: 0 auto; width: min(100%, 32rem); aspect-ratio: 1; border-radius: 50% 50% 0 0; overflow: hidden; background: var(--grund2); }
+.bogen img { width: 100%; height: 100%; object-fit: cover; }
+/* Einstieg einmalig: Strauß „erblüht“ aus der Mitte, drei Blütenblätter schweben ein */
+@media (prefers-reduced-motion: no-preference) {
+  .bogen img { animation: erbluehen 2.2s cubic-bezier(.3,.7,.2,1) .2s backwards; }
+  .bogen::before, .bogen::after { content: ""; position: absolute; width: 1.1rem; height: 1.6rem; border-radius: 50% 0 50% 50%; background: var(--rosa); top: -2rem; z-index: 3; opacity: 0; animation: blatt 3s ease-in 1.6s forwards; pointer-events: none; }
+  .bogen::before { left: 24%; }
+  .bogen::after { left: 70%; background: var(--pfirsich); animation-delay: 2s; }
+  .hero h1 em { display: inline-block; animation: wachsen 1.4s cubic-bezier(.3,1.4,.5,1) .6s backwards; transform-origin: 50% 100%; }
+}
+@keyframes erbluehen { from { clip-path: circle(0 at 50% 62%); } to { clip-path: circle(75% at 50% 62%); } }
+@keyframes blatt { 0% { opacity: 0; transform: translateY(0) rotate(0); } 15% { opacity: 1; } 100% { opacity: 0; transform: translateY(26rem) rotate(200deg); } }
+@keyframes wachsen { from { transform: scaleY(.2); } }
+
+.strauss { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: #fff; }
+.strauss h2, .saison h2, .laden h2 { font-size: clamp(2.4rem, 6vw, 4rem); }
+.k-head p { max-width: 38rem; color: var(--grau); margin: .8rem 0 0; }
+.k-static { margin-top: 1.5rem; }
+.k-form:not([hidden]) { display: grid; gap: 2.5rem; margin-top: 2.5rem; }
+.k-schritte { display: grid; gap: 2rem; }
+fieldset { border: 0; margin: 0; padding: 0; }
+legend, .karte > label { font: 600 1.6rem/1.1 "Cormorant", serif; margin-bottom: .8rem; display: flex; align-items: center; gap: .6rem; }
+.nr { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--pfirsich); font: 600 1rem/1 "Outfit", sans-serif; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chips legend { width: 100%; }
+.chips label { position: relative; cursor: pointer; }
+.chips input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.chips label > span { display: inline-flex; align-items: center; gap: .5rem; min-height: 48px; padding: .3rem 1.2rem; border: 1.5px solid #cdbfc6; border-radius: 999px; background: var(--grund); }
+.chips small { font-size: .875rem; color: var(--grau); font-variant-numeric: tabular-nums; }
+.chips input:checked + span { background: var(--blau); color: #fff; border-color: var(--blau); }
+.chips input:checked + span small { color: #e3e6f7; }
+.chips input:focus-visible + span { outline: 3px solid var(--blau); outline-offset: 3px; }
+.tupfen { width: 1.3rem; height: 1.3rem; border-radius: 50%; border: 1px solid rgba(0,0,0,.15); }
+.farben label:nth-of-type(1) .tupfen { background: conic-gradient(#f3c9ae 0 33%, #e8b4bc 0 66%, #f6e6c8 0); }
+.farben label:nth-of-type(2) .tupfen { background: conic-gradient(#d9442e 0 33%, #f0a12b 0 66%, #b8235a 0); }
+.farben label:nth-of-type(3) .tupfen { background: conic-gradient(#ffffff 0 50%, #8fa98d 0); }
+.farben label:nth-of-type(4) .tupfen { background: conic-gradient(#34449a 0 33%, #8b7fd1 0 66%, #c3c9f0 0); }
+.karte { display: grid; gap: .3rem; }
+textarea { font: inherit; padding: .7rem .9rem; border: 1.5px solid #cdbfc6; border-radius: 12px; background: var(--grund); color: var(--tinte); resize: vertical; min-height: 5rem; }
+.rest { margin: 0; color: var(--grau); font-size: .875rem; }
+
+.k-vorschau { background: var(--grund); border-radius: 24px; padding: 1.5rem; display: grid; gap: 1rem; }
+.bund { width: min(100%, 17rem); height: auto; margin: 0 auto; display: block; }
+.bund .stiele path { fill: none; stroke: #6f8a5f; stroke-width: 3; stroke-linecap: round; }
+.bund .laub path { fill: var(--laub); }
+.bund .papier { fill: #efe3d3; stroke: #c9b49b; stroke-width: 1.5; }
+.bund .band { fill: none; stroke: var(--band, #34449a); stroke-width: 4; stroke-linecap: round; }
+.bund .f1 { fill: var(--f1); } .bund .f2 { fill: var(--f2); } .bund .f3 { fill: var(--f3); }
+.bund .kerne circle { fill: var(--kern); }
+.bund .m, .bund .l { display: none; }
+.bund.M .m, .bund.L .m, .bund.L .l { display: inline; }
+.bund.S .laub .m { display: none; }
+.bund.pastell { --f1: #f3c9ae; --f2: #e8b4bc; --f3: #f6e6c8; --kern: #c48a5a; --laub: #a9bfa3; --band: #d99aa0; }
+.bund.kraeftig { --f1: #d9442e; --f2: #f0a12b; --f3: #b8235a; --kern: #4a2a1a; --laub: #6f8a5f; --band: #d9442e; }
+.bund.weiss { --f1: #ffffff; --f2: #f4f1e6; --f3: #e6eedf; --kern: #c9b24a; --laub: #8fa98d; --band: #8fa98d; }
+.bund.blau { --f1: #34449a; --f2: #8b7fd1; --f3: #c3c9f0; --kern: #f3e2a0; --laub: #8fa98d; --band: #34449a; }
+.bund .bl circle { stroke: rgba(43,35,48,.18); stroke-width: 1; }
+@media (prefers-reduced-motion: no-preference) { .bund .bl circle, .bund .kerne circle { transition: fill .4s; } }
+.k-beleg { text-align: center; }
+.k-titel { margin: 0; font: 600 1.5rem/1.2 "Cormorant", serif; }
+.k-preis { margin: .3rem 0 0; font-size: 1.9rem; font-weight: 600; color: var(--blau); font-variant-numeric: tabular-nums; }
+.k-hinweis { margin: .4rem 0 0; color: var(--grau); font-size: .9375rem; }
+.k-actions { margin: 0; text-align: center; }
+
+.saison { padding: clamp(3rem, 7vw, 6rem) var(--pad); }
+.monate { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.monate li { background: #fff; border-radius: 20px 20px 4px 4px; padding: 1.2rem 1.4rem; border-top: 6px solid var(--salbei); }
+.monate li:nth-child(2) { border-top-color: var(--pfirsich); }
+.monate li:nth-child(3) { border-top-color: var(--blau); }
+.monate li:nth-child(4) { border-top-color: var(--rosa); }
+.monate h3 { font-size: 1.7rem; }
+.monate p { margin: .4rem 0 0; color: var(--grau); }
+
+.laden { padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--grund2); }
+.laden > p { max-width: 38rem; }
+.adresse { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.adresse p { margin: 0; }
+.adresse a { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (min-width: 40em) { .monate { grid-template-columns: 1fr 1fr; } .adresse { display: flex; flex-wrap: wrap; gap: 1rem 3rem; } }
+@media (min-width: 60em) {
+  .hero { grid-template-columns: 1.1fr .9fr; }
+  .k-form:not([hidden]) { grid-template-columns: 1.2fr .8fr; align-items: start; }
+  .k-vorschau { position: sticky; top: 1.5rem; }
+  .monate { grid-template-columns: repeat(4, 1fr); }
+}
+.bogen img { transform: scale(1.1); }
+
+/* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
+.bogen { position: relative; }
+.bogen .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 2.6s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .bogen .hero-film { display: none; } }
+@media print { .bogen .hero-film { display: none; } }

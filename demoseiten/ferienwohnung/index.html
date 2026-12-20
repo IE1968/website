@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, follow">
+<title>Haus Strandhafer – Ferienwohnung auf Föhr (Demoseite)</title>
+<meta name="description" content="Demoseite Ferienwohnung von Erlebniswerk mit Belegungskalender und Preisberechnung. Der Betrieb ist fiktiv.">
+<meta name="theme-color" content="#f4ede0">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/newsreader-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/karla-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../demo.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<header class="top">
+  <a class="brand" href="index.html">Haus Strandhafer</a>
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#kalender">Frei?</a></li>
+      <li><a href="#wohnung">Die Wohnung</a></li>
+      <li><a href="#anreise">Anreise</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <figure class="duene">
+      <img src="img/duene-1200.webp" srcset="img/duene-700.webp 700w, img/duene-1200.webp 1200w" sizes="100vw" width="1600" height="800" alt="Zeichnung: reetgedecktes Friesenhaus hinter einer Düne mit Strandhafer, dahinter das Wattenmeer bei Abendlicht">
+      <video class="hero-film" data-demo-film muted loop playsinline controls preload="none" poster="img/duene-film-poster.webp" width="960" height="540" aria-label="Kurzer Film ohne Ton: Friesenhaus hinter der Düne, Strandhafer im Wind, Möwen über dem Watt im Abendrot">
+        <source src="img/duene-film.webm" type="video/webm">
+        <source src="img/duene-film.mp4" type="video/mp4">
+      </video>
+    </figure>
+    <div class="hero-copy">
+      <h1 id="h1">Zwei Zimmer, Meerblick, 300 Meter bis zum Strand.</h1>
+      <p class="lead">Ferienwohnung für zwei bis vier Personen im ersten Stock eines alten Friesenhauses in Wyk. Gastgeberin Inke Petersen wohnt unten und hat immer einen Tipp für den Wattwanderer.</p>
+      <p class="actions"><a class="btn" href="#kalender">Freie Tage ansehen</a></p>
+    </div>
+  </section>
+
+  <section id="kalender" class="kal" aria-labelledby="kal-h">
+    <h2 id="kal-h">Wann ist frei?</h2>
+    <p class="intro">Tippen Sie auf Ihren Anreisetag, dann auf den Abreisetag. Mindestens drei Nächte, Anreise ab 15 Uhr.</p>
+    <div class="k-static">
+      <table class="saison">
+        <caption>Preise pro Nacht für die ganze Wohnung</caption>
+        <tbody>
+          <tr><th scope="row">November bis März</th><td>95 €</td></tr>
+          <tr><th scope="row">April, Mai, Oktober</th><td>115 €</td></tr>
+          <tr><th scope="row">Juni bis September</th><td>135 €</td></tr>
+          <tr><th scope="row">Weihnachten und Silvester</th><td>145 €</td></tr>
+          <tr><th scope="row">Endreinigung, einmalig</th><td>70 €</td></tr>
+        </tbody>
+      </table>
+      <p class="anfrage-static">Fragen Sie Ihren Zeitraum gern an: <a href="mailto:urlaub@haus-strandhafer.example">urlaub@haus-strandhafer.example</a> oder <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a>.</p>
+    </div>
+    <div class="k-app" hidden>
+      <div class="k-nav">
+        <button type="button" class="k-prev" aria-label="Früherer Monat">←</button>
+        <p class="k-monate" aria-live="polite"></p>
+        <button type="button" class="k-next" aria-label="Späterer Monat">→</button>
+      </div>
+      <div class="k-grid"></div>
+      <ul class="k-legende">
+        <li><span class="sw frei" aria-hidden="true"></span>frei</li>
+        <li><span class="sw belegt" aria-hidden="true"></span>belegt</li>
+        <li><span class="sw wahl" aria-hidden="true"></span>Ihre Auswahl</li>
+      </ul>
+      <div class="k-out">
+        <p class="k-text" role="status" aria-live="polite">Wählen Sie Ihren Anreisetag.</p>
+        <p class="k-preis"></p>
+        <p class="k-actions"><a class="btn k-mail" href="mailto:urlaub@haus-strandhafer.example" aria-disabled="true">Unverbindlich anfragen</a> <button type="button" class="k-reset">Auswahl löschen</button></p>
+        <p class="k-small">Belegung zeigt Beispieldaten. Kurabgabe zahlen Sie vor Ort an die Gemeinde.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="wohnung" class="whg" aria-labelledby="whg-h">
+    <h2 id="whg-h">Die Wohnung</h2>
+    <dl class="fakten">
+      <div><dt>Größe</dt><dd>58 m², erster Stock</dd></div>
+      <div><dt>Schlafen</dt><dd>Doppelbett 180 cm, Schlafsofa 140 cm</dd></div>
+      <div><dt>Küche</dt><dd>Spülmaschine, Backofen, Filterkaffee und Teekanne</dd></div>
+      <div><dt>Draußen</dt><dd>Balkon nach Westen, Strandkorb im Garten</dd></div>
+      <div><dt>Hund</dt><dd>gern, 10 € pro Nacht</dd></div>
+      <div><dt>Internet</dt><dd>WLAN, 100 Mbit</dd></div>
+    </dl>
+  </section>
+
+  <section id="anreise" class="anreise" aria-labelledby="anreise-h">
+    <h2 id="anreise-h">Anreise</h2>
+    <p>Fähre ab Dagebüll Mole, 50 Minuten bis Wyk. Vom Hafen sind es zwölf Minuten zu Fuß, wir holen Sie mit dem Bollerwagen ab. Das Auto können Sie in Dagebüll lassen.</p>
+    <p class="adr">Haus Strandhafer · Sandwall 00 · 25938 Wyk auf Föhr</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Haus Strandhafer · Wyk auf Föhr</p>
+  <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
+</footer>
+<script src="kalender.js"></script>
+<script src="../demo-film.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+/* SV Grün-Weiß – Vereinsheim-Energie. Barlow Condensed + Barlow. Vereinsgrün #0a5c33 (Weiß darauf 8,1:1), Kreidegrün #e8f3ec */
+@font-face { font-family: "Barlow Condensed"; src: url("../fonts/barlow-condensed-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("../fonts/barlow-condensed-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/barlow-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/barlow-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+:root { --green: #0a5c33; --dark: #06341d; --chalk: #e8f3ec; --ink: #111; }
+body { background: #fff; color: var(--ink); font: 400 1.0625rem/1.6 "Barlow", system-ui, sans-serif; }
+a { color: var(--green); font-weight: 600; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+h1, h2 { font-family: "Barlow Condensed", sans-serif; font-weight: 800; text-transform: uppercase; margin: 0; line-height: .95; letter-spacing: -.01em; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: .9rem clamp(1rem, 5vw, 3rem); background: var(--green); color: #fff;
+  background-image: repeating-linear-gradient(90deg, transparent 0 60px, rgba(255,255,255,.06) 60px 120px); }
+.brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; color: #fff; font: 800 1.3rem/1.05 "Barlow Condensed", sans-serif; text-transform: uppercase; }
+.brand small { font: 400 .8125rem/1 "Barlow", sans-serif; text-transform: none; }
+.crest { display: grid; place-items: center; width: 3rem; height: 3.4rem; background: #fff; color: var(--green); clip-path: polygon(0 0, 100% 0, 100% 70%, 50% 100%, 0 70%); font-size: 1.2rem; padding-bottom: .4rem; }
+.top ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 0; padding: 0; }
+.top nav a { color: #fff; text-decoration: none; display: inline-block; padding: .55rem 0; font: 600 1.15rem/1 "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .03em; border-bottom: 3px solid transparent; }
+.top nav a:hover { border-color: #fff; }
+.top :focus-visible { outline-color: #fff; }
+
+.hero { padding: clamp(2.5rem, 7vw, 5rem) clamp(1rem, 5vw, 3rem); background: repeating-linear-gradient(-45deg, var(--chalk) 0 22px, #fff 22px 44px); }
+.hero h1 { font-size: clamp(2.6rem, 7.5vw, 5.8rem); max-width: 18ch; color: var(--green); }
+.hero p { font-size: 1.2rem; max-width: 46ch; background: #fff; }
+.btn { display: inline-block; background: var(--green); color: #fff; text-decoration: none; font: 800 1.3rem/1 "Barlow Condensed", sans-serif; text-transform: uppercase; padding: 1rem 1.4rem; transform: skewX(-8deg); transition: background-color .2s, transform .2s; }
+.btn:hover { background: var(--dark); transform: skewX(-8deg) translateX(4px); }
+
+.board { background: var(--ink); color: #fff; padding: clamp(2.5rem, 6vw, 4rem) clamp(1rem, 5vw, 3rem); }
+.board h2, .training h2, .join h2 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin-bottom: 1.5rem; }
+.games { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.games li { background: #1c1c1c; border-top: 4px solid #3fd17f; padding: 1rem 1.25rem; }
+.games p { margin: 0; }
+.when { font: 600 1rem/1.4 "Barlow Condensed", sans-serif; letter-spacing: .08em; color: #8fe3b2; text-transform: uppercase; }
+.match { font: 800 clamp(1.4rem, 3vw, 2rem)/1.1 "Barlow Condensed", sans-serif; text-transform: uppercase; margin: .35rem 0 !important; display: flex; flex-wrap: wrap; gap: .2rem .6rem; align-items: center; }
+.match b { color: #3fd17f; }
+.where { color: #c4c4c4; font-size: .9375rem; }
+
+.training { padding: clamp(2.5rem, 6vw, 4rem) clamp(1rem, 5vw, 3rem); }
+.training h2, .join h2 { color: var(--green); }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 34rem; }
+thead th { font: 600 .9375rem/1.2 "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .06em; text-align: left; background: var(--green); color: #fff; padding: .7rem .8rem; }
+tbody th, td { text-align: left; padding: .7rem .8rem; border-bottom: 1px solid #d6e5dc; }
+tbody tr:nth-child(odd) { background: var(--chalk); }
+tbody tr:hover { background: #cfe8d9; }
+tbody th { font-weight: 600; }
+
+.join { padding: clamp(2.5rem, 6vw, 4rem) clamp(1rem, 5vw, 3rem); background: var(--chalk); }
+.join-grid { display: grid; gap: 2rem 4rem; }
+.fees { margin: 0; display: grid; gap: .75rem; }
+.fees div { display: flex; justify-content: space-between; align-items: baseline; background: #fff; padding: 1rem 1.25rem; border-left: 6px solid var(--green); }
+.fees dd { margin: 0; font: 800 2rem/1 "Barlow Condensed", sans-serif; color: var(--green); }
+.fees small { font: 400 .875rem/1 "Barlow", sans-serif; color: #444; margin-left: .3rem; }
+.help { background: #fff; padding: 1rem; border: 2px dashed var(--green); }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: 1.25rem clamp(1rem, 5vw, 3rem); background: var(--dark); color: #fff; font-size: .875rem; }
+.foot p { margin: 0; } .foot a { color: #fff; margin-left: 1rem; display: inline-block; padding: .4rem 0; } .foot :focus-visible { outline-color: #fff; }
+@media (min-width: 52em) { .games { grid-template-columns: repeat(3, 1fr); } .join-grid { grid-template-columns: 1fr 1.2fr; } }
+@media (prefers-reduced-motion: no-preference) {
+  .games li { animation: flip .5s cubic-bezier(.3,1.3,.5,1) both; transform-origin: top; }
+  .games li:nth-child(2) { animation-delay: .1s; } .games li:nth-child(3) { animation-delay: .2s; }
+  @keyframes flip { from { transform: rotateX(-70deg); opacity: 0; } }
+}
+/* Handy: jede Trainingsgruppe als kompakter Block statt gequetschter Tabelle */
+@media (max-width: 40em) {
+  table { min-width: 0; }
+  table, tbody, tr, th, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  tr { display: grid; grid-template-columns: auto 1fr; gap: .15rem .6rem; padding: .8rem .2rem; border-bottom: 1px solid #d6e5dc; }
+  tbody th, td { padding: 0; border: 0; }
+  tbody td:nth-of-type(1) { align-self: baseline; }
+  tbody td:nth-of-type(2) { grid-column: 1 / -1; font-weight: 600; }
+  tbody td:nth-of-type(3) { grid-column: 1 / -1; color: #3d5a48; }
+}
+
+/* Einstieg: Rasen wird Bahn für Bahn gemäht, hin und zurück (einmalig, ca. 3,8 s) */
+.platz { position: relative; width: calc(100% - 1rem); margin: 2rem 0 0; aspect-ratio: 16 / 9; background: #f3f4ee; border: .5rem solid #fff; box-shadow: 0 .4rem 1.5rem rgba(6,52,29,.15); box-sizing: content-box; }
+.platz img, .platz svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.platz .platz-film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0; animation: filmein 1.2s ease 4.6s forwards; }
+@keyframes filmein { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .platz .platz-film { display: none; } }
+@media print { .platz .platz-film { display: none; } }
+.platz .b { transform-box: fill-box; transform-origin: 0 50%; transform: scaleX(0); animation: maehen .55s cubic-bezier(.4,.1,.4,1) forwards; }
+.platz .b:nth-child(even) { transform-origin: 100% 50%; }
+.platz .b1 { animation-delay: .5s; } .platz .b2 { animation-delay: .82s; } .platz .b3 { animation-delay: 1.14s; } .platz .b4 { animation-delay: 1.46s; } .platz .b5 { animation-delay: 1.78s; }
+.platz .b6 { animation-delay: 2.1s; } .platz .b7 { animation-delay: 2.42s; } .platz .b8 { animation-delay: 2.74s; } .platz .b9 { animation-delay: 3.06s; } .platz .b10 { animation-delay: 3.38s; }
+@keyframes maehen { to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .platz .b { transform: none; } }
+@media (min-width: 56em) {
+  .hero { display: grid; grid-template-columns: 1fr 1.15fr; column-gap: clamp(2rem, 4vw, 3.5rem); align-items: center; }
+  .hero h1 { font-size: clamp(2.4rem, 4.2vw, 4.4rem); }
+  .platz { margin: 0; }
+}
+@media (max-width: 55.99em) {
+  .hero { display: flex; flex-direction: column; }
+  .hero-copy { display: contents; }
+  .platz { order: 1; margin: 1.25rem 0 1.5rem; }
+  .hero-copy p { order: 2; } .hero-copy .cta { order: 3; }
+}
