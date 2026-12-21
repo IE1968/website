@@ -101,21 +101,26 @@ em { font-style: italic; color: var(--terra); }
 @media print { .ph-film { display: none !important; } .visit .ph:not(.ph-film) { display: block !important; } }
 
 
-/* Header: Symmetrische Split-Navigation (Entwurf 6) */
-.split-header { padding: 1.2rem var(--pad); border-bottom: 1px solid rgba(59, 37, 24, .14); background: var(--cream); }
-.split-nav { max-width: 76rem; margin-inline: auto; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem 2rem; }
-.split-group { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.75rem; }
-.split-left { justify-content: flex-end; }
-.split-right { justify-content: flex-start; }
-.split-group a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: .25rem; color: var(--esp); text-decoration: none; font-weight: 600; font-size: .96rem; border-bottom: 2px solid transparent; transition: color .2s ease, border-color .2s ease; }
-.split-group a:hover { color: var(--terra); border-bottom-color: var(--terra); }
-.split-group a.split-call { padding: .35rem 1rem; border-radius: 999px; border: 1.5px solid var(--terra); color: var(--terra); font-weight: 600; }
-.split-group a.split-call:hover { background: var(--terra); color: #ffffff; }
-.split-brand { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 44px; padding: .35rem 1.5rem; border-left: 1px solid rgba(59, 37, 24, .18); border-right: 1px solid rgba(59, 37, 24, .18); font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: clamp(1.85rem, 3vw, 2.35rem); line-height: .98; color: var(--esp); text-decoration: none; }
-.split-brand span { font-family: "Figtree", system-ui, sans-serif; font-style: normal; font-weight: 500; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--terra); margin-top: .3rem; }
-@media (max-width: 52em) {
-  .split-nav { grid-template-columns: 1fr; justify-items: center; gap: .6rem; }
-  .split-brand { order: -1; border: 0; padding: .2rem 0; }
-  .split-left, .split-right { justify-content: center; gap: .25rem 1.25rem; }
+/* Header: Taktile Kapsel-Buttons (Entwurf 10) */
+.bento-head { padding: 1.25rem var(--pad) .35rem; }
+.bento-grid { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem; }
+.pill-brand { display: inline-flex; flex-direction: column; justify-content: center; min-height: 52px; padding: .55rem 1.45rem; border-radius: 1.75rem 1.75rem 1.75rem .45rem; background: var(--esp); color: var(--cream); border: 2px solid var(--esp); text-decoration: none; box-shadow: 0 3px 0 rgba(59, 37, 24, .28); }
+.pill-name { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 1.45rem; line-height: 1.05; color: var(--cream); }
+.pill-name em { color: var(--rose); font-style: italic; }
+.pill-sub { font-size: .78rem; line-height: 1.25; color: #e2d5c5; }
+.pill-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.nav-pill { display: inline-flex; align-items: center; gap: .55rem; min-height: 48px; padding: .45rem .6rem .45rem 1.15rem; border-radius: 999px; background: #ffffff; color: var(--esp); border: 2px solid var(--esp); box-shadow: 0 3px 0 var(--esp); font-weight: 700; font-size: .96rem; text-decoration: none; transition: transform .14s ease, box-shadow .14s ease, background-color .14s ease; }
+.pill-tag { display: inline-flex; align-items: center; padding: .18rem .6rem; border-radius: 999px; background: var(--rose); color: var(--esp); font-size: .78rem; font-weight: 700; line-height: 1.25; }
+.nav-pill:hover { background: #fff7ee; transform: translateY(2px); box-shadow: 0 1px 0 var(--esp); }
+.nav-pill:active { transform: translateY(3px); box-shadow: 0 0 0 var(--esp); }
+@media (max-width: 58em) {
+  .bento-grid { justify-content: flex-start; }
+  .pill-nav { width: 100%; }
 }
-@media (prefers-reduced-motion: reduce) { .split-group a { transition: none; } }
+@media (max-width: 36em) {
+  .pill-brand, .nav-pill { width: 100%; justify-content: space-between; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-pill { transition: none; }
+  .nav-pill:hover, .nav-pill:active { transform: none; }
+}

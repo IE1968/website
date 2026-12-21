@@ -134,36 +134,27 @@ em { font-style: italic; }
 .wochen .kw-knopf:focus-visible { outline: 3px solid #1b1b1b; outline-offset: 3px; }
 
 
-/* Header: Typografie-Auslöser mit Index-Overlay ohne Nummern (Entwurf 5) */
-.atelier-bar { position: sticky; top: 0; z-index: 40; background: rgba(250, 248, 243, .95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(28, 27, 25, .14); }
-.atelier-inner { max-width: 78rem; margin-inline: auto; padding: .7rem var(--pad); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem; min-height: 4.5rem; }
-.atelier-loc { margin: 0; font-size: .875rem; letter-spacing: .04em; color: var(--muted); }
-.atelier-brand { display: inline-flex; align-items: baseline; gap: .35rem; min-height: 44px; padding: .25rem .5rem; font: 400 clamp(1.5rem, 2.5vw, 2rem)/1 "Instrument Serif", Georgia, serif; color: var(--ink); text-decoration: none; }
-.atelier-brand em { color: var(--petrol); font-size: .78em; }
-.atelier-drawer { justify-self: end; }
-.drawer-trigger { list-style: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 6.5rem; padding: .45rem 1.15rem; border-radius: 999px; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); font-size: .9rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
-.drawer-trigger::-webkit-details-marker { display: none; }
-.drawer-trigger:hover { background: var(--petrol); border-color: var(--petrol); color: #ffffff; }
-.drawer-trigger .trigger-close { display: none; }
-.atelier-drawer[open] .drawer-trigger { background: var(--ink); color: var(--canvas); border-color: var(--ink); }
-.atelier-drawer[open] .drawer-trigger .trigger-open { display: none; }
-.atelier-drawer[open] .drawer-trigger .trigger-close { display: inline; }
-.drawer-panel { position: fixed; top: 4.5rem; left: 0; right: 0; bottom: 0; z-index: 39; overflow-y: auto; background: #1c1b19; color: #faf8f3; border-top: 1px solid rgba(217, 164, 65, .35); padding: clamp(2rem, 6vh, 4.5rem) var(--pad); }
-.drawer-grid { max-width: 72rem; margin-inline: auto; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
-.drawer-nav ul { list-style: none; margin: 0; padding: 0; }
-.drawer-nav li { border-bottom: 1px solid rgba(250, 248, 243, .16); }
-.drawer-nav li:first-child { border-top: 1px solid rgba(250, 248, 243, .16); }
-.drawer-nav a { display: flex; align-items: baseline; padding: clamp(.95rem, 2.2vh, 1.45rem) .5rem; font-family: "Instrument Serif", Georgia, serif; font-size: clamp(1.65rem, 3.4vw, 2.75rem); line-height: 1.15; color: #faf8f3; text-decoration: none; transition: color .2s ease, padding-left .2s ease; }
-.drawer-nav a:hover { color: var(--ochre); padding-left: 1rem; }
-.drawer-info { padding-top: .5rem; color: #d8d3c9; font-size: 1rem; line-height: 1.65; }
-.drawer-addr strong { color: #faf8f3; font-weight: 600; }
-.drawer-info a { color: var(--ochre); font-weight: 600; }
-.drawer-cta-wrap { margin-top: 1.5rem; }
-.drawer-nav a:focus-visible, .drawer-info a:focus-visible { outline: 3px solid var(--ochre); outline-offset: 3px; }
-@media (max-width: 48em) {
-  .atelier-inner { grid-template-columns: 1fr auto; }
-  .atelier-loc { display: none; }
-  .atelier-brand { justify-self: start; padding-left: 0; }
-  .drawer-grid { grid-template-columns: 1fr; }
+/* Header: Magazin-Masthead mit Zellen-Raster (Entwurf 4) */
+.masthead { background: var(--canvas); color: var(--ink); border-bottom: 1px solid rgba(28, 27, 25, .18); }
+.masthead-top { max-width: 78rem; margin-inline: auto; padding: 0 var(--pad); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; min-height: 4.5rem; }
+.masthead-meta { margin: 0; padding: .85rem 1.25rem .85rem 0; font-size: .9rem; line-height: 1.35; color: var(--muted); }
+.masthead-meta span { display: block; font-size: .82rem; }
+.masthead-brand { display: inline-flex; align-items: baseline; justify-content: center; gap: .35rem; min-height: 44px; padding: .75rem clamp(1.25rem, 3vw, 2.5rem); border-left: 1px solid rgba(28, 27, 25, .16); border-right: 1px solid rgba(28, 27, 25, .16); font: 400 clamp(1.55rem, 2.6vw, 2.1rem)/1 "Instrument Serif", Georgia, serif; color: var(--ink); text-decoration: none; text-align: center; }
+.masthead-brand em { color: var(--petrol); font-size: .78em; }
+.masthead-action { margin: 0; padding: .85rem 0 .85rem 1.25rem; display: flex; justify-content: flex-end; }
+.masthead-action a { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1.15rem; border-radius: 999px; background: var(--petrol); color: #ffffff; font-weight: 600; font-size: .92rem; text-decoration: none; transition: background-color .2s ease; }
+.masthead-action a:hover { background: var(--ink); }
+.masthead-nav { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid rgba(28, 27, 25, .16); }
+.masthead-nav a { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: .65rem 1rem; font-weight: 600; font-size: .94rem; letter-spacing: .03em; color: var(--ink); text-decoration: none; border-right: 1px solid rgba(28, 27, 25, .14); transition: background-color .2s ease, color .2s ease; }
+.masthead-nav a:last-child { border-right: 0; }
+.masthead-nav a:hover { background: var(--petrol); color: #ffffff; }
+@media (max-width: 52em) {
+  .masthead-top { grid-template-columns: 1fr auto; }
+  .masthead-meta { display: none; }
+  .masthead-brand { justify-content: flex-start; border: 0; padding-inline: 0; text-align: left; }
+  .masthead-nav { grid-template-columns: repeat(2, 1fr); }
+  .masthead-nav a { border-bottom: 1px solid rgba(28, 27, 25, .14); }
+  .masthead-nav a:nth-child(even) { border-right: 0; }
+  .masthead-nav a:nth-last-child(-n+2) { border-bottom: 0; }
 }
-@media (prefers-reduced-motion: reduce) { .drawer-trigger, .drawer-nav a { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .masthead-action a, .masthead-nav a { transition: none; } }

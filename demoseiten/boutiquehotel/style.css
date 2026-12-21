@@ -6,8 +6,11 @@
 body { --paper: #fcf8ee; --ink: #383826; --wash: #ebe6d9; --accent: #445839; }
 .cover { position: relative; background: #282118; }
 .story { background: var(--paper); }
-header { position: absolute; inset: 0 0 auto; z-index: 1; flex-direction: column; gap: .3rem; color: white; }
-nav { justify-content: center; }
+header { position: absolute; inset: 0 0 auto; z-index: 1; flex-direction: column; gap: .6rem; color: white; }
+nav { justify-content: center; gap: .5rem 1.4rem; }
+header nav a { text-decoration: none; min-height: 44px; padding: .35rem .25rem; border-top: 1px solid rgba(255, 255, 255, .58); border-bottom: 1px solid rgba(255, 255, 255, .58); letter-spacing: .04em; transition: border-color .2s ease, opacity .2s ease; }
+header nav a:hover { text-decoration: none; border-color: #ffffff; }
+@media (prefers-reduced-motion: reduce) { header nav a { transition: none; } }
 .brand { font-size: 2.4rem; }
 .hero { display: flex; position: relative; isolation: isolate; background: #282118; align-items: end; padding-block: 14rem 3rem; min-height: calc(100svh - 4rem); color: white; }
 .hero img, .hero::after { position: absolute; inset: 0; height: 100%; max-height: none; z-index: -2; }

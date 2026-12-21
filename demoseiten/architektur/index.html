@@ -6,9 +6,11 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; form-action 'none'; base-uri 'self'">
   <meta name="robots" content="noindex, follow">
   <title>Feld &amp; Raum – Architekturbüro in Potsdam (Demoseite)</title>
+  <meta name="description" content="Feld &amp; Raum Architekturbüro in Potsdam: Wohnhäuser aus Grundstück, Licht und klaren Grundrissen. Fiktive Demoseite von Erlebniswerk.">
   <link rel="icon" href="../../assets/img/favicon.svg">
+  <link rel="preload" href="../fonts/cormorant-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../demo.css">
-  <link rel="stylesheet" href="../werkstatt.css">
   <link rel="stylesheet" href="style.css">
   <script defer src="../auswahl.js"></script>
 </head>
@@ -19,68 +21,169 @@
   <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
 </aside>
 
-<header>
-  <a class="brand" href="index.html">Feld &amp; Raum</a>
-  <nav aria-label="Hauptnavigation">
-    <a href="#auswahl">Projekte</a>
-    <a href="#info">Im Büro</a>
-    <a href="#kontakt">Kontakt</a>
+<header class="site-head">
+  <nav class="split-nav" aria-label="Hauptnavigation">
+    <div class="nav-group nav-left">
+      <a href="#auswahl">Projekte</a>
+      <a href="#haltung">Arbeitsweise</a>
+    </div>
+    <a class="brand" href="index.html">Feld &amp; Raum<span>Architektur · Potsdam</span></a>
+    <div class="nav-group nav-right">
+      <a href="#info">Im Büro</a>
+      <a href="#kontakt">Gespräch</a>
+    </div>
   </nav>
 </header>
+
 <main id="inhalt">
   <section class="hero" aria-labelledby="titel">
-    <div>
-      <h1 id="titel">Häuser zum Wohnen</h1>
-      <p>Ein Hof zwischen Kiefern, ein Rückzugsort am See und eine schmale Baulücke. Wir zeigen, wie aus dem Grundstück ein Grundriss entsteht.</p>
-      <a href="#auswahl">Projekte</a>
+    <div class="wrap hero-head">
+      <h1 id="titel">Häuser zum Wohnen.</h1>
+      <p class="hero-lead">Ein Hof zwischen Kiefern, ein Rückzugsort am See und eine schmale Baulücke. Wir entwickeln ruhige Wohnhäuser aus dem Grundstück, dem Tageslicht und wenigen, dauerhaften Materialien.</p>
+      <p class="hero-link"><a href="#auswahl">Ausgewählte Projekte ansehen</a></p>
     </div>
-    <img src="0.webp" width="621" height="621" alt="Hofhaus mit Glasfront unter Kiefern">
+    <figure class="wrap hero-figure">
+      <img src="0.webp" width="621" height="621" alt="Hofhaus mit großzügiger Glasfront unter hohen Kiefern">
+      <figcaption>Hofhaus Potsdam · 142 m² · Holz, Kalkputz, Glas</figcaption>
+    </figure>
   </section>
-  <section class="tool" id="auswahl" aria-labelledby="tool-title">
-    <h2 id="tool-title">Drei Grundstücke, drei Grundrisse</h2>
-    <div data-auswahl>
-      <div class="choices" role="group" aria-label="Drei Grundstücke, drei Grundrisse">
-        <button type="button" aria-pressed="true">Hofhaus</button>
-        <button type="button" aria-pressed="false">Seehaus</button>
-        <button type="button" aria-pressed="false">Stadthaus</button>
+
+  <section class="projects" id="auswahl" aria-labelledby="tool-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="tool-title">Drei Grundstücke, drei Grundrisse</h2>
+        <p class="sec-lead">Jeder Ort gibt eine eigene Ordnung vor. Wählen Sie ein Haus, um Fotografie und Raumfolge im Vergleich zu betrachten.</p>
       </div>
-      <div aria-live="polite">
-        <div data-inhalt>
-          <div class="pair">
-            <img src="0.webp" alt="Hofhaus" width="621" height="621">
-            <div><h3>Wohnen um eine Kiefer</h3><p>Potsdam · 142 m². Die Küche öffnet sich zum Innenhof. Der alte Baum beschattet im Sommer die Glasfront.</p><div class="plan hof" aria-label="Schematischer Grundriss" role="group"><span>Wohnen</span><span>Hof</span><span>Küche</span><span>Schlafen</span><span>Bad</span></div><small>Grundriss · schematisch</small></div>
-          </div>
+
+      <div data-auswahl>
+        <div class="choices" role="group" aria-label="Projekt auswählen">
+          <button type="button" aria-pressed="true">Hofhaus · Potsdam</button>
+          <button type="button" aria-pressed="false">Seehaus · Werder</button>
+          <button type="button" aria-pressed="false">Stadthaus · Berlin</button>
         </div>
-        <div data-inhalt hidden>
-          <div class="pair">
-            <img src="1.webp" alt="Seehaus" width="621" height="621">
-            <div><h3>Ein Raum zum See</h3><p>Werder · 54 m². Die ganze Seeseite gehört dem Wohnraum. Nur Bad und Schlafnische liegen hinter der Holzwand.</p><div class="plan see" aria-label="Schematischer Grundriss" role="group"><span>Wohnen und Küche</span><span>Schlafen</span><span>Bad</span></div><small>Grundriss · schematisch</small></div>
+
+        <div aria-live="polite">
+          <div data-inhalt>
+            <div class="project-grid">
+              <figure class="project-media">
+                <img src="0.webp" alt="Hofhaus mit Innenhof unter einer Kiefer" width="621" height="621">
+              </figure>
+              <div class="project-body">
+                <h3>Wohnen um eine Kiefer</h3>
+                <p class="project-meta">Potsdam · 142 m² · Eingeschossig</p>
+                <p>Die Küche öffnet sich unmittelbar zum geschützten Innenhof. Die bestehende Kiefer spendet im Sommer Schatten vor der südlichen Glasfront und bildet den stillen Mittelpunkt des Hauses.</p>
+                <div class="plan-wrap">
+                  <div class="plan hof" aria-label="Schematischer Grundriss Hofhaus" role="group">
+                    <span>Wohnen</span>
+                    <span>Hof</span>
+                    <span>Küche</span>
+                    <span>Schlafen</span>
+                    <span>Bad</span>
+                  </div>
+                  <p class="plan-note">Schematischer Grundriss · ohne Maßstab</p>
+                </div>
+              </div>
+            </div>
           </div>
-        </div>
-        <div data-inhalt hidden>
-          <div class="pair">
-            <img src="2.webp" alt="Stadthaus" width="621" height="621">
-            <div><h3>Licht von hinten</h3><p>Berlin · 118 m² auf zwei Etagen. Im Erdgeschoss führt der Weg von der Straße durch die Küche in den Garten.</p><div class="plan stadt" aria-label="Schematischer Grundriss" role="group"><span>Eingang</span><span>Treppe</span><span>Küche</span><span>WC</span><span>Wohnen zum Garten</span></div><small>Grundriss · schematisch</small></div>
+
+          <div data-inhalt hidden>
+            <div class="project-grid">
+              <figure class="project-media">
+                <img src="1.webp" alt="Schlichtes Seehaus mit weiter Öffnung zum Wasser" width="621" height="621">
+              </figure>
+              <div class="project-body">
+                <h3>Ein Raum zum See</h3>
+                <p class="project-meta">Werder · 54 m² · Rückzugsort</p>
+                <p>Die gesamte Seeseite gehört einem offenen Wohn- und Essraum. Bad und Schlafnische liegen zurückgezogen hinter einer durchlaufenden Wand aus geölter Weißtanne.</p>
+                <div class="plan-wrap">
+                  <div class="plan see" aria-label="Schematischer Grundriss Seehaus" role="group">
+                    <span>Wohnen und Küche</span>
+                    <span>Schlafen</span>
+                    <span>Bad</span>
+                  </div>
+                  <p class="plan-note">Schematischer Grundriss · ohne Maßstab</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div data-inhalt hidden>
+            <div class="project-grid">
+              <figure class="project-media">
+                <img src="2.webp" alt="Schmales Stadthaus mit hellem Gartenbezug" width="621" height="621">
+              </figure>
+              <div class="project-body">
+                <h3>Licht von hinten</h3>
+                <p class="project-meta">Berlin · 118 m² · Zwei Geschosse</p>
+                <p>Auf einer schmalen Baulücke führt der Weg im Erdgeschoss von der ruhigen Straßenfassade durch die Küche direkt in den Garten. Oberlichter bringen Tageslicht bis in die Treppenhalle.</p>
+                <div class="plan-wrap">
+                  <div class="plan stadt" aria-label="Schematischer Grundriss Stadthaus" role="group">
+                    <span>Eingang</span>
+                    <span>Treppe</span>
+                    <span>Küche</span>
+                    <span>WC</span>
+                    <span>Wohnen zum Garten</span>
+                  </div>
+                  <p class="plan-note">Schematischer Grundriss · ohne Maßstab</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
-  <section class="story" id="info">
-    <img loading="lazy" src="3.webp" width="621" height="621" alt="Architektinnen am Holzmodell">
-    <div>
-      <h2>Im Büro</h2>
-      <p>Für den ersten Entwurf bauen wir ein Modell. So sehen Sie, wo der Nachbar ins Wohnzimmer schaut und wann die Abendsonne auf die Terrasse fällt. Bringen Sie zum ersten Gespräch einen Lageplan und ein paar Fotos mit.</p>
-      <a id="kontakt" href="mailto:hallo@architektur.example">hallo@architektur.example</a>
+
+  <section class="principles" id="haltung" aria-labelledby="haltung-h">
+    <div class="wrap">
+      <h2 id="haltung-h">Wie wir arbeiten</h2>
+      <dl class="principle-list">
+        <div>
+          <dt>Grundstück und Licht zuerst</dt>
+          <dd>Bevor die erste Linie entsteht, gehen wir zu verschiedenen Tageszeiten über das Grundstück und prüfen Blickachsen, Wind und Sonnenstand.</dd>
+        </div>
+        <div>
+          <dt>Modell vor der Zeichnung</dt>
+          <dd>Alle frühen Entwürfe bauen wir im Maßstab 1:50 aus Holz und Karton. So werden Raumhöhen und Nachbarschaften unmittelbar begreifbar.</dd>
+        </div>
+        <div>
+          <dt>Wenige, alterungsfähige Stoffe</dt>
+          <dd>Unbehandeltes Holz, mineralischer Kalkputz, Naturstein und klar gefasstes Glas – Materialien, die über Jahrzehnte an Würde gewinnen.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="studio" id="info" aria-labelledby="info-h">
+    <div class="wrap studio-grid">
+      <figure class="studio-media">
+        <img loading="lazy" src="3.webp" width="621" height="621" alt="Architektinnen bei der Arbeit an einem hölzernen Architekturmodell">
+        <figcaption>Arbeitsmodell im Maßstab 1:50 · Studio Potsdam</figcaption>
+      </figure>
+      <div class="studio-copy">
+        <h2 id="info-h">Im Büro</h2>
+        <p>Für den ersten Entwurf bauen wir ein Modell. So sehen Sie, wo der Nachbar ins Wohnzimmer schaut und wann die Abendsonne auf die Terrasse fällt. Bringen Sie zum ersten Gespräch gern einen Lageplan und ein paar Fotos Ihres Grundstücks mit.</p>
+        <div class="contact-block" id="kontakt">
+          <p class="contact-addr">Feld &amp; Raum Architekturbüro<br>Gutenbergstraße 00 · 14467 Potsdam</p>
+          <p class="contact-links">
+            <a href="mailto:hallo@architektur.example">hallo@architektur.example</a>
+            <a href="tel:+490000000000">0331&nbsp;000&nbsp;000</a>
+          </p>
+        </div>
+      </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <span>Feld &amp; Raum · Potsdam</span>
-  <a href="../../impressum.html">Impressum</a>
-  <a href="../../datenschutz.html">Datenschutz</a>
-  <a href="../../barrierefreiheit.html">Barrierefreiheit</a>
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <span>Feld &amp; Raum · Architekturbüro in Potsdam</span>
+    <nav aria-label="Rechtliches">
+      <a href="../../impressum.html">Impressum</a>
+      <a href="../../datenschutz.html">Datenschutz</a>
+      <a href="../../barrierefreiheit.html">Barrierefreiheit</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>
