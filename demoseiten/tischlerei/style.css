@@ -9,11 +9,10 @@ a { color: inherit; }
 h1, h2, h3 { margin: 0; line-height: 1.05; letter-spacing: -.02em; }
 
 .top { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 2rem; padding: 1rem clamp(1rem, 5vw, 3.5rem); background: var(--green); color: #fff; }
-.brand { text-decoration: none; font-size: .875rem; display: flex; align-items: baseline; gap: .6rem; }
+.brand { text-decoration: none; font-size: .875rem; display: flex; flex-direction: column; align-items: center; gap: .1rem; }
 .brand strong { font-size: 1.7rem; font-weight: 800; letter-spacing: -.03em; }
 .top ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0; padding: 0; }
 .top a:not(.brand) { display: inline-block; padding: .55rem 0; text-underline-offset: .3em; }
-.top a.tel { margin-left: auto; font-weight: 700; background: var(--wood); color: var(--green); padding: .55rem .9rem; border-radius: 3px; text-decoration: none; }
 .top :focus-visible { outline-color: #fff; }
 
 .hero { padding: clamp(2.5rem, 7vw, 5.5rem) clamp(1rem, 5vw, 3.5rem) 3rem; }

@@ -1,0 +1,84 @@
+/* Wunschwochen-Anfrage – Formular im Design von Lindner Haustechnik. Nur die Farben oben sind je Website anzupassen. */
+:root { --anf-akzent: #0d2a52; --anf-text: #0d2a52; --anf-leise: #4a5568; --anf-flaeche: #fff; --anf-grund: #eef4fb; --anf-linie: #8394ad; --anf-fehler: #b3261e; --anf-ok: #1f63c6; --anf-schrift-titel: inherit; }
+
+.anf { max-width: 52rem; margin: 0 auto; padding: clamp(1.5rem, 5vw, 3.5rem) clamp(1rem, 5vw, 2rem) 4rem; }
+.anf h1 { font-family: var(--anf-schrift-titel); font-size: clamp(1.9rem, 6.5vw, 4rem); hyphens: auto; overflow-wrap: break-word; line-height: 1.05; margin: .25rem 0 1rem; }
+.anf-schritt { margin: 0; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: .875rem; color: var(--anf-ok); }
+.anf-lead { font-size: 1.15rem; max-width: 38rem; margin: 0 0 2rem; }
+.anf-h2 { display: flex; align-items: center; gap: .75rem; font-family: var(--anf-schrift-titel); font-size: 1.6rem; line-height: 1.15; margin: 0 0 1rem; padding: 0; font-weight: 400; }
+.anf-nr { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--anf-text); color: #fff; font: 700 1.05rem/1 system-ui, sans-serif; }
+.anf form { margin: 0; }
+.anf fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.anf fieldset.anf-zeiten, .anf fieldset.anf-angaben { padding: clamp(1rem, 4vw, 1.75rem); margin: 0 0 1.25rem; border: 1px solid var(--anf-linie); }
+.anf legend.anf-h2 { float: left; width: 100%; }
+.anf legend.anf-h2 + * { clear: both; }
+.anf-wahl, .anf-zeiten, .anf-angaben { color: var(--anf-text); background: var(--anf-flaeche); border: 1px solid var(--anf-linie); border-radius: 14px; padding: clamp(1rem, 4vw, 1.75rem); margin: 0 0 1.25rem; }
+.anf-wahl { background: var(--anf-grund); }
+.anf-reihe { display: grid; gap: .75rem 1rem; }
+.anf-feld { margin: 0; min-width: 0; }
+.anf-feld label { display: block; font-weight: 700; margin-bottom: .3rem; }
+.anf-opt { font-weight: 400; color: var(--anf-leise); }
+.anf input[type="text"], .anf input[type="tel"], .anf input[type="email"], .anf select, .anf textarea { display: block; width: 100%; min-height: 50px; padding: .6rem .8rem; font: inherit; color: var(--anf-text); background: #fff; border: 2px solid var(--anf-linie); border-radius: 8px; }
+.anf textarea { min-height: 6rem; resize: vertical; }
+.anf [aria-invalid="true"] { border-color: var(--anf-fehler); background: #fff5f3; }
+.anf-los { display: flex; align-items: flex-end; }
+.anf-los .anf-btn { width: 100%; }
+.anf-klein { font-size: .95rem; color: var(--anf-leise); margin: .75rem 0 0; }
+.anf-chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: .6rem; }
+.anf-chip { position: relative; display: block; }
+.anf-chip input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.anf-chip label { display: flex; align-items: center; justify-content: center; min-height: 50px; padding: .4rem .5rem; border: 2px solid var(--anf-linie); border-radius: 999px; background: #fff; font-weight: 700; font-variant-numeric: tabular-nums; cursor: pointer; }
+.anf-chip input:hover + label { border-color: var(--anf-text); }
+.anf-chip input:checked + label { background: var(--anf-text); border-color: var(--anf-text); color: #fff; }
+.anf-chip input:checked + label::before { content: "✓"; margin-right: .35rem; }
+.anf-chip input:focus-visible + label { outline: 3px solid var(--anf-ok); outline-offset: 3px; }
+.anf-felder { display: grid; gap: 1rem; }
+.anf-haken { display: grid; grid-template-columns: auto 1fr; gap: .25rem .75rem; align-items: start; margin: 1.25rem 0 0; }
+.anf-haken input { width: 26px; height: 26px; margin: .1rem 0 0; accent-color: var(--anf-text); }
+.anf-haken .anf-fehler { grid-column: 2; }
+.anf-falle { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.anf-ds { margin-top: 1.25rem; }
+.anf-senden { display: grid; gap: .25rem; justify-items: start; margin: 1.5rem 0 0; }
+.anf-senden .anf-btn { min-width: min(100%, 18rem); font-size: 1.1rem; }
+.anf-fehler { display: block; margin-top: .35rem; color: var(--anf-fehler); font-weight: 700; }
+.anf-fehlerliste, .anf-meldung { color: var(--anf-text); border-left: 6px solid var(--anf-fehler); background: #fff; padding: 1rem 1.25rem; margin: 0 0 1.5rem; border-radius: 0 10px 10px 0; }
+.anf-fehlerliste h2 { font-size: 1.15rem; margin: 0 0 .5rem; font-family: inherit; }
+.anf-fehlerliste a { color: var(--anf-fehler); font-weight: 700; }
+.anf-fehlerliste ul { margin: 0; padding-left: 1.2rem; }
+.anf-demo { color: var(--anf-text) !important; border: 2px dashed var(--anf-leise); border-radius: 10px; padding: .75rem 1rem; color: var(--anf-text); background: #fff; }
+.anf-alt { margin: 1.5rem 0 0; }
+.anf-alt a { font-weight: 700; }
+.anf-danke { color: var(--anf-text); padding: clamp(1rem, 4vw, 2rem); border: 1px solid var(--anf-linie); border-radius: 14px; background: var(--anf-flaeche); }
+.anf-danke:focus { outline: none; }
+.anf-zusammen { font-size: 1.25rem; padding: .75rem 1rem; background: var(--anf-grund); border-radius: 10px; }
+@media (min-width: 40em) {
+  .anf-reihe { grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); align-items: end; }
+  .anf-felder { grid-template-columns: 1fr 1fr; }
+  .anf-felder .anf-feld:first-child, .anf-breit { grid-column: 1 / -1; }
+}
+@media (forced-colors: active) { .anf-chip input:checked + label { outline: 3px solid Highlight; } }
+.anf-oben { margin: -.25rem 0 1rem; }
+.anf-wochen { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: .6rem; }
+.anf-kw { position: relative; display: block; }
+.anf-kw input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.anf-kw input:disabled { cursor: not-allowed; }
+.anf-kw label { display: grid; gap: .1rem; min-height: 50px; padding: .6rem .8rem; border: 2px solid var(--anf-linie); border-radius: 10px; background: #fff; cursor: pointer; }
+.anf-kw .kw-nr { font-weight: 700; font-size: 1.1rem; }
+.anf-kw .kw-dat { font-size: .95rem; color: var(--anf-leise); font-variant-numeric: tabular-nums; }
+.anf-kw .kw-stand { font-size: .9rem; font-weight: 700; }
+.anf-kw.kw-frei .kw-stand::before, .anf-kw.kw-wenig .kw-stand::before, .anf-kw.kw-voll .kw-stand::before { content: ""; display: inline-block; width: .7rem; height: .7rem; margin-right: .35rem; border-radius: 50%; vertical-align: -.05em; }
+.anf-kw.kw-frei .kw-stand::before { background: #2f7a45; }
+.anf-kw.kw-wenig .kw-stand::before { background: #c27c0e; }
+.anf-kw.kw-voll .kw-stand::before { background: transparent; border: 2px solid currentColor; }
+.anf-kw.kw-voll label { background: transparent; border-style: dashed; color: var(--anf-leise); cursor: not-allowed; }
+.anf-kw.kw-voll .kw-nr { text-decoration: line-through; }
+.anf-kw input:not(:disabled):hover + label { border-color: var(--anf-text); }
+.anf-kw input:checked + label { background: var(--anf-text); border-color: var(--anf-text); color: #fff; }
+.anf-kw input:checked + label .kw-dat { color: #fff; }
+.anf-kw input:focus-visible + label { outline: 3px solid var(--anf-ok); outline-offset: 3px; }
+.anf input[type="file"] { display: block; width: 100%; min-height: 50px; padding: .6rem; font: inherit; border: 2px dashed var(--anf-linie); border-radius: 8px; background: #fff; }
+.anf-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; font-family: inherit; font-size: 1rem; font-weight: 700; line-height: 1.2; color: var(--anf-btn-text, #fff); background: var(--anf-btn, var(--anf-akzent)); border: 2px solid var(--anf-btn, var(--anf-akzent)); border-radius: 999px; text-decoration: none; cursor: pointer; }
+.anf-btn:hover { filter: brightness(.88); }
+.anf-btn.zweit { background: #fff; color: var(--anf-akzent); }
+.anf-btn:focus-visible { outline: 3px solid var(--anf-ok); outline-offset: 3px; }
+.anf-senden .anf-klein { color: inherit; }

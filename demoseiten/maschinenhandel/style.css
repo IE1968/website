@@ -7,7 +7,7 @@ body { background: var(--concrete); color: var(--steel); font: 400 1.0625rem/1.6
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
 h1, h2, h3 { margin: 0; font-weight: 600; line-height: 1.08; letter-spacing: -.015em; }
-.mono, .nr, .tag, .kpi dt, legend, .price-tag span { font-family: "Plex Mono", monospace; }
+.mono, .nr, .kpi dt, legend, .price-tag span { font-family: "Plex Mono", monospace; }
 
 .top { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 2rem; padding: .9rem var(--pad); background: var(--steel); color: #fff; }
 .brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; margin-right: auto; font-weight: 600; font-size: 1.25rem; line-height: 1.1; }
@@ -21,8 +21,6 @@ h1, h2, h3 { margin: 0; font-weight: 600; line-height: 1.08; letter-spacing: -.0
 
 .hero { display: grid; gap: 3rem; padding: clamp(3rem, 7vw, 6rem) var(--pad); background: var(--steel); color: #fff;
   background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 24px 24px; }
-.tag { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.5rem; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; }
-.tag span { border: 1px solid #5a6672; padding: .25rem .6rem; }
 .hero h1 { font-size: clamp(2.2rem, 5.6vw, 4.4rem); max-width: 18ch; }
 .hero h1 em { font-style: normal; color: var(--orange); }
 .lead { max-width: 36rem; color: #d6dde3; font-size: 1.15rem; margin: 1.5rem 0 0; }

@@ -1,0 +1,13 @@
+{
+    "kopf": {},
+    "gruppen": [
+        {
+            "titel": "",
+            "eintraege": [
+                { "tage": "Dienstag bis Freitag", "zeit": "11:30 bis 14:00 und 17:30 bis 22:00 Uhr" },
+                { "tage": "Samstag und Sonntag", "zeit": "17:00 bis 22:30 Uhr" },
+                { "tage": "Montag", "zeit": "Ruhetag, der Ofen kühlt ab" }
+            ]
+        }
+    ]
+}

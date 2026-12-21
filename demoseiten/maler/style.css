@@ -21,7 +21,6 @@ em { font-style: italic; }
 .stroke path { fill: none; stroke: var(--ochre); stroke-width: 70; stroke-linecap: round; opacity: .35; stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: paint 1.8s cubic-bezier(.5,0,.2,1) .2s forwards; }
 @keyframes paint { to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) { .stroke path { stroke-dashoffset: 0; } }
-.kicker { position: relative; font-weight: 600; font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 1.25rem; }
 .hero h1 { position: relative; font-size: clamp(3.4rem, 11vw, 9rem); letter-spacing: -.02em; max-width: 11ch; }
 .hero h1 em { color: var(--petrol); }
 .lead { position: relative; max-width: 36rem; font-size: 1.2rem; margin: 2rem 0 0; }
@@ -35,8 +34,8 @@ em { font-style: italic; }
 .chips li::before { content: ""; height: 7rem; order: -1; }
 .chips li:nth-child(odd):hover { transform: rotate(-3deg); } .chips li:nth-child(even):hover { transform: rotate(3deg); }
 .ochre::before { background: var(--ochre); } .petrol::before { background: var(--petrol); } .terra::before { background: var(--terra); } .sage::before { background: var(--sage); } .lime::before { background: var(--lime); box-shadow: inset 0 -1px 0 #d8d0be; }
-.tone { order: -1; margin: -2.2rem .8rem 1.1rem; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; background: #fff; align-self: flex-start; padding: .15rem .5rem; }
-.chips h3 { font-size: 1.6rem; padding: 0 .9rem; }
+.tone { margin: .5rem .9rem; font-size: .875rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; background: #fff; align-self: flex-start; padding: .15rem .5rem; }
+.chips h3 { margin-top: 1rem; font-size: 1.6rem; padding: 0 .9rem; }
 .price { margin: .5rem .9rem 0; font: 400 2.2rem/1 "Instrument Serif", serif; }
 .price span { font: 400 .9rem "Instrument Sans", sans-serif; color: var(--muted); }
 .d { margin: .5rem .9rem 1.1rem; font-size: .9rem; color: var(--muted); }
@@ -133,3 +132,38 @@ em { font-style: italic; }
 .wochen .kw-knopf { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--w-akzent); color: #fff; font-weight: 700; text-decoration: none; border-radius: 999px; }
 .wochen .kw-knopf:hover { filter: brightness(.85); }
 .wochen .kw-knopf:focus-visible { outline: 3px solid #1b1b1b; outline-offset: 3px; }
+
+
+/* Header: Typografie-Auslöser mit Index-Overlay ohne Nummern (Entwurf 5) */
+.atelier-bar { position: sticky; top: 0; z-index: 40; background: rgba(250, 248, 243, .95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(28, 27, 25, .14); }
+.atelier-inner { max-width: 78rem; margin-inline: auto; padding: .7rem var(--pad); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem; min-height: 4.5rem; }
+.atelier-loc { margin: 0; font-size: .875rem; letter-spacing: .04em; color: var(--muted); }
+.atelier-brand { display: inline-flex; align-items: baseline; gap: .35rem; min-height: 44px; padding: .25rem .5rem; font: 400 clamp(1.5rem, 2.5vw, 2rem)/1 "Instrument Serif", Georgia, serif; color: var(--ink); text-decoration: none; }
+.atelier-brand em { color: var(--petrol); font-size: .78em; }
+.atelier-drawer { justify-self: end; }
+.drawer-trigger { list-style: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 6.5rem; padding: .45rem 1.15rem; border-radius: 999px; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); font-size: .9rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
+.drawer-trigger::-webkit-details-marker { display: none; }
+.drawer-trigger:hover { background: var(--petrol); border-color: var(--petrol); color: #ffffff; }
+.drawer-trigger .trigger-close { display: none; }
+.atelier-drawer[open] .drawer-trigger { background: var(--ink); color: var(--canvas); border-color: var(--ink); }
+.atelier-drawer[open] .drawer-trigger .trigger-open { display: none; }
+.atelier-drawer[open] .drawer-trigger .trigger-close { display: inline; }
+.drawer-panel { position: fixed; top: 4.5rem; left: 0; right: 0; bottom: 0; z-index: 39; overflow-y: auto; background: #1c1b19; color: #faf8f3; border-top: 1px solid rgba(217, 164, 65, .35); padding: clamp(2rem, 6vh, 4.5rem) var(--pad); }
+.drawer-grid { max-width: 72rem; margin-inline: auto; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.drawer-nav ul { list-style: none; margin: 0; padding: 0; }
+.drawer-nav li { border-bottom: 1px solid rgba(250, 248, 243, .16); }
+.drawer-nav li:first-child { border-top: 1px solid rgba(250, 248, 243, .16); }
+.drawer-nav a { display: flex; align-items: baseline; padding: clamp(.95rem, 2.2vh, 1.45rem) .5rem; font-family: "Instrument Serif", Georgia, serif; font-size: clamp(1.65rem, 3.4vw, 2.75rem); line-height: 1.15; color: #faf8f3; text-decoration: none; transition: color .2s ease, padding-left .2s ease; }
+.drawer-nav a:hover { color: var(--ochre); padding-left: 1rem; }
+.drawer-info { padding-top: .5rem; color: #d8d3c9; font-size: 1rem; line-height: 1.65; }
+.drawer-addr strong { color: #faf8f3; font-weight: 600; }
+.drawer-info a { color: var(--ochre); font-weight: 600; }
+.drawer-cta-wrap { margin-top: 1.5rem; }
+.drawer-nav a:focus-visible, .drawer-info a:focus-visible { outline: 3px solid var(--ochre); outline-offset: 3px; }
+@media (max-width: 48em) {
+  .atelier-inner { grid-template-columns: 1fr auto; }
+  .atelier-loc { display: none; }
+  .atelier-brand { justify-self: start; padding-left: 0; }
+  .drawer-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .drawer-trigger, .drawer-nav a { transition: none; } }

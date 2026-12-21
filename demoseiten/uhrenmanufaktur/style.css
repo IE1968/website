@@ -1,0 +1,18 @@
+@font-face {
+  font-family: Titel;
+  src: url("../fonts/libre-caslon-display.woff2") format("woff2");
+  font-display: swap;
+}
+body { --paper: #09111e; --ink: #faf2dd; --wash: #101e30; }
+header { flex-direction: column; gap: .55rem; }
+.brand { text-transform: uppercase; letter-spacing: .22em; }
+nav { justify-content: center; }
+.hero { padding-top: 0; text-align: center; }
+.hero img { order: -1; object-fit: contain; }
+h1, h2, .brand { color: #ebcb97; }
+.hero p { margin-inline: auto; }
+.choices { justify-content: center; }
+.tool h2 { text-align: center; }
+button { border: 0; border-bottom: 1px solid; background: transparent; }
+button[aria-pressed=true] { background: #ebcb97; }
+.story img { object-position: center 35%; }

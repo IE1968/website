@@ -1,0 +1,5 @@
+# Sicherheitslücke gefunden? Bitte melden. Danke!
+Contact: mailto:hallo@erlebniswerk.example
+Expires: 2027-12-31T23:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://www.erlebniswerk.example/.well-known/security.txt

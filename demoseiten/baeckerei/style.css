@@ -18,7 +18,6 @@ h1, h2, h3 { font-family: "Alegreya", Georgia, serif; margin: 0; line-height: 1.
 .top :focus-visible { outline-color: var(--weizen); }
 
 .hero { padding: clamp(2rem, 6vw, 5rem) var(--pad); display: grid; gap: 2.5rem; align-items: center; }
-.kicker { margin: 0 0 1rem; font: italic 500 1.2rem "Alegreya", serif; color: var(--krust); }
 .hero h1 { font-size: clamp(2.8rem, 8.5vw, 6rem); letter-spacing: -.01em; max-width: 11ch; }
 .lead { font-size: 1.25rem; max-width: 34rem; margin: 1.5rem 0 0; }
 .actions { margin: 2rem 0 0; }
@@ -99,3 +98,29 @@ h1, h2, h3 { font-family: "Alegreya", Georgia, serif; margin: 0; line-height: 1.
 @keyframes filmein { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .ofen .hero-film { display: none; } }
 @media print { .ofen .hero-film { display: none; } }
+
+
+/* Header: Taktile Kapsel-Buttons (Entwurf 10) */
+.bento-head { padding: 1.25rem var(--pad, clamp(1rem, 5vw, 4.5rem)) .35rem; }
+.bento-grid { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem; }
+.pill-brand { display: inline-flex; flex-direction: column; justify-content: center; min-height: 52px; padding: .55rem 1.45rem; border-radius: 1.75rem 1.75rem 1.75rem .45rem; background: var(--rog, #2b1d12); color: var(--mehl, #f8f1e4); border: 2px solid var(--rog, #2b1d12); text-decoration: none; box-shadow: 0 3px 0 rgba(43, 29, 18, .28); }
+.pill-name { font-family: "Alegreya", Georgia, serif; font-style: italic; font-size: 1.45rem; line-height: 1.05; color: var(--mehl, #f8f1e4); }
+.pill-name b { font-style: normal; font-weight: 900; color: var(--weizen, #e2b867); }
+.pill-sub { font-size: .78rem; line-height: 1.25; color: #dfd3be; }
+.pill-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.nav-pill { display: inline-flex; align-items: center; gap: .55rem; min-height: 48px; padding: .45rem .6rem .45rem 1.15rem; border-radius: 999px; background: #ffffff; color: var(--rog, #2b1d12); border: 2px solid var(--rog, #2b1d12); box-shadow: 0 3px 0 var(--rog, #2b1d12); font-weight: 700; font-size: .96rem; text-decoration: none; transition: transform .14s ease, box-shadow .14s ease, background-color .14s ease; }
+.pill-tag { display: inline-flex; align-items: center; padding: .18rem .6rem; border-radius: 999px; background: var(--weizen, #e2b867); color: var(--rog, #2b1d12); font-size: .78rem; font-weight: 700; line-height: 1.25; }
+.nav-pill:hover { background: #fff5df; transform: translateY(2px); box-shadow: 0 1px 0 var(--rog, #2b1d12); }
+.nav-pill:active { transform: translateY(3px); box-shadow: 0 0 0 var(--rog, #2b1d12); }
+.pill-brand:focus-visible, .nav-pill:focus-visible { outline: 3px solid var(--krust, #8a3f14); outline-offset: 3px; }
+@media (max-width: 58em) {
+  .bento-grid { justify-content: flex-start; }
+  .pill-nav { width: 100%; }
+}
+@media (max-width: 36em) {
+  .pill-brand, .nav-pill { width: 100%; justify-content: space-between; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-pill { transition: none; }
+  .nav-pill:hover, .nav-pill:active { transform: none; }
+}

@@ -20,9 +20,18 @@
   <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
   <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
 </aside>
-<header class="top">
-  <a class="brand" href="index.html">Restaurant<strong>Zur Alten Mühle</strong></a>
-  <p class="tel">Tisch reservieren <a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
+<header class="masthead">
+  <div class="masthead-top">
+    <p class="masthead-hours">Mi–So ab 11:30 Uhr<span>Forbach · Murgtal</span></p>
+    <a class="masthead-brand" href="index.html">Zur Alten Mühle</a>
+    <p class="masthead-action"><a class="masthead-cta" href="tel:+490000000000">Tisch reservieren</a></p>
+  </div>
+  <nav class="masthead-nav" aria-label="Hauptnavigation">
+    <a href="#karte">Speisekarte</a>
+    <a href="#tagesgericht">Tagesgericht</a>
+    <a href="#haus">Das Haus</a>
+    <a href="#besuch">Besuch &amp; Zeiten</a>
+  </nav>
 </header>
 
 <main id="inhalt">
@@ -44,11 +53,11 @@
     </figure>
   </section>
 
-  <section class="menu" aria-labelledby="karte-h">
+  <section id="karte" class="menu" aria-labelledby="karte-h">
     <div class="card">
       <h2 id="karte-h">Unsere Karte<span>Winter 2026</span></h2>
 
-      <div class="today">
+      <div id="tagesgericht" class="today">
         <h3>Heute auf der Tafel</h3>
         <p class="dish"><span>Rinderbrühe mit Flädle, danach Schäufele mit Kartoffelsalat</span><span class="price">19,50</span></p>
       </div>
@@ -90,7 +99,7 @@
     </div>
   </section>
 
-  <section class="house" aria-labelledby="haus-h">
+  <section id="haus" class="house" aria-labelledby="haus-h">
     <img class="stube" src="img/gaststube-1200.webp" srcset="img/gaststube-700.webp 700w, img/gaststube-1200.webp 1200w" sizes="(min-width: 48em) 55vw, 100vw" width="1200" height="900" loading="lazy" alt="Die Mahlstube: gedeckte Holztische mit Kerzen unter der Balkendecke, an der Wand ein alter Mühlstein, durchs Fenster sieht man das Mühlrad">
     <div>
       <h2 id="haus-h">Das Haus</h2>
@@ -98,7 +107,7 @@
     </div>
   </section>
 
-  <section class="visit" aria-labelledby="besuch-h">
+  <section id="besuch" class="visit" aria-labelledby="besuch-h">
     <h2 id="besuch-h">Besuch</h2>
     <div class="visit-grid">
       <dl>

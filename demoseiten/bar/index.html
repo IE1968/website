@@ -6,11 +6,11 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, follow">
-<title>Kupfer Bar – Cocktails in Mannheim (Demoseite)</title>
-<meta name="description" content="Demoseite Cocktailbar von Erlebniswerk. Der Betrieb ist fiktiv.">
-<meta name="theme-color" content="#0f1020">
+<title>Teebar Kupfer – Matcha und Teeproben in Mannheim (Demoseite)</title>
+<meta name="description" content="Tees nach Geschmack auswählen und bei der Teeprobe in Mannheim vergleichen. Eine fiktive Demoseite von Erlebniswerk.">
+<meta name="theme-color" content="#393c2e">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="../fonts/big-shoulders-display-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/newsreader-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../demo.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -20,107 +20,106 @@
   <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
   <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
 </aside>
-<header class="top">
-  <a class="brand" href="index.html">Kupfer<span>Bar · Mannheim</span></a>
-  <nav aria-label="Hauptnavigation">
-    <ul>
-      <li><a href="#drinks">Drinks</a></li>
-      <li><a href="#happy">Happy Hour</a></li>
-      <li><a href="#tisch">Tisch</a></li>
-    </ul>
-  </nav>
-</header>
-
 <main id="inhalt">
   <section class="hero" aria-labelledby="h1">
-    <p class="neon" aria-hidden="true">Kupfer</p>
+    <header class="top">
+      <a class="brand" href="index.html">Kupfer<span>Teebar</span></a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#sorten">Teekarte</a>
+        <a href="#probe">Teeprobe</a>
+        <a href="#besuch">Besuch</a>
+      </nav>
+    </header>
     <div class="hero-copy">
-      <h1 id="h1">Cocktails mit Haltung. <span>Ab 18 Uhr in den Quadraten.</span></h1>
-      <p class="lead">Acht Hocker am Tresen, zwölf Tische, eine Karte, die mit der Saison wechselt. Sirups und Bitters machen wir selbst, die Musik bleibt so leise, dass man sich unterhalten kann.</p>
-      <p class="hours-strip"><span>Di – Do 18 – 1 Uhr</span><span>Fr, Sa 18 – 3 Uhr</span><span>So, Mo Ruhetag</span></p>
+      <h1 id="h1">Tee am<br><em>Tresen.</em></h1>
+      <p>Nehmen Sie Platz an der langen Theke. Wir schlagen Matcha für Sie auf oder gießen Ihnen einen Oolong in der Tonkanne auf.</p>
+      <a href="#sorten">Unsere Tees entdecken</a>
     </div>
-    <figure class="drink">
-      <img src="img/cocktail-1200.webp" srcset="img/cocktail-700.webp 700w, img/cocktail-1200.webp 1200w" sizes="(min-width: 50em) 44vw, 92vw" width="1200" height="900" alt="Kupferstich-Zeichnung: Coupette auf dem Bartresen, daneben Rührglas mit Barlöffel und Bitters-Flasche. Der Cocktail wird bernsteinfarben eingegossen, zum Schluss kommt die Orangenzeste dazu.">
-      <svg viewBox="0 0 2336 1752" aria-hidden="true" focusable="false">
-        <defs><mask id="cocktail-maske" maskUnits="userSpaceOnUse" x="0" y="0" width="2336" height="1752"><rect class="b b1" x="628" y="575" width="588" height="339" fill="#fff"/><rect class="b b2" x="880" y="471" width="336" height="150" fill="#fff"/></mask></defs>
-        <image href="img/cocktail-farbe.webp" x="628" y="471" width="588" height="443" mask="url(#cocktail-maske)"/>
-      </svg>
-      <video class="drink-film" data-demo-film muted loop playsinline controls preload="none" poster="img/theke-film-poster.webp" width="960" height="540" aria-label="Kurzer Film ohne Ton: ein Cocktail mit Orangenzeste auf unserer Kupfertheke, daneben flackert ein Teelicht, dahinter warmes Licht und Flaschen">
-        <source src="img/theke-film.webm" type="video/webm">
-        <source src="img/theke-film.mp4" type="video/mp4">
+    <figure>
+      <img src="img/teebar.webp" alt="Teebar mit langem Tresen, Tonkanne und Schalen mit Matcha, Sencha und Oolong">
+      <video data-demo-film muted loop playsinline controls preload="none" poster="img/teebar.webp" width="1280" height="720" aria-label="Ruhige Kamerafahrt über Matcha und Teegeschirr">
+        <source src="img/aufguss.webm" type="video/webm">
+        <source src="img/aufguss.mp4" type="video/mp4">
       </video>
     </figure>
   </section>
-
-  <section id="drinks" class="drinks" aria-labelledby="drinks-h">
-    <h2 id="drinks-h">Die Winterkarte</h2>
-    <ul class="cocktails">
+  <section id="sorten" aria-labelledby="sorten-h">
+    <h2 id="sorten-h">Unsere Teekarte</h2>
+    <p>Zum Kännchen gehört ein zweiter Aufguss. Den Matcha servieren wir in einer Porzellanschale.</p>
+    <ul class="sorten">
       <li>
-        <h3>Kupferkessel</h3>
-        <p class="what">Bourbon, Apfel-Zimt-Sirup, Zitrone, Eiweiß oder Aquafaba</p>
-        <dl class="taste">
-          <div><dt>süß</dt><dd><meter min="0" max="5" value="3">3 von 5</meter></dd></div>
-          <div><dt>sauer</dt><dd><meter min="0" max="5" value="2">2 von 5</meter></dd></div>
-          <div><dt>stark</dt><dd><meter min="0" max="5" value="3">3 von 5</meter></dd></div>
+        <div><h3>Matcha</h3><p>Fein gemahlener Grüntee aus Uji. Cremig, mit einer leichten Süße im Abgang.</p></div>
+        <dl>
+          <div><dt>Süße</dt><dd><meter aria-label="Süße bei Matcha" min="0" max="5" value="3">3 von 5</meter></dd></div>
+          <div><dt>Herbe</dt><dd><meter aria-label="Herbe bei Matcha" min="0" max="5" value="2">2 von 5</meter></dd></div>
+          <div><dt>Intensität</dt><dd><meter aria-label="Intensität bei Matcha" min="0" max="5" value="5">5 von 5</meter></dd></div>
         </dl>
-        <p class="coaster"><span>12</span>€</p>
+        <p class="preis">6,50 € <small>/ Schale</small></p>
       </li>
       <li>
-        <h3>Rhein Negroni</h3>
-        <p class="what">Gin aus der Pfalz, Wermut, Bitterlikör, Orangenzeste</p>
-        <dl class="taste">
-          <div><dt>süß</dt><dd><meter min="0" max="5" value="2">2 von 5</meter></dd></div>
-          <div><dt>bitter</dt><dd><meter min="0" max="5" value="4">4 von 5</meter></dd></div>
-          <div><dt>stark</dt><dd><meter min="0" max="5" value="4">4 von 5</meter></dd></div>
+        <div><h3>Sencha</h3><p>Grüner Blatttee aus Japan. Schmeckt nach frischem Gras und ein wenig nach Zitrone.</p></div>
+        <dl>
+          <div><dt>Süße</dt><dd><meter aria-label="Süße bei Sencha" min="0" max="5" value="2">2 von 5</meter></dd></div>
+          <div><dt>Herbe</dt><dd><meter aria-label="Herbe bei Sencha" min="0" max="5" value="3">3 von 5</meter></dd></div>
+          <div><dt>Intensität</dt><dd><meter aria-label="Intensität bei Sencha" min="0" max="5" value="3">3 von 5</meter></dd></div>
         </dl>
-        <p class="coaster"><span>13</span>€</p>
+        <p class="preis">5,50 € <small>/ Kännchen</small></p>
       </li>
       <li>
-        <h3>Nebelkrähe</h3>
-        <p class="what">Mezcal, Ingwer, Limette, Rauchsalz</p>
-        <dl class="taste">
-          <div><dt>sauer</dt><dd><meter min="0" max="5" value="3">3 von 5</meter></dd></div>
-          <div><dt>scharf</dt><dd><meter min="0" max="5" value="3">3 von 5</meter></dd></div>
-          <div><dt>stark</dt><dd><meter min="0" max="5" value="3">3 von 5</meter></dd></div>
+        <div><h3>Oolong</h3><p>Leicht gerösteter Tee aus Taiwan mit einem Duft nach Pfirsich und gerösteten Mandeln.</p></div>
+        <dl>
+          <div><dt>Süße</dt><dd><meter aria-label="Süße bei Oolong" min="0" max="5" value="4">4 von 5</meter></dd></div>
+          <div><dt>Herbe</dt><dd><meter aria-label="Herbe bei Oolong" min="0" max="5" value="1">1 von 5</meter></dd></div>
+          <div><dt>Intensität</dt><dd><meter aria-label="Intensität bei Oolong" min="0" max="5" value="3">3 von 5</meter></dd></div>
         </dl>
-        <p class="coaster"><span>12</span>€</p>
+        <p class="preis">6,00 € <small>/ Kännchen</small></p>
       </li>
-      <li class="zero">
-        <h3>Gartenzaun <small>alkoholfrei</small></h3>
-        <p class="what">Gurke, Basilikum, Holunder, Tonic</p>
-        <dl class="taste">
-          <div><dt>süß</dt><dd><meter min="0" max="5" value="2">2 von 5</meter></dd></div>
-          <div><dt>frisch</dt><dd><meter min="0" max="5" value="5">5 von 5</meter></dd></div>
-          <div><dt>stark</dt><dd><meter min="0" max="5" value="0">0 von 5</meter></dd></div>
+      <li>
+        <div><h3>Assam</h3><p>Kräftiger Schwarztee mit malziger Note. Wir trinken ihn morgens mit einem Schuss Milch.</p></div>
+        <dl>
+          <div><dt>Süße</dt><dd><meter aria-label="Süße bei Assam" min="0" max="5" value="2">2 von 5</meter></dd></div>
+          <div><dt>Herbe</dt><dd><meter aria-label="Herbe bei Assam" min="0" max="5" value="4">4 von 5</meter></dd></div>
+          <div><dt>Intensität</dt><dd><meter aria-label="Intensität bei Assam" min="0" max="5" value="5">5 von 5</meter></dd></div>
         </dl>
-        <p class="coaster"><span>8</span>€</p>
+        <p class="preis">4,50 € <small>/ Kännchen</small></p>
+      </li>
+      <li>
+        <div><h3>Bai Mu Dan</h3><p>Weißer Tee aus Fujian. Mild und blumig, mit einer feinen Birnennote.</p></div>
+        <dl>
+          <div><dt>Süße</dt><dd><meter aria-label="Süße bei Bai Mu Dan" min="0" max="5" value="3">3 von 5</meter></dd></div>
+          <div><dt>Herbe</dt><dd><meter aria-label="Herbe bei Bai Mu Dan" min="0" max="5" value="1">1 von 5</meter></dd></div>
+          <div><dt>Intensität</dt><dd><meter aria-label="Intensität bei Bai Mu Dan" min="0" max="5" value="2">2 von 5</meter></dd></div>
+        </dl>
+        <p class="preis">6,50 € <small>/ Kännchen</small></p>
+      </li>
+      <li>
+        <div><h3>Hōjicha</h3><p>Gerösteter japanischer Grüntee. Duftet nach Haselnüssen und warmem Brot.</p></div>
+        <dl>
+          <div><dt>Süße</dt><dd><meter aria-label="Süße bei Hōjicha" min="0" max="5" value="3">3 von 5</meter></dd></div>
+          <div><dt>Herbe</dt><dd><meter aria-label="Herbe bei Hōjicha" min="0" max="5" value="2">2 von 5</meter></dd></div>
+          <div><dt>Intensität</dt><dd><meter aria-label="Intensität bei Hōjicha" min="0" max="5" value="4">4 von 5</meter></dd></div>
+        </dl>
+        <p class="preis">5,00 € <small>/ Kännchen</small></p>
       </li>
     </ul>
-    <p class="also">Außerdem: Bier vom Fass 4,20 €, offene Weine ab 6,50 €, Klassiker auf Zuruf.</p>
   </section>
-
-  <section id="happy" class="happy" aria-labelledby="happy-h">
-    <h2 id="happy-h">Happy Hour</h2>
-    <p>Dienstag bis Donnerstag, 18 bis 20 Uhr: jeder Cocktail der Karte 3 € günstiger.</p>
-    <div class="timeline" role="img" aria-label="Zeitstrahl von 18 bis 3 Uhr, Happy Hour von 18 bis 20 Uhr hervorgehoben">
-      <span class="hh"></span>
-      <ol aria-hidden="true"><li>18</li><li>20</li><li>22</li><li>24</li><li>2</li></ol>
-    </div>
-  </section>
-
-  <section id="tisch" class="table-res" aria-labelledby="tisch-h">
-    <div>
-      <h2 id="tisch-h">Tisch reservieren</h2>
-      <p>Tische für zwei bis acht Personen reservieren wir bis 20 Uhr, danach gilt: wer kommt, der sitzt. Der Tresen ist nie reserviert.</p>
-      <p class="call"><a href="tel:+490000000000">0000&nbsp;000&nbsp;000</a></p>
-    </div>
-    <img class="ph" src="img/innenraum-1200.webp" srcset="img/innenraum-700.webp 700w, img/innenraum-1200.webp 1200w" sizes="(min-width: 50em) 45vw, 100vw" width="1200" height="900" loading="lazy" alt="Die Kupfer Bar am Abend: Theke mit Kupferfront, warmes Licht über den Hockern">
-    <p class="addr">Kupfer Bar · Q 0, 00 · 68161 Mannheim · Einlass ab 18 Jahren</p>
-  </section>
+  <div class="besuch">
+    <img src="img/tee.webp" width="1672" height="941" loading="lazy" alt="Matcha, Bambusbesen und eine rotbraune Tonkanne">
+    <section id="probe" aria-labelledby="probe-h">
+      <h2 id="probe-h">Samstag zur Teeprobe</h2>
+      <p>Um 11 Uhr halten wir sechs Plätze am Tresen frei. Wir schenken Sencha und Oolong aus. Zum Schluss schlagen Sie Ihre eigene Schale Matcha auf.</p>
+      <p>Die Probe dauert 45 Minuten und kostet 12 € pro Person.</p>
+      <a href="tel:+490000000000">Platz telefonisch reservieren</a>
+    </section>
+    <section id="besuch" aria-labelledby="besuch-h">
+      <h2 id="besuch-h">Zu Besuch</h2>
+      <p>Dienstag bis Freitag von 10 bis 18 Uhr<br>Samstag von 10 bis 16 Uhr</p>
+      <address>Teebar Kupfer<br>Q 0, 00 · 68161 Mannheim<br><a href="tel:+490000000000">0000 000 000</a></address>
+    </section>
+  </div>
 </main>
-
 <footer class="foot">
-  <p>Kupfer Bar · Mannheim</p>
+  <p>Teebar Kupfer · Mannheim</p>
   <p><a href="../../impressum.html">Impressum</a> <a href="../../datenschutz.html">Datenschutz</a> <a href="../../barrierefreiheit.html">Barrierefreiheit</a></p>
 </footer>
 <script src="../demo-film.js" defer></script>

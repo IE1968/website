@@ -1,0 +1,52 @@
+@font-face {
+  font-family: Karla;
+  src: url("fonts/karla-var.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 200 800;
+}
+body {
+  --pad: clamp(1.25rem, 6vw, 7rem);
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.125rem/1.55 Karla, sans-serif;
+}
+a { color: inherit; text-underline-offset: .25em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2, h3, .brand { margin: 0; font: 400 clamp(2.2rem,4.6vw,5rem)/1.07 Titel, serif; }
+h1 { font-size: clamp(2.7rem,5.9vw,6.5rem); letter-spacing: -.025em; }
+h3 { font-size: 1.7rem; }
+p { max-width: 52ch; }
+img { width: 100%; height: auto; object-fit: cover; }
+header, footer, nav, .choices { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.6rem; }
+header, footer { padding: 1.4rem var(--pad); justify-content: space-between; }
+.brand { font-size: clamp(1.75rem,3vw,3rem); text-decoration: none; }
+nav a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
+.hero, .story, .tool { padding: clamp(2.5rem,6vw,6rem) var(--pad); }
+.hero, .story, .pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 5vw; align-items: center; }
+.hero img { max-height: 65svh; }
+.hero a, .story a { display: inline-block; padding: .7rem 0; font-weight: 700; }
+.story img { max-height: 30rem; }
+.tool { background: var(--wash); }
+.tool h2 { margin-bottom: 1.7rem; }
+.tool img { max-height: 36rem; }
+.choices { gap: .6rem; margin-block: 1.5rem; }
+button, select, input { font: inherit; accent-color: var(--accent); }
+button, select { background: var(--paper); color: var(--ink); padding: .6rem 1rem; border: 1px solid; cursor: pointer; min-height: 44px; max-width: 100%; }
+button:hover { text-decoration: underline; }
+button[aria-pressed=true] { color: var(--paper); background: var(--ink); }
+button[aria-pressed=true]:focus-visible { outline-color: var(--ink); }
+label { display: block; margin-block: 1rem; }
+select, input[type=range] { display: block; width: 100%; margin-top: .5rem; }
+input[type=range] { min-height: 44px; }
+output { display: block; font-size: 1.25rem; font-weight: 700; }
+footer { border-top: 1px solid; font-size: 1rem; }
+@media (max-width: 48em) {
+  .hero, .story, .pair { grid-template-columns: minmax(0,1fr); gap: 1.5rem; }
+  nav { gap: 0 1rem; }
+  header { padding-block: 1rem; }
+  .hero img { max-height: 40svh; }
+  .hero { padding-block: 1rem 2rem; }
+  .tool { padding-block: 2.5rem; }
+}

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; form-action 'none'; base-uri 'self'">
+  <meta name="robots" content="noindex, follow">
+  <title>KERN BAU – Bauunternehmen in Münster (Demoseite)</title>
+  <link rel="icon" href="../../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../demo.css">
+  <link rel="stylesheet" href="../werkstatt.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../auswahl.js"></script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+
+<header class="monolith-head">
+  <nav class="index-strip" aria-label="Hauptnavigation">
+    <a href="#inhalt">Überblick</a>
+    <a href="#auswahl">Bauablauf</a>
+    <a href="#info">Baustelle</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <div class="wordmark-row">
+    <a class="wordmark" href="index.html">KERN BAU</a>
+    <p class="wordmark-note">Münster · Einfamilienhäuser</p>
+  </div>
+</header>
+<main id="inhalt">
+  <section class="hero" aria-labelledby="titel">
+    <div>
+      <h1 id="titel">Stein für Stein.</h1>
+      <p>Wir bauen Einfamilienhäuser in Münster und im Münsterland. Begleiten Sie ein Haus mit Klinkerfassade vom ersten Beton bis zur Schlüsselübergabe.</p>
+      <a href="#auswahl">Bauablauf</a>
+    </div>
+    <img src="0.webp" width="621" height="621" alt="Zweigeschossiges Klinkerhaus mit Vorgarten">
+  </section>
+  <section class="tool" id="auswahl" aria-labelledby="tool-title">
+    <h2 id="tool-title">Vom Fundament bis zum Einzug</h2>
+    <div data-auswahl>
+      <div class="choices" role="group" aria-label="Vom Fundament bis zum Einzug">
+        <button type="button" aria-pressed="true">Fundament</button>
+        <button type="button" aria-pressed="false">Rohbau</button>
+        <button type="button" aria-pressed="false">Ausbau</button>
+        <button type="button" aria-pressed="false">Übergabe</button>
+      </div>
+      <div aria-live="polite">
+        <div data-inhalt>
+          <div class="pair">
+            <img src="1.webp" alt="Fundament" width="621" height="621">
+            <div><h3>Die Bodenplatte</h3><p>Wir messen die Lage der Außenwände ein. Vor dem Betonieren prüfen wir gemeinsam, wo die Anschlüsse für Küche und Bad liegen.</p></div>
+          </div>
+        </div>
+        <div data-inhalt hidden>
+          <div class="pair">
+            <img src="2.webp" alt="Rohbau" width="621" height="621">
+            <div><h3>Die Räume bekommen Form</h3><p>Jetzt stehen die Wände. Beim Rundgang durch den Rohbau legen wir mit Ihnen die Positionen von Schaltern und Steckdosen fest.</p></div>
+          </div>
+        </div>
+        <div data-inhalt hidden>
+          <div class="pair">
+            <img src="3.webp" alt="Ausbau" width="621" height="621">
+            <div><h3>Das Haus ist geschlossen</h3><p>Nach dem Einbau der Fenster beginnen die Arbeiten im Inneren. Sie wählen Böden und Türen anhand von Mustern aus.</p></div>
+          </div>
+        </div>
+        <div data-inhalt hidden>
+          <div class="pair">
+            <img src="0.webp" alt="Übergabe" width="621" height="621">
+            <div><h3>Der letzte Rundgang</h3><p>Wir prüfen mit Ihnen jedes Zimmer, halten offene Arbeiten im Protokoll fest und übergeben die Schlüssel und die Unterlagen zum Haus.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="story" id="info">
+    <img loading="lazy" src="3.webp" width="621" height="621" alt="Klinkerfassade vor den Außenarbeiten">
+    <div>
+      <h2>Wer ist auf der Baustelle?</h2>
+      <p>Ihre Bauleiterin trifft Sie jeden Freitag vor Ort. Beim Rundgang sehen Sie, was fertig ist und welche Entscheidungen bis zum nächsten Termin anstehen. Fotos und Protokoll bekommen Sie am selben Tag.</p>
+      <a id="kontakt" href="mailto:hallo@bauunternehmen.example">hallo@bauunternehmen.example</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>KERN BAU · Münster</span>
+  <a href="../../impressum.html">Impressum</a>
+  <a href="../../datenschutz.html">Datenschutz</a>
+  <a href="../../barrierefreiheit.html">Barrierefreiheit</a>
+</footer>
+</body>
+</html>

@@ -17,7 +17,6 @@ h1 em, h2 em { font-style: italic; font-weight: 500; color: var(--clay); }
 .top li a:hover { background-size: 100% 3px; }
 
 .hero { padding: clamp(2rem, 6vw, 5rem) var(--pad); display: grid; gap: 2rem; align-items: center; }
-.kicker { margin: 0 0 1rem; font-weight: 700; font-size: .875rem; letter-spacing: .08em; text-transform: uppercase; color: var(--clay); }
 .hero h1 { font-size: clamp(2.6rem, 8vw, 5.4rem); letter-spacing: -.015em; max-width: 13ch; }
 .lead { font-size: 1.2rem; max-width: 34rem; margin: 1.5rem 0 0; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
@@ -125,3 +124,23 @@ h1 em, h2 em { font-style: italic; font-weight: 500; color: var(--clay); }
 .wochen .kw-knopf { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .55rem 1.5rem; background: var(--w-akzent); color: #fff; font-weight: 700; text-decoration: none; border-radius: 999px; }
 .wochen .kw-knopf:hover { filter: brightness(.85); }
 .wochen .kw-knopf:focus-visible { outline: 3px solid #1b1b1b; outline-offset: 3px; }
+
+
+/* Header: Nachgestellte Kapitel-Leiste ohne Nummern (Entwurf 8) */
+html { scroll-padding-top: 5rem; }
+.hero-mark { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding: 1.15rem var(--pad) 0; }
+.hero-place { margin: 0; font-size: .9rem; color: var(--muted); letter-spacing: .03em; }
+.chapter-bar { position: sticky; top: 0; z-index: 30; background: var(--moss); color: #f3f0e6; border-top: 1px solid rgba(243, 240, 230, .14); border-bottom: 1px solid rgba(243, 240, 230, .16); }
+.chapter-inner { padding: .55rem var(--pad); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem 1.5rem; }
+.chapter-brand { display: inline-flex; align-items: center; min-height: 44px; font: 700 1.3rem/1 "Petrona", Georgia, serif; color: #f3f0e6; text-decoration: none; }
+.chapter-links { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem 1.4rem; }
+.chapter-links a { display: inline-flex; align-items: center; min-height: 44px; padding: .45rem .15rem; color: #f3f0e6; font-size: .95rem; font-weight: 600; text-decoration: none; border-bottom: 2px solid transparent; transition: border-color .2s ease, color .2s ease; }
+.chapter-links a:hover { border-bottom-color: var(--leaf2); color: #ffffff; }
+.chapter-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .45rem 1.15rem; border-radius: 999px; background: #f3f0e6; color: var(--moss); font-weight: 700; font-size: .92rem; text-decoration: none; transition: background-color .2s ease; }
+.chapter-cta:hover { background: var(--leaf2); }
+.chapter-brand:focus-visible, .chapter-links a:focus-visible, .chapter-cta:focus-visible { outline: 3px solid #f3f0e6; outline-offset: 2px; }
+@media (max-width: 52em) {
+  .chapter-brand { display: none; }
+  .chapter-links { gap: .15rem 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .chapter-links a, .chapter-cta { transition: none; } }

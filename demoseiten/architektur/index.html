@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; form-action 'none'; base-uri 'self'">
+  <meta name="robots" content="noindex, follow">
+  <title>Feld &amp; Raum – Architekturbüro in Potsdam (Demoseite)</title>
+  <link rel="icon" href="../../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../demo.css">
+  <link rel="stylesheet" href="../werkstatt.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../auswahl.js"></script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+
+<header>
+  <a class="brand" href="index.html">Feld &amp; Raum</a>
+  <nav aria-label="Hauptnavigation">
+    <a href="#auswahl">Projekte</a>
+    <a href="#info">Im Büro</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+</header>
+<main id="inhalt">
+  <section class="hero" aria-labelledby="titel">
+    <div>
+      <h1 id="titel">Häuser zum Wohnen</h1>
+      <p>Ein Hof zwischen Kiefern, ein Rückzugsort am See und eine schmale Baulücke. Wir zeigen, wie aus dem Grundstück ein Grundriss entsteht.</p>
+      <a href="#auswahl">Projekte</a>
+    </div>
+    <img src="0.webp" width="621" height="621" alt="Hofhaus mit Glasfront unter Kiefern">
+  </section>
+  <section class="tool" id="auswahl" aria-labelledby="tool-title">
+    <h2 id="tool-title">Drei Grundstücke, drei Grundrisse</h2>
+    <div data-auswahl>
+      <div class="choices" role="group" aria-label="Drei Grundstücke, drei Grundrisse">
+        <button type="button" aria-pressed="true">Hofhaus</button>
+        <button type="button" aria-pressed="false">Seehaus</button>
+        <button type="button" aria-pressed="false">Stadthaus</button>
+      </div>
+      <div aria-live="polite">
+        <div data-inhalt>
+          <div class="pair">
+            <img src="0.webp" alt="Hofhaus" width="621" height="621">
+            <div><h3>Wohnen um eine Kiefer</h3><p>Potsdam · 142 m². Die Küche öffnet sich zum Innenhof. Der alte Baum beschattet im Sommer die Glasfront.</p><div class="plan hof" aria-label="Schematischer Grundriss" role="group"><span>Wohnen</span><span>Hof</span><span>Küche</span><span>Schlafen</span><span>Bad</span></div><small>Grundriss · schematisch</small></div>
+          </div>
+        </div>
+        <div data-inhalt hidden>
+          <div class="pair">
+            <img src="1.webp" alt="Seehaus" width="621" height="621">
+            <div><h3>Ein Raum zum See</h3><p>Werder · 54 m². Die ganze Seeseite gehört dem Wohnraum. Nur Bad und Schlafnische liegen hinter der Holzwand.</p><div class="plan see" aria-label="Schematischer Grundriss" role="group"><span>Wohnen und Küche</span><span>Schlafen</span><span>Bad</span></div><small>Grundriss · schematisch</small></div>
+          </div>
+        </div>
+        <div data-inhalt hidden>
+          <div class="pair">
+            <img src="2.webp" alt="Stadthaus" width="621" height="621">
+            <div><h3>Licht von hinten</h3><p>Berlin · 118 m² auf zwei Etagen. Im Erdgeschoss führt der Weg von der Straße durch die Küche in den Garten.</p><div class="plan stadt" aria-label="Schematischer Grundriss" role="group"><span>Eingang</span><span>Treppe</span><span>Küche</span><span>WC</span><span>Wohnen zum Garten</span></div><small>Grundriss · schematisch</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="story" id="info">
+    <img loading="lazy" src="3.webp" width="621" height="621" alt="Architektinnen am Holzmodell">
+    <div>
+      <h2>Im Büro</h2>
+      <p>Für den ersten Entwurf bauen wir ein Modell. So sehen Sie, wo der Nachbar ins Wohnzimmer schaut und wann die Abendsonne auf die Terrasse fällt. Bringen Sie zum ersten Gespräch einen Lageplan und ein paar Fotos mit.</p>
+      <a id="kontakt" href="mailto:hallo@architektur.example">hallo@architektur.example</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Feld &amp; Raum · Potsdam</span>
+  <a href="../../impressum.html">Impressum</a>
+  <a href="../../datenschutz.html">Datenschutz</a>
+  <a href="../../barrierefreiheit.html">Barrierefreiheit</a>
+</footer>
+</body>
+</html>

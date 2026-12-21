@@ -1,0 +1,27 @@
+.top.markenkopf {
+  gap: 1rem;
+  padding-block: clamp(1.25rem, 3svh, 2.5rem) 0;
+}
+.top .brand { font-size: clamp(1.6rem, 3vw, 2.6rem); }
+.brand .hanko { width: 1.65em; height: 1.65em; font-size: 1em; }
+.top.markenkopf nav { border-color: var(--zin); }
+.top.markenkopf nav ul { column-gap: clamp(.85rem, 5vw, 5rem); }
+.top nav a { letter-spacing: .07em; }
+.top nav a:hover { color: var(--zin); }
+.hero {
+  gap: clamp(1.5rem, 4vw, 5rem);
+  padding: clamp(1.5rem, 5svh, 4rem) var(--pad);
+}
+.hero-copy { padding: 0; }
+.hero h1 { font-size: clamp(1.9rem, 3.4vw, 3.8rem); text-wrap: balance; }
+.hero .lead, .hero .actions { margin-top: 1.25rem; }
+.theke { width: 100%; aspect-ratio: 4 / 3; }
+@media (min-width: 56em) {
+  .hero { grid-template-columns: 1.12fr 1fr; }
+  .theke { max-height: 58svh; }
+}
+@media (max-width: 55.99em) {
+  .theke { aspect-ratio: 16 / 9; }
+  .hero-copy { text-align: center; }
+  .hero .lead { margin-inline: auto; }
+}

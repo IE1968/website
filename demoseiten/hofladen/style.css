@@ -14,7 +14,6 @@ h1, h2 { margin: 0; font-weight: 800; line-height: 1.1; color: var(--green); }
 .top nav a:hover { border-color: var(--sun); }
 
 .hero { padding: clamp(2rem, 6vw, 4rem) clamp(1rem, 5vw, 3rem) clamp(2.5rem, 6vw, 4rem); }
-.kicker { font-weight: 600; color: var(--tomato); margin: 0 0 .75rem; }
 .hero { display: grid; gap: 2rem; align-items: center; }
 @media (min-width: 56em) { .hero { grid-template-columns: 1fr 1.2fr; } }
 .stand { position: relative; margin: 0; width: 100%; aspect-ratio: 16 / 9; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 6%, #000 94%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 6%, #000 94%, transparent); mask-composite: intersect; }

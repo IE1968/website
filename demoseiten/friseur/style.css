@@ -9,30 +9,47 @@ a { color: inherit; }
 h1, h2 { font-family: "Gloock", Georgia, serif; font-weight: 400; margin: 0; line-height: 1.05; letter-spacing: .01em; }
 h3 { margin: 0; font-weight: 600; font-size: 1.15rem; }
 
-.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; padding: 1rem var(--pad); border-bottom: 1px solid var(--line); }
+.top.markenkopf.markenkopf--friseur {
+  gap: clamp(.5rem, 1.5svh, 1rem);
+  padding-block: clamp(.5rem, 2svh, 1.5rem) .5rem;
+}
 .brand { text-decoration: none; display: flex; align-items: baseline; gap: .75rem; }
 .mark { font: 400 2.1rem/1 "Gloock", serif; color: var(--rose); }
 .sub { font-size: .95rem; color: var(--mute); }
 .top ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
-.top nav a { display: inline-block; padding: .55rem 0; text-decoration: none; border-bottom: 1px solid transparent; }
-.top nav a:hover { border-bottom-color: var(--rose); }
-.top-call { font-weight: 600; text-decoration: none; padding: .6rem 1.1rem; border: 1px solid var(--rose); border-radius: 99px; white-space: nowrap; }
-.top-call:hover { background: var(--rose); color: var(--aub); }
+.top.markenkopf.markenkopf--friseur nav { border: 0; }
+.top nav a { display: inline-block; padding: .55rem .35rem; text-decoration: none; border-block: 1px solid var(--rose); }
+.top nav a:hover, .top nav a:focus-visible { color: var(--rose); border-color: var(--puder); }
 
-.hero { display: grid; gap: 3rem; align-items: center; padding: clamp(2.5rem, 7vw, 6rem) var(--pad) clamp(3rem, 7vw, 6rem); }
-.hero h1 { font-size: clamp(2.6rem, 7.2vw, 6.2rem); max-width: 11ch; }
-.lead { max-width: 36rem; margin: 1.75rem 0 0; font-size: clamp(1.1rem, 1.6vw, 1.3rem); color: var(--puder); }
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin: 2.25rem 0 0; }
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: .75rem clamp(1rem, 3vw, 4rem) clamp(1.5rem, 4svh, 3rem);
+  color: #fff;
+}
+.hero-copy {
+  grid-area: 1 / 1;
+  z-index: 1;
+  align-self: center;
+  padding: 3rem clamp(3rem, 6vw, 7rem) 5rem;
+  pointer-events: none;
+  text-shadow: 0 2px 6px #160c11;
+}
+.hero-copy a { pointer-events: auto; text-shadow: none; }
+.hero .lead { color: inherit; }
+.hero :focus-visible { outline-color: white; }
+.hero h1 { font-size: clamp(2.1rem, min(6vw, 8svh), 5.5rem); max-width: 15ch; text-wrap: balance; }
+.lead { max-width: 36rem; margin: clamp(.75rem, 2svh, 1.5rem) 0 0; font-size: clamp(1.0625rem, 2.4svh, 1.25rem); line-height: 1.45; color: var(--puder); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; margin: clamp(1rem, 2.5svh, 1.75rem) 0 0; }
 .btn { display: inline-block; padding: .95rem 1.6rem; background: var(--rose); color: var(--aub); font-weight: 600; text-decoration: none; border-radius: 99px; }
 .btn:hover { background: var(--puder); }
 .link { display: inline-block; padding: .5rem 0; text-underline-offset: .3em; text-decoration-color: var(--rose); }
 
 /* Garderobenspiegel: Glühbirnen gehen nacheinander an, dann wird das Spiegelbild hell */
-.spiegel { position: relative; margin: 0; width: min(100%, 30rem); justify-self: center; padding: clamp(1.1rem, 3vw, 1.6rem); background: linear-gradient(145deg, #3d2235, #1a0c16); border-radius: 1.25rem; box-shadow: 0 2rem 4rem -2rem #000, inset 0 0 0 1px #6b4560; }
-.glas { position: relative; overflow: hidden; border-radius: .5rem; aspect-ratio: 3 / 4; background: #120910; }
-.glas img { width: 100%; height: 100%; object-fit: cover; filter: brightness(.38) saturate(.7); animation: licht-an 1.6s ease-out 2.4s forwards; }
-.glas::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 40%, rgba(255,255,255,.08) 48%, transparent 56%); pointer-events: none; }
-@keyframes licht-an { to { filter: none; } }
+.spiegel { position: relative; margin: 0; grid-area: 1 / 1; min-height: min(52vw, max(20rem, 100svh - 14rem)); padding: clamp(1.1rem, 3vw, 1.6rem); background: linear-gradient(145deg, #3d2235, #1a0c16); border-radius: 1.25rem; box-shadow: 0 2rem 4rem -2rem #000, inset 0 0 0 1px #6b4560; }
+.glas { position: relative; overflow: hidden; border-radius: .5rem; height: 100%; background: #120910; }
+.glas img, .glas-film { object-position: 74% 8%; }
+.glas img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .birnen { position: absolute; inset: clamp(.55rem, 1.5vw, .8rem); pointer-events: none; }
 .birnen i { position: absolute; width: clamp(.8rem, 2.2vw, 1.15rem); aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: radial-gradient(circle at 35% 35%, #fff 0 18%, #6e5a4a 60%, #4a3a30); box-shadow: none; animation: birne .35s ease-out forwards; }
 @keyframes birne { to { background: radial-gradient(circle at 35% 35%, #fff 0 22%, var(--licht) 55%, #f0c96a); box-shadow: 0 0 .6rem .15rem rgba(255,231,163,.75), 0 0 1.8rem .4rem rgba(255,231,163,.3); } }
@@ -52,7 +69,6 @@ h3 { margin: 0; font-weight: 600; font-size: 1.15rem; }
 .birnen i:nth-child(14) { left: 100%; top: 74%; animation-delay: 2.09s; }
 .birnen i:nth-child(15) { left: 100%; top: 92%; animation-delay: 2.22s; }
 @media (prefers-reduced-motion: reduce) {
-  .glas img { filter: none; }
   .birnen i { background: radial-gradient(circle at 35% 35%, #fff 0 22%, var(--licht) 55%, #f0c96a); box-shadow: 0 0 .6rem .15rem rgba(255,231,163,.75), 0 0 1.8rem .4rem rgba(255,231,163,.3); }
 }
 
@@ -121,8 +137,18 @@ section h2 { font-size: clamp(2rem, 4.6vw, 3.4rem); }
   .people { grid-template-columns: repeat(3, 1fr); }
   .slots-head { grid-template-columns: auto 1fr; }
 }
+@media (max-width: 43.99em) {
+  .spiegel { min-height: 0; aspect-ratio: 16 / 10; width: 100%; }
+  .hero-copy { grid-area: 2 / 1; padding: 1.5rem .25rem 0; }
+  .glas img, .glas-film { object-position: 74% center; }
+  .hero .btn { padding: .65rem 1rem; }
+  .hero .actions { gap: .5rem 1rem; }
+  .top.markenkopf.markenkopf--friseur ul { column-gap: .6rem; }
+  .top nav a { padding-inline: .15rem; }
+}
 @media (min-width: 56em) {
-  .hero { grid-template-columns: 1.15fr 1fr; }
+  .hero-copy { max-width: 48%; padding-inline: 4vw 1rem; }
+  .hero h1 { font-size: clamp(2.4rem, min(5vw, 7svh), 5rem); }
   .price-cols { grid-template-columns: repeat(3, 1fr); }
   .visit { grid-template-columns: minmax(16rem, 26rem) 1fr; }
 }

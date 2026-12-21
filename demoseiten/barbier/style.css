@@ -15,7 +15,6 @@ h1, h2, h3 { font-family: "Alfa Slab One", Rockwell, serif; font-weight: 400; ma
 .top li a:hover { color: var(--messing); }
 
 .hero { background: var(--tabak); color: var(--creme); padding: clamp(2rem, 6vw, 5rem) var(--pad) clamp(2.5rem, 6vw, 5rem); display: grid; gap: 2.5rem; align-items: center; }
-.kicker { margin: 0 0 1rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: .875rem; color: var(--messing); }
 .hero h1 { font-size: clamp(2.6rem, 8.5vw, 5.6rem); max-width: 11ch; }
 .hero h1 span { display: inline-block; }
 .hero h1 .gold { color: var(--messing); }

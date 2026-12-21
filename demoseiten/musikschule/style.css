@@ -15,7 +15,6 @@ h1, h2, h3 { font-family: "Fredoka", "Arial Rounded MT Bold", sans-serif; font-w
 .top li a:hover { color: var(--tomate2); text-decoration: underline; }
 
 .hero { padding: clamp(1.5rem, 5vw, 4rem) var(--pad) clamp(3rem, 7vw, 6rem); display: grid; gap: 2.5rem; align-items: center; }
-.kicker { margin: 0 0 1rem; font-weight: 500; font-size: .9375rem; color: var(--tuerkis); }
 .hero h1 { font-size: clamp(2.6rem, 7.6vw, 5.4rem); max-width: 12ch; color: var(--pflaume); }
 .noten { display: block; width: min(100%, 22rem); height: auto; margin: 1.2rem 0 0; overflow: visible; }
 .noten .linien { stroke: #d8c8bf; stroke-width: 1.5; fill: none; }

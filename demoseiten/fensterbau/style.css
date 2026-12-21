@@ -1,0 +1,33 @@
+@font-face {
+  font-family: Titel;
+  src: url("../fonts/manrope-var.woff2") format("woff2");
+  font-display: swap;
+}
+body { --paper: #f8faf8; --ink: #143747; --wash: #dee9ea; }
+.hero { padding-block: 1rem 4rem; grid-template-columns: 3fr 2fr; }
+.hero img { grid-area: 1 / 1; aspect-ratio: 1.2; }
+.hero div { padding-block: 1rem; }
+h1 { font-size: clamp(2.6rem,4.7vw,5rem); }
+h1, h2, .brand { font-weight: 400; }
+#fenster { display: flex; aspect-ratio: 1.2; border: 1rem solid var(--frame); background: url("0.webp") 48% 42% / 350% auto; }
+#fenster span { flex: 1; border: .3rem solid var(--frame); box-shadow: inset 0 0 0 2px #0005, inset 0 3px 8px #0006; }
+@media (max-width: 48em) { .hero { grid-template-columns: 1fr; gap: 0; } }
+
+
+/* Header: Schwebende Top-Insel (Entwurf 7) */
+html { scroll-padding-top: 6rem; }
+header.island-shell { position: sticky; top: .75rem; z-index: 30; max-width: none; margin: 0; padding: .75rem clamp(1rem, 4vw, 2.5rem) .5rem; border: 0; display: flex; justify-content: center; pointer-events: none; }
+.island-pill { pointer-events: auto; width: min(100%, 48rem); display: flex; align-items: center; justify-content: space-between; gap: .6rem 1.25rem; padding: .45rem .55rem .45rem 1.35rem; border-radius: 999px; background: rgba(20, 55, 71, .92); backdrop-filter: blur(14px); border: 1px solid rgba(222, 233, 234, .28); box-shadow: 0 14px 34px rgba(20, 55, 71, .2); }
+.island-brand { display: inline-flex; align-items: center; min-height: 44px; font-family: Titel, system-ui, sans-serif; font-size: 1.15rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #f8faf8; text-decoration: none; }
+.island-nav { display: flex; align-items: center; gap: .2rem; }
+.island-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: .35rem .9rem; border-radius: 999px; color: #f8faf8; font-size: .92rem; font-weight: 500; text-decoration: none; transition: background-color .2s ease; }
+.island-nav a:hover { background: rgba(248, 250, 248, .15); }
+.island-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .45rem 1.2rem; border-radius: 999px; background: #f8faf8; color: #143747; font-weight: 700; font-size: .9rem; text-decoration: none; transition: background-color .2s ease; }
+.island-cta:hover { background: #dee9ea; }
+.island-brand:focus-visible, .island-nav a:focus-visible, .island-cta:focus-visible { outline: 3px solid #f8faf8; outline-offset: 2px; }
+@media (max-width: 44em) {
+  .island-pill { flex-wrap: wrap; border-radius: 1.25rem; padding: .6rem .85rem; }
+  .island-nav { order: 3; width: 100%; justify-content: space-between; border-top: 1px solid rgba(248, 250, 248, .16); padding-top: .3rem; }
+  .island-nav a { padding-inline: .55rem; }
+}
+@media (prefers-reduced-motion: reduce) { .island-nav a, .island-cta { transition: none; } }

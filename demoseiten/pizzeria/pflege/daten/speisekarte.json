@@ -1,0 +1,32 @@
+{
+    "kopf": {
+        "hinweis": "Alle Pizzen 30 cm. Glutenfreier Boden für 2 € Aufpreis."
+    },
+    "gruppen": [
+        {
+            "titel": "Pizze",
+            "eintraege": [
+                { "name": "Margherita", "zutaten": "Tomate San Marzano, Fior di Latte, Basilikum", "preis": "9.50", "vegan": false },
+                { "name": "Marinara", "zutaten": "Tomate, Knoblauch, Oregano, Olivenöl", "preis": "8.00", "vegan": true },
+                { "name": "Diavola", "zutaten": "scharfe Salami aus Kalabrien, Fior di Latte", "preis": "12.50", "vegan": false },
+                { "name": "Ortolana", "zutaten": "Zucchini, Aubergine, Paprika vom Grill", "preis": "12.00", "vegan": false },
+                { "name": "Crudo e Rucola", "zutaten": "Parmaschinken, Rucola, Grana nach dem Backen", "preis": "14.50", "vegan": false },
+                { "name": "Pizza Lucia", "zutaten": "Salsiccia, Friarielli, Provola, wie in Neapel", "preis": "15.00", "vegan": false }
+            ]
+        },
+        {
+            "titel": "Pasta",
+            "eintraege": [
+                { "name": "Spaghetti Carbonara", "zutaten": "Guanciale, Eigelb, Pecorino, ohne Sahne", "preis": "13.50", "vegan": false },
+                { "name": "Lasagne della Nonna", "zutaten": "Ragù, sechs Stunden geschmort", "preis": "14.00", "vegan": false }
+            ]
+        },
+        {
+            "titel": "Dolci",
+            "eintraege": [
+                { "name": "Tiramisù", "zutaten": "im Glas, zum Mitnehmen", "preis": "6.50", "vegan": false },
+                { "name": "Cannoli", "zutaten": "zwei Stück, mit Ricotta und Pistazie", "preis": "5.50", "vegan": false }
+            ]
+        }
+    ]
+}

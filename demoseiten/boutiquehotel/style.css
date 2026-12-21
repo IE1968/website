@@ -1,0 +1,21 @@
+@font-face {
+  font-family: Titel;
+  src: url("../fonts/newsreader-var.woff2") format("woff2");
+  font-display: swap;
+}
+body { --paper: #fcf8ee; --ink: #383826; --wash: #ebe6d9; --accent: #445839; }
+.cover { position: relative; background: #282118; }
+.story { background: var(--paper); }
+header { position: absolute; inset: 0 0 auto; z-index: 1; flex-direction: column; gap: .3rem; color: white; }
+nav { justify-content: center; }
+.brand { font-size: 2.4rem; }
+.hero { display: flex; position: relative; isolation: isolate; background: #282118; align-items: end; padding-block: 14rem 3rem; min-height: calc(100svh - 4rem); color: white; }
+.hero img, .hero::after { position: absolute; inset: 0; height: 100%; max-height: none; z-index: -2; }
+.hero::after { content: ""; z-index: -1; background: linear-gradient(#1b120dd9, #1b120d99 10rem, transparent 44%, #1b120dbb 65%, #1b120dce 90%); }
+.hero a { color: var(--ink); background: var(--paper); padding: .8rem 1.4rem; text-decoration: none; }
+.hero a:hover { text-decoration: underline; }
+.hero a:focus-visible { outline-color: white; }
+.tool img { aspect-ratio: 1.2; }
+.tool label { margin-block: .8rem; }
+output { border-top: 1px solid; padding-top: 1rem; }
+@media (max-width: 40em) { .hero::after { background: linear-gradient(#1b120ddd, #21171099 35%, #1b120dd9 78%); } }

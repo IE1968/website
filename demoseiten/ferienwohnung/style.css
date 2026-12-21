@@ -8,7 +8,9 @@ a { color: inherit; text-underline-offset: .2em; }
 :focus-visible { outline: 3px solid var(--rot); outline-offset: 3px; }
 h1, h2, h3 { font-family: "Newsreader", Georgia, serif; font-weight: 500; margin: 0; line-height: 1.08; }
 
-.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; padding: 1rem var(--pad); }
+.einstieg { position: relative; }
+.top { position: absolute; z-index: 4; inset: 0 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; padding: 1rem var(--pad); color: #fff; text-shadow: 0 1px 5px #000; }
+.top :focus-visible { outline-color: #fff; }
 .brand { font: italic 500 1.7rem/1 "Newsreader", serif; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
 .top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 0; padding: 0; }
 .top li a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-weight: 700; }
@@ -91,7 +93,27 @@ h1, h2, h3 { font-family: "Newsreader", Georgia, serif; font-weight: 500; margin
 
 /* Film: blendet nach der Einstiegs-Animation über das Bild (Gemini) */
 .duene { position: relative; }
+.duene::after { content: ""; position: absolute; z-index: 3; inset: 0 0 auto; height: min(45%, 12rem); background: linear-gradient(rgba(0,0,0,.8), transparent); pointer-events: none; }
 .duene .hero-film { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: filmein 1.2s ease 3.6s forwards; }
 @keyframes filmein { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .duene .hero-film { display: none; } }
 @media print { .duene .hero-film { display: none; } }
+
+
+/* Header: Vier-Ecken-Rahmen (Entwurf 3) */
+.duene-buehne { position: relative; }
+.duene-buehne .duene { min-height: clamp(22rem, 58svh, 38rem); }
+.corner-frame { position: absolute; inset: 0; z-index: 5; pointer-events: none; padding: clamp(1rem, 3vw, 2rem) var(--pad); display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto 1fr auto; align-items: start; gap: 1rem; color: #fffdf8; }
+.corner-brand { grid-column: 1; grid-row: 1; justify-self: start; pointer-events: auto; display: inline-flex; align-items: center; min-height: 44px; padding: .35rem .95rem; border-radius: 3px; background: rgba(18, 64, 90, .84); backdrop-filter: blur(8px); color: #fffdf8; font: italic 500 clamp(1.25rem, 2vw, 1.6rem)/1 "Newsreader", Georgia, serif; text-decoration: none; border: 1px solid rgba(255, 253, 248, .25); }
+.corner-cta { grid-column: 2; grid-row: 1; justify-self: end; pointer-events: auto; display: inline-flex; align-items: center; min-height: 44px; padding: .45rem 1.2rem; border-radius: 999px; background: #fffdf8; color: #12405a; font-weight: 700; font-size: .95rem; text-decoration: none; border: 1px solid rgba(18, 64, 90, .18); transition: background-color .2s ease; }
+.corner-cta:hover { background: #e8dfd0; }
+.corner-nav { grid-column: 1; grid-row: 3; justify-self: start; align-self: end; pointer-events: auto; display: flex; flex-wrap: wrap; gap: .35rem; padding: .3rem; border-radius: 999px; background: rgba(18, 64, 90, .84); backdrop-filter: blur(8px); border: 1px solid rgba(255, 253, 248, .22); }
+.corner-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: .35rem .9rem; border-radius: 999px; color: #fffdf8; font-weight: 600; font-size: .92rem; text-decoration: none; transition: background-color .2s ease; }
+.corner-nav a:hover { background: rgba(255, 253, 248, .18); }
+.corner-loc { grid-column: 2; grid-row: 3; justify-self: end; align-self: end; margin: 0; padding: .4rem .9rem; border-radius: 999px; background: rgba(18, 64, 90, .78); color: #fffdf8; font-size: .88rem; letter-spacing: .02em; }
+.corner-frame :focus-visible { outline: 3px solid #fffdf8; outline-offset: 2px; }
+@media (max-width: 48em) {
+  .corner-loc { display: none; }
+  .corner-nav { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { .corner-cta, .corner-nav a { transition: none; } }

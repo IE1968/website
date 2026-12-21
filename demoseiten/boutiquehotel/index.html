@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; form-action 'none'; base-uri 'self'">
+  <meta name="robots" content="noindex, follow">
+  <title>Haus Linde – Boutique-Hotel in Oberstdorf (Demoseite)</title>
+  <link rel="icon" href="../../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../demo.css">
+  <link rel="stylesheet" href="../werkstatt.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<aside class="demo-bar" aria-label="Hinweis zur Demoseite">
+  <a href="../../demoseiten.html">Zurück zu Erlebniswerk</a>
+  <span>Demoseite: fiktiver Betrieb, alle Angaben fiktiv</span>
+</aside>
+<div class="cover">
+<header>
+  <a class="brand" href="index.html">Haus Linde</a>
+  <nav aria-label="Hauptnavigation">
+    <a href="#auswahl">Zimmer vergleichen</a>
+    <a href="#info">Frühstück am Fenster</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+</header>
+<main id="inhalt">
+  <section class="hero" aria-labelledby="titel">
+    <div>
+      <h1 id="titel">Morgens die Berge.</h1>
+      <p>Unser kleines Hotel liegt am Rand von Oberstdorf. Schlafen Sie unter dem Dach mit Blick auf die Gipfel oder treten Sie vom Zimmer direkt in den Garten.</p>
+      <a href="#auswahl">Zimmer vergleichen</a>
+    </div>
+    <img src="0.webp" width="621" height="621" alt="Doppelbett und Balkon mit Blick auf die Alpen">
+  </section>
+  <section class="tool" id="auswahl" aria-labelledby="tool-title">
+    <h2 id="tool-title">Was kostet Ihr Aufenthalt?</h2>
+    <div class="pair">
+      <div>
+        <img id="zimmerbild" src="0.webp" alt="Bergsuite mit Balkon">
+        <p id="details">Bergsuite · 38 m² · Balkon · bis 2 Gäste</p>
+      </div>
+      <div>
+        <label>Zimmer und Preis pro Nacht
+          <select id="zimmer">
+            <option value="0">Bergsuite · 210 €</option>
+            <option value="1">Einzelzimmer · 95 €</option>
+            <option value="2">Gartenzimmer · 155 €</option>
+          </select>
+        </label>
+        <label>Gäste <select id="gaeste"><option>1</option><option selected>2</option></select></label>
+        <label>Nächte <select id="naechte"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option></select></label>
+        <label><input type="checkbox" checked> Frühstück für 18 € pro Person und Nacht</label>
+        <output>Gesamtpreis 492 €</output>
+        <p>Alle Preise inklusive Mehrwertsteuer. Für eine Anfrage nennen Sie uns bitte Ihr Wunschzimmer und Ihre Reisedaten.</p>
+      </div>
+    </div>
+  </section>
+  <section class="story" id="info">
+    <img loading="lazy" src="3.webp" width="621" height="621" alt="Frühstückstisch vor der Bergkulisse">
+    <div>
+      <h2>Frühstück am Fenster</h2>
+      <p>Von 7 bis 11 Uhr decken wir unten in der Stube auf. Das Brot kommt von der Dorfbäckerei. Wer vor Sonnenaufgang aufbricht, kann am Vorabend ein Frühstück zum Mitnehmen bestellen.</p>
+      <a id="kontakt" href="mailto:hallo@boutiquehotel.example">hallo@boutiquehotel.example</a>
+    </div>
+  </section>
+</main>
+</div>
+<footer>
+  <span>Haus Linde · Oberstdorf</span>
+  <a href="../../impressum.html">Impressum</a>
+  <a href="../../datenschutz.html">Datenschutz</a>
+  <a href="../../barrierefreiheit.html">Barrierefreiheit</a>
+</footer>
+</body>
+</html>

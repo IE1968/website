@@ -82,3 +82,33 @@ h1, h2, h3 { font-family: "Anton", Impact, sans-serif; font-weight: 400; margin:
 /* Fitness: Film läuft einmal 5 s und bleibt auf dem Neon-Bild stehen; gleicher Filter wie das Bild, Text liegt darüber */
 .lok .hero-film { filter: grayscale(.2) brightness(.75) contrast(1.1); }
 .hero-copy { z-index: 3; }
+.hallenblick .hero-film { filter: none; }
+.hallenblick .hero-copy {
+  background: linear-gradient(90deg, #090909bc, #09090988 35%, transparent 75%);
+  text-shadow: 0 2px 5px #000;
+  pointer-events: none;
+}
+.hallenblick .btn { pointer-events: auto; text-shadow: none; }
+@media (max-width: 46em) {
+  .hallenblick .hero-copy { background: linear-gradient(transparent, #09090988 40%, #090909a6); }
+}
+
+
+/* Header: Nachgestellte Kapitel-Leiste ohne Nummern (Entwurf 8) */
+html { scroll-padding-top: 5rem; }
+.hero-mark { grid-area: 1 / 1; align-self: start; position: relative; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; padding: 1.25rem var(--pad); pointer-events: none; }
+.hero-mark .brand { pointer-events: auto; }
+.hero-place { margin: 0; padding: .35rem .85rem; border-radius: 999px; background: rgba(15, 15, 15, .78); color: var(--kreide); font-size: .88rem; letter-spacing: .04em; border: 1px solid rgba(242, 242, 238, .18); }
+.chapter-bar { position: sticky; top: 0; z-index: 30; background: var(--beton); color: var(--kreide); border-top: 1px solid var(--beton2); border-bottom: 1px solid var(--beton2); }
+.chapter-inner { padding: .55rem var(--pad); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; }
+.chapter-brand { font-size: 1.65rem; }
+.chapter-links { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.6rem; }
+.chapter-links a { display: inline-flex; align-items: center; min-height: 44px; padding: .45rem .15rem; color: var(--kreide); font-size: .9rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; text-decoration: none; border-bottom: 2px solid transparent; transition: border-color .2s ease, color .2s ease; }
+.chapter-links a:hover { border-bottom-color: var(--neon); color: var(--neon); }
+.chapter-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .45rem 1.15rem; border-radius: 2px; background: var(--neon); color: var(--schwarz); font-weight: 800; font-size: .88rem; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; transition: background-color .2s ease; }
+.chapter-cta:hover { background: var(--kreide); }
+@media (max-width: 48em) {
+  .chapter-brand { display: none; }
+  .chapter-links { gap: .15rem 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .chapter-links a, .chapter-cta { transition: none; } }

@@ -1,0 +1,17 @@
+/* Zentrierter Markenkopf für ausgewählte Branchenbeispiele. */
+body > .foot { padding-inline: clamp(1rem, 5vw, 4.5rem); }
+.top.markenkopf {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: 1.25rem;
+  padding: clamp(1.5rem, 3vw, 3rem) clamp(1rem, 5vw, 4.5rem) 1rem;
+  text-align: center;
+}
+.top.markenkopf .brand { margin: 0; justify-content: center; text-align: center; }
+.top.markenkopf nav { width: 100%; margin: 0; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; }
+.top.markenkopf nav ul { justify-content: center; }
+.top.markenkopf > a:not(.brand), .top.markenkopf > p { margin: 0; }
+@media (max-width: 40em) {
+  .top.markenkopf nav ul { gap: .25rem 1rem; }
+}
