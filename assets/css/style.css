@@ -1506,16 +1506,71 @@ main h1 + p, main h2 + p, main h2 + .lead, main .panel > p.muted, main .panel > 
 .chapter-brand:focus-visible,
 .chapter-links a:focus-visible,
 .chapter-cta:focus-visible,
+.chapter-bar .menu-btn:focus-visible,
 :root:has(#ansicht:focus-visible) .chapter-bar .theme-toggle {
   outline: 3px solid #E3B9D8;
   outline-offset: 2px;
 }
-@media (max-width: 62em) {
-  .chapter-brand { display: none; }
+@media (min-width: 62.01em) {
+  .js-menue .site-head.chapter-bar .menu-btn { display: none; }
 }
-@media (max-width: 36em) {
-  .chapter-links { gap: .1rem 1rem; }
+@media (max-width: 62em) {
+  .chapter-inner {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: .4rem .75rem;
+  }
+  .chapter-brand {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+    display: inline-flex;
+  }
+  .chapter-brand span { display: none; }
+  .chapter-brand .sig { width: 2.35rem; height: 2.35rem; }
+  .chapter-tools {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    gap: 0;
+  }
   .chapter-cta { display: none; }
+  .js-menue .site-head.chapter-bar .menu-btn {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    margin-left: 0;
+    color: #FFFFFF;
+    border-color: rgba(255, 255, 255, .28);
+  }
+  .js-menue .site-head.chapter-bar .menu-btn:hover {
+    color: #E3B9D8;
+    border-color: #E3B9D8;
+  }
+  .chapter-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+  }
+  .js-menue .site-head.chapter-bar:not(.offen) .chapter-nav { display: none; }
+  .js-menue .site-head.chapter-bar.offen .chapter-nav {
+    display: block;
+    border-top: 1px solid rgba(255, 255, 255, .14);
+    margin-top: .35rem;
+    padding: .35rem 0 .25rem;
+  }
+  .chapter-links {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  .chapter-links a {
+    width: 100%;
+    padding: .5rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+  }
+  .chapter-links li:last-child a { border-bottom-color: transparent; }
 }
 @media print {
   .site-head.chapter-bar { display: none; }
